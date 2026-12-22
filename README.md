@@ -4,7 +4,7 @@
 
 An open-format agent skill by [Patrick Henry at Why Then](https://whythen.us/) for finding missed recommendations, checking what assistants say about your offer and making targeted website improvements.
 
-[Download the skill ZIP](https://github.com/MrPatrickHenry/whythen-agent-ready/releases/latest/download/whythen-agent-ready.zip) · [Installation](#install) · [Get implementation help](https://whythen.us/#contact)
+[Download the skill ZIP](https://github.com/why-then/whythen-agent-ready/releases/latest/download/whythen-agent-ready.zip) · [Installation](#install) · [Get implementation help](https://whythen.us/#contact)
 
 | Stage | Question | Output |
 | --- | --- | --- |

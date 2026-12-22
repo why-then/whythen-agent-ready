@@ -1,4 +1,0 @@
-interface:
-  display_name: "Why Then AI Discovery"
-  short_description: "Test buyer discovery and fix verified website gaps"
-  default_prompt: "Use $ai-discovery to audit my website and propose evidence-backed service page changes."

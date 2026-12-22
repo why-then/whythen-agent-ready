@@ -6,7 +6,7 @@ import sys
 import tempfile
 import unittest
 
-skill = Path(__file__).resolve().parents[1] / "skills/ai-discovery"
+skill = Path(__file__).resolve().parents[1] / "skills/whythen-agent-ready"
 sys.path.insert(0, str(skill / "scripts"))
 from build_agents import build
 

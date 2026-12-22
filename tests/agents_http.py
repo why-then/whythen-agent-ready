@@ -9,7 +9,7 @@ import tempfile
 import time
 from urllib.request import Request, urlopen
 
-skill = Path(__file__).resolve().parents[1] / "skills/ai-discovery"
+skill = Path(__file__).resolve().parents[1] / "skills/whythen-agent-ready"
 with tempfile.TemporaryDirectory() as tmp:
     root = Path(tmp) / "stage"
     subprocess.run([sys.executable, skill / "scripts/build_agents.py", skill / "assets/example.json",

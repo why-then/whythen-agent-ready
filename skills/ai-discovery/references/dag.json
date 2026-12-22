@@ -1,0 +1,14 @@
+{
+  "scope": [],
+  "http": ["scope"],
+  "blind": ["scope"],
+  "evidence": ["scope"],
+  "comparison": ["blind", "evidence"],
+  "tickets": ["http", "comparison"],
+  "patch": ["tickets"],
+  "local_tests": ["patch"],
+  "release": ["local_tests"],
+  "live_checks": ["release"],
+  "blind_retest": ["live_checks"],
+  "report": ["blind_retest"]
+}

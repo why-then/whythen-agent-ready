@@ -1,0 +1,8 @@
+{
+  "name": "example-advisory",
+  "business": "Example Advisory",
+  "origin": "https://example.org",
+  "pricing": {"text": "Example assessment at USD 500.", "path": "/services"},
+  "evidence": {"text": "Example project with an owner-approved case study.", "path": "/work"},
+  "assessment": "/#assessment"
+}

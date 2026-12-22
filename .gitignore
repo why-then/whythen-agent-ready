@@ -1,3 +1,6 @@
 __pycache__/
 *.zip
 .DS_Store
+
+/preview/
+/reviewed.json

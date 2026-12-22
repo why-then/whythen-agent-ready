@@ -1,14 +1,62 @@
 {
   "scope": [],
-  "http": ["scope"],
-  "blind": ["scope"],
-  "evidence": ["scope"],
-  "comparison": ["blind", "evidence"],
-  "tickets": ["http", "comparison"],
-  "patch": ["tickets"],
-  "local_tests": ["patch"],
-  "release": ["local_tests"],
-  "live_checks": ["release"],
-  "blind_retest": ["live_checks"],
-  "report": ["blind_retest"]
+  "http": [
+    "scope"
+  ],
+  "blind": [
+    "scope"
+  ],
+  "evidence": [
+    "scope"
+  ],
+  "comparison": [
+    "blind",
+    "evidence"
+  ],
+  "tickets": [
+    "http",
+    "comparison",
+    "agent_scope"
+  ],
+  "patch": [
+    "tickets"
+  ],
+  "local_tests": [
+    "patch",
+    "public_skill",
+    "mcp",
+    "webmcp",
+    "sharing"
+  ],
+  "release": [
+    "local_tests"
+  ],
+  "live_checks": [
+    "release"
+  ],
+  "blind_retest": [
+    "live_checks"
+  ],
+  "report": [
+    "blind_retest",
+    "agent_checks"
+  ],
+  "agent_scope": [
+    "scope"
+  ],
+  "public_skill": [
+    "patch"
+  ],
+  "mcp": [
+    "patch"
+  ],
+  "webmcp": [
+    "patch"
+  ],
+  "sharing": [
+    "patch"
+  ],
+  "agent_checks": [
+    "release"
+  ]
 }

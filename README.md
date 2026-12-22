@@ -20,6 +20,20 @@ Review [the skill](skills/ai-discovery/SKILL.md) and its [Python helper](skills/
 - [ChatGPT](https://help.openai.com/en/articles/20001066-skills-in-chatgpt) — in eligible workspaces use Skills → Add → Upload from your computer. If Skills is unavailable, supply the instructions and reference files as chat context and run the audit locally.
 - Claude Code or Codex — copy `skills/ai-discovery` into the website project's `.claude/skills/` or `.agents/skills/` respectively.
 
+## Build visitor tools
+
+The installed audit skill can also generate a separate skill for your visitors, a read-only [MCP server](https://github.com/modelcontextprotocol/python-sdk) and a [WebMCP](https://webmachinelearning.github.io/webmcp/) action to open an existing assessment. Choose modules independently. This example uses fictional data and writes only to a new preview folder.
+
+```sh
+python3 skills/ai-discovery/scripts/build_agents.py skills/ai-discovery/assets/example.json preview --include skill mcp webmcp
+```
+
+[Integration guide](skills/ai-discovery/references/agents.md) · [Example configuration](skills/ai-discovery/assets/example.json)
+
+The server supplies pricing, case studies and a link. It accepts no tool arguments. WebMCP only scrolls. Summary sharing and lead attribution require adapting the existing site. No automatic installation, publishing or account access.
+
+To test the generated server in an isolated Python environment run `python3 -m pip install -r skills/ai-discovery/assets/requirements.txt` and `python3 tests/agents_http.py`. Node.js enables the mocked browser test.
+
 ## Workflow
 
 ```mermaid
@@ -32,8 +46,10 @@ flowchart TD
   comparison --> tickets[Prioritise fixes]
   http --> tickets
   tickets --> patch[Authorized local edits]
+  patch --> modules[Optional visitor skill, MCP, WebMCP and sharing] --> local_tests
   patch --> local_tests[Preview and test]
   local_tests --> release[Authorized release]
+  release --> agent_checks[Verify enabled tools] --> report
   release --> live_checks[Verify public pages]
   live_checks --> blind_retest[Repeat blind test]
   blind_retest --> report[Report results]

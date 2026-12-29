@@ -30,6 +30,51 @@
         "id": "agent_security",
         "dimension": "govern",
         "method": "With authorization, review least privilege, injection defenses, consent, approvals, logs and data exposure; do not exploit live endpoints."
+      },
+      {
+        "id": "brand_visibility",
+        "dimension": "discover",
+        "method": "Check named search results and independent listings; distinguish indexed pages from brand recognition."
+      },
+      {
+        "id": "customer_intent",
+        "dimension": "recommend",
+        "method": "Identify buyer problems and natural-language queries; label hypotheses separately from measured query demand."
+      },
+      {
+        "id": "competitor_intelligence",
+        "dimension": "recommend",
+        "method": "Compare primary-source product, price, availability and proof; do not call a brand-aware search a blind recommendation."
+      },
+      {
+        "id": "external_authority",
+        "dimension": "recommend",
+        "method": "Check independent reviews, directories, reporting and citations; absence in sampled results is not proof of absence."
+      },
+      {
+        "id": "conversion_readiness",
+        "dimension": "interact",
+        "method": "Trace customer install, booking, trial or checkout to the public destination without submitting."
+      },
+      {
+        "id": "commercial_roadmap",
+        "dimension": "govern",
+        "method": "Prioritize by buyer impact, dependencies, estimated effort, owners and 30/60/90-day acceptance criteria."
+      },
+      {
+        "id": "payment_applicability",
+        "dimension": "transact",
+        "method": "Determine whether the business needs ordinary checkout, commerce feeds or machine-to-machine paid API access."
+      },
+      {
+        "id": "agent_payment_protocols",
+        "dimension": "transact",
+        "method": "Review documented x402, AP2, ACP or other supported payment paths; inspect only approved public discovery and unsigned GET challenges."
+      },
+      {
+        "id": "payment_controls",
+        "dimension": "transact",
+        "method": "With owner-approved sandbox, review amount/currency, spending caps, authority, consent, confirmation, expiry, idempotency, receipts, refunds and revocation; never transact in public audit."
       }
     ]
   },
@@ -69,6 +114,51 @@
         "id": "local_identity",
         "dimension": "discover",
         "method": "Verify location, opening hours, contact, reviews, booking and local listings."
+      },
+      {
+        "id": "brand_visibility",
+        "dimension": "discover",
+        "method": "Check named search results and independent listings; distinguish indexed pages from brand recognition."
+      },
+      {
+        "id": "customer_intent",
+        "dimension": "recommend",
+        "method": "Identify buyer problems and natural-language queries; label hypotheses separately from measured query demand."
+      },
+      {
+        "id": "competitor_intelligence",
+        "dimension": "recommend",
+        "method": "Compare primary-source product, price, availability and proof; do not call a brand-aware search a blind recommendation."
+      },
+      {
+        "id": "external_authority",
+        "dimension": "recommend",
+        "method": "Check independent reviews, directories, reporting and citations; absence in sampled results is not proof of absence."
+      },
+      {
+        "id": "conversion_readiness",
+        "dimension": "interact",
+        "method": "Trace customer install, booking, trial or checkout to the public destination without submitting."
+      },
+      {
+        "id": "commercial_roadmap",
+        "dimension": "govern",
+        "method": "Prioritize by buyer impact, dependencies, estimated effort, owners and 30/60/90-day acceptance criteria."
+      },
+      {
+        "id": "payment_applicability",
+        "dimension": "transact",
+        "method": "Determine whether the business needs ordinary checkout, commerce feeds or machine-to-machine paid API access."
+      },
+      {
+        "id": "agent_payment_protocols",
+        "dimension": "transact",
+        "method": "Review documented x402, AP2, ACP or other supported payment paths; inspect only approved public discovery and unsigned GET challenges."
+      },
+      {
+        "id": "payment_controls",
+        "dimension": "transact",
+        "method": "With owner-approved sandbox, review amount/currency, spending caps, authority, consent, confirmation, expiry, idempotency, receipts, refunds and revocation; never transact in public audit."
       }
     ]
   },
@@ -108,6 +198,51 @@
         "id": "product_truth",
         "dimension": "understand",
         "method": "Verify current vs planned capabilities, pricing, evidence, trial and signup."
+      },
+      {
+        "id": "brand_visibility",
+        "dimension": "discover",
+        "method": "Check named search results and independent listings; distinguish indexed pages from brand recognition."
+      },
+      {
+        "id": "customer_intent",
+        "dimension": "recommend",
+        "method": "Identify buyer problems and natural-language queries; label hypotheses separately from measured query demand."
+      },
+      {
+        "id": "competitor_intelligence",
+        "dimension": "recommend",
+        "method": "Compare primary-source product, price, availability and proof; do not call a brand-aware search a blind recommendation."
+      },
+      {
+        "id": "external_authority",
+        "dimension": "recommend",
+        "method": "Check independent reviews, directories, reporting and citations; absence in sampled results is not proof of absence."
+      },
+      {
+        "id": "conversion_readiness",
+        "dimension": "interact",
+        "method": "Trace customer install, booking, trial or checkout to the public destination without submitting."
+      },
+      {
+        "id": "commercial_roadmap",
+        "dimension": "govern",
+        "method": "Prioritize by buyer impact, dependencies, estimated effort, owners and 30/60/90-day acceptance criteria."
+      },
+      {
+        "id": "payment_applicability",
+        "dimension": "transact",
+        "method": "Determine whether the business needs ordinary checkout, commerce feeds or machine-to-machine paid API access."
+      },
+      {
+        "id": "agent_payment_protocols",
+        "dimension": "transact",
+        "method": "Review documented x402, AP2, ACP or other supported payment paths; inspect only approved public discovery and unsigned GET challenges."
+      },
+      {
+        "id": "payment_controls",
+        "dimension": "transact",
+        "method": "With owner-approved sandbox, review amount/currency, spending caps, authority, consent, confirmation, expiry, idempotency, receipts, refunds and revocation; never transact in public audit."
       }
     ]
   },
@@ -147,6 +282,51 @@
         "id": "enterprise_controls",
         "dimension": "govern",
         "method": "Review authorization, agent identity, data boundaries, audit trails, approved interoperability and incident response."
+      },
+      {
+        "id": "brand_visibility",
+        "dimension": "discover",
+        "method": "Check named search results and independent listings; distinguish indexed pages from brand recognition."
+      },
+      {
+        "id": "customer_intent",
+        "dimension": "recommend",
+        "method": "Identify buyer problems and natural-language queries; label hypotheses separately from measured query demand."
+      },
+      {
+        "id": "competitor_intelligence",
+        "dimension": "recommend",
+        "method": "Compare primary-source product, price, availability and proof; do not call a brand-aware search a blind recommendation."
+      },
+      {
+        "id": "external_authority",
+        "dimension": "recommend",
+        "method": "Check independent reviews, directories, reporting and citations; absence in sampled results is not proof of absence."
+      },
+      {
+        "id": "conversion_readiness",
+        "dimension": "interact",
+        "method": "Trace customer install, booking, trial or checkout to the public destination without submitting."
+      },
+      {
+        "id": "commercial_roadmap",
+        "dimension": "govern",
+        "method": "Prioritize by buyer impact, dependencies, estimated effort, owners and 30/60/90-day acceptance criteria."
+      },
+      {
+        "id": "payment_applicability",
+        "dimension": "transact",
+        "method": "Determine whether the business needs ordinary checkout, commerce feeds or machine-to-machine paid API access."
+      },
+      {
+        "id": "agent_payment_protocols",
+        "dimension": "transact",
+        "method": "Review documented x402, AP2, ACP or other supported payment paths; inspect only approved public discovery and unsigned GET challenges."
+      },
+      {
+        "id": "payment_controls",
+        "dimension": "transact",
+        "method": "With owner-approved sandbox, review amount/currency, spending caps, authority, consent, confirmation, expiry, idempotency, receipts, refunds and revocation; never transact in public audit."
       }
     ]
   },
@@ -191,6 +371,51 @@
         "id": "checkout",
         "dimension": "interact",
         "method": "Test cart and checkout in a sandbox without purchasing; validate confirmation and consent."
+      },
+      {
+        "id": "brand_visibility",
+        "dimension": "discover",
+        "method": "Check named search results and independent listings; distinguish indexed pages from brand recognition."
+      },
+      {
+        "id": "customer_intent",
+        "dimension": "recommend",
+        "method": "Identify buyer problems and natural-language queries; label hypotheses separately from measured query demand."
+      },
+      {
+        "id": "competitor_intelligence",
+        "dimension": "recommend",
+        "method": "Compare primary-source product, price, availability and proof; do not call a brand-aware search a blind recommendation."
+      },
+      {
+        "id": "external_authority",
+        "dimension": "recommend",
+        "method": "Check independent reviews, directories, reporting and citations; absence in sampled results is not proof of absence."
+      },
+      {
+        "id": "conversion_readiness",
+        "dimension": "interact",
+        "method": "Trace customer install, booking, trial or checkout to the public destination without submitting."
+      },
+      {
+        "id": "commercial_roadmap",
+        "dimension": "govern",
+        "method": "Prioritize by buyer impact, dependencies, estimated effort, owners and 30/60/90-day acceptance criteria."
+      },
+      {
+        "id": "payment_applicability",
+        "dimension": "transact",
+        "method": "Determine whether the business needs ordinary checkout, commerce feeds or machine-to-machine paid API access."
+      },
+      {
+        "id": "agent_payment_protocols",
+        "dimension": "transact",
+        "method": "Review documented x402, AP2, ACP or other supported payment paths; inspect only approved public discovery and unsigned GET challenges."
+      },
+      {
+        "id": "payment_controls",
+        "dimension": "transact",
+        "method": "With owner-approved sandbox, review amount/currency, spending caps, authority, consent, confirmation, expiry, idempotency, receipts, refunds and revocation; never transact in public audit."
       }
     ]
   },
@@ -230,6 +455,51 @@
         "id": "api_capabilities",
         "dimension": "interact",
         "method": "Review declared API/OpenAPI/MCP protocol, supported operations, scopes, sandbox and trial flow."
+      },
+      {
+        "id": "brand_visibility",
+        "dimension": "discover",
+        "method": "Check named search results and independent listings; distinguish indexed pages from brand recognition."
+      },
+      {
+        "id": "customer_intent",
+        "dimension": "recommend",
+        "method": "Identify buyer problems and natural-language queries; label hypotheses separately from measured query demand."
+      },
+      {
+        "id": "competitor_intelligence",
+        "dimension": "recommend",
+        "method": "Compare primary-source product, price, availability and proof; do not call a brand-aware search a blind recommendation."
+      },
+      {
+        "id": "external_authority",
+        "dimension": "recommend",
+        "method": "Check independent reviews, directories, reporting and citations; absence in sampled results is not proof of absence."
+      },
+      {
+        "id": "conversion_readiness",
+        "dimension": "interact",
+        "method": "Trace customer install, booking, trial or checkout to the public destination without submitting."
+      },
+      {
+        "id": "commercial_roadmap",
+        "dimension": "govern",
+        "method": "Prioritize by buyer impact, dependencies, estimated effort, owners and 30/60/90-day acceptance criteria."
+      },
+      {
+        "id": "payment_applicability",
+        "dimension": "transact",
+        "method": "Determine whether the business needs ordinary checkout, commerce feeds or machine-to-machine paid API access."
+      },
+      {
+        "id": "agent_payment_protocols",
+        "dimension": "transact",
+        "method": "Review documented x402, AP2, ACP or other supported payment paths; inspect only approved public discovery and unsigned GET challenges."
+      },
+      {
+        "id": "payment_controls",
+        "dimension": "transact",
+        "method": "With owner-approved sandbox, review amount/currency, spending caps, authority, consent, confirmation, expiry, idempotency, receipts, refunds and revocation; never transact in public audit."
       }
     ]
   },
@@ -269,6 +539,51 @@
         "id": "credentials",
         "dimension": "recommend",
         "method": "Verify credentials, references, scope, rates and booking destination."
+      },
+      {
+        "id": "brand_visibility",
+        "dimension": "discover",
+        "method": "Check named search results and independent listings; distinguish indexed pages from brand recognition."
+      },
+      {
+        "id": "customer_intent",
+        "dimension": "recommend",
+        "method": "Identify buyer problems and natural-language queries; label hypotheses separately from measured query demand."
+      },
+      {
+        "id": "competitor_intelligence",
+        "dimension": "recommend",
+        "method": "Compare primary-source product, price, availability and proof; do not call a brand-aware search a blind recommendation."
+      },
+      {
+        "id": "external_authority",
+        "dimension": "recommend",
+        "method": "Check independent reviews, directories, reporting and citations; absence in sampled results is not proof of absence."
+      },
+      {
+        "id": "conversion_readiness",
+        "dimension": "interact",
+        "method": "Trace customer install, booking, trial or checkout to the public destination without submitting."
+      },
+      {
+        "id": "commercial_roadmap",
+        "dimension": "govern",
+        "method": "Prioritize by buyer impact, dependencies, estimated effort, owners and 30/60/90-day acceptance criteria."
+      },
+      {
+        "id": "payment_applicability",
+        "dimension": "transact",
+        "method": "Determine whether the business needs ordinary checkout, commerce feeds or machine-to-machine paid API access."
+      },
+      {
+        "id": "agent_payment_protocols",
+        "dimension": "transact",
+        "method": "Review documented x402, AP2, ACP or other supported payment paths; inspect only approved public discovery and unsigned GET challenges."
+      },
+      {
+        "id": "payment_controls",
+        "dimension": "transact",
+        "method": "With owner-approved sandbox, review amount/currency, spending caps, authority, consent, confirmation, expiry, idempotency, receipts, refunds and revocation; never transact in public audit."
       }
     ]
   },
@@ -308,6 +623,51 @@
         "id": "health_evidence",
         "dimension": "govern",
         "method": "Review authoritative evidence, approved claims, privacy and booking; no patient data or clinical tool calls."
+      },
+      {
+        "id": "brand_visibility",
+        "dimension": "discover",
+        "method": "Check named search results and independent listings; distinguish indexed pages from brand recognition."
+      },
+      {
+        "id": "customer_intent",
+        "dimension": "recommend",
+        "method": "Identify buyer problems and natural-language queries; label hypotheses separately from measured query demand."
+      },
+      {
+        "id": "competitor_intelligence",
+        "dimension": "recommend",
+        "method": "Compare primary-source product, price, availability and proof; do not call a brand-aware search a blind recommendation."
+      },
+      {
+        "id": "external_authority",
+        "dimension": "recommend",
+        "method": "Check independent reviews, directories, reporting and citations; absence in sampled results is not proof of absence."
+      },
+      {
+        "id": "conversion_readiness",
+        "dimension": "interact",
+        "method": "Trace customer install, booking, trial or checkout to the public destination without submitting."
+      },
+      {
+        "id": "commercial_roadmap",
+        "dimension": "govern",
+        "method": "Prioritize by buyer impact, dependencies, estimated effort, owners and 30/60/90-day acceptance criteria."
+      },
+      {
+        "id": "payment_applicability",
+        "dimension": "transact",
+        "method": "Determine whether the business needs ordinary checkout, commerce feeds or machine-to-machine paid API access."
+      },
+      {
+        "id": "agent_payment_protocols",
+        "dimension": "transact",
+        "method": "Review documented x402, AP2, ACP or other supported payment paths; inspect only approved public discovery and unsigned GET challenges."
+      },
+      {
+        "id": "payment_controls",
+        "dimension": "transact",
+        "method": "With owner-approved sandbox, review amount/currency, spending caps, authority, consent, confirmation, expiry, idempotency, receipts, refunds and revocation; never transact in public audit."
       }
     ]
   },
@@ -347,6 +707,51 @@
         "id": "availability",
         "dimension": "interact",
         "method": "Check published availability, menus, rates and reservation journey without booking."
+      },
+      {
+        "id": "brand_visibility",
+        "dimension": "discover",
+        "method": "Check named search results and independent listings; distinguish indexed pages from brand recognition."
+      },
+      {
+        "id": "customer_intent",
+        "dimension": "recommend",
+        "method": "Identify buyer problems and natural-language queries; label hypotheses separately from measured query demand."
+      },
+      {
+        "id": "competitor_intelligence",
+        "dimension": "recommend",
+        "method": "Compare primary-source product, price, availability and proof; do not call a brand-aware search a blind recommendation."
+      },
+      {
+        "id": "external_authority",
+        "dimension": "recommend",
+        "method": "Check independent reviews, directories, reporting and citations; absence in sampled results is not proof of absence."
+      },
+      {
+        "id": "conversion_readiness",
+        "dimension": "interact",
+        "method": "Trace customer install, booking, trial or checkout to the public destination without submitting."
+      },
+      {
+        "id": "commercial_roadmap",
+        "dimension": "govern",
+        "method": "Prioritize by buyer impact, dependencies, estimated effort, owners and 30/60/90-day acceptance criteria."
+      },
+      {
+        "id": "payment_applicability",
+        "dimension": "transact",
+        "method": "Determine whether the business needs ordinary checkout, commerce feeds or machine-to-machine paid API access."
+      },
+      {
+        "id": "agent_payment_protocols",
+        "dimension": "transact",
+        "method": "Review documented x402, AP2, ACP or other supported payment paths; inspect only approved public discovery and unsigned GET challenges."
+      },
+      {
+        "id": "payment_controls",
+        "dimension": "transact",
+        "method": "With owner-approved sandbox, review amount/currency, spending caps, authority, consent, confirmation, expiry, idempotency, receipts, refunds and revocation; never transact in public audit."
       }
     ]
   },
@@ -386,6 +791,51 @@
         "id": "financial_claims",
         "dimension": "govern",
         "method": "Review published product terms, authorization, regulatory review and consent; no account access or transactions."
+      },
+      {
+        "id": "brand_visibility",
+        "dimension": "discover",
+        "method": "Check named search results and independent listings; distinguish indexed pages from brand recognition."
+      },
+      {
+        "id": "customer_intent",
+        "dimension": "recommend",
+        "method": "Identify buyer problems and natural-language queries; label hypotheses separately from measured query demand."
+      },
+      {
+        "id": "competitor_intelligence",
+        "dimension": "recommend",
+        "method": "Compare primary-source product, price, availability and proof; do not call a brand-aware search a blind recommendation."
+      },
+      {
+        "id": "external_authority",
+        "dimension": "recommend",
+        "method": "Check independent reviews, directories, reporting and citations; absence in sampled results is not proof of absence."
+      },
+      {
+        "id": "conversion_readiness",
+        "dimension": "interact",
+        "method": "Trace customer install, booking, trial or checkout to the public destination without submitting."
+      },
+      {
+        "id": "commercial_roadmap",
+        "dimension": "govern",
+        "method": "Prioritize by buyer impact, dependencies, estimated effort, owners and 30/60/90-day acceptance criteria."
+      },
+      {
+        "id": "payment_applicability",
+        "dimension": "transact",
+        "method": "Determine whether the business needs ordinary checkout, commerce feeds or machine-to-machine paid API access."
+      },
+      {
+        "id": "agent_payment_protocols",
+        "dimension": "transact",
+        "method": "Review documented x402, AP2, ACP or other supported payment paths; inspect only approved public discovery and unsigned GET challenges."
+      },
+      {
+        "id": "payment_controls",
+        "dimension": "transact",
+        "method": "With owner-approved sandbox, review amount/currency, spending caps, authority, consent, confirmation, expiry, idempotency, receipts, refunds and revocation; never transact in public audit."
       }
     ]
   },
@@ -425,6 +875,51 @@
         "id": "education_catalog",
         "dimension": "understand",
         "method": "Verify course catalog, fees, admission, safeguarding and application destinations."
+      },
+      {
+        "id": "brand_visibility",
+        "dimension": "discover",
+        "method": "Check named search results and independent listings; distinguish indexed pages from brand recognition."
+      },
+      {
+        "id": "customer_intent",
+        "dimension": "recommend",
+        "method": "Identify buyer problems and natural-language queries; label hypotheses separately from measured query demand."
+      },
+      {
+        "id": "competitor_intelligence",
+        "dimension": "recommend",
+        "method": "Compare primary-source product, price, availability and proof; do not call a brand-aware search a blind recommendation."
+      },
+      {
+        "id": "external_authority",
+        "dimension": "recommend",
+        "method": "Check independent reviews, directories, reporting and citations; absence in sampled results is not proof of absence."
+      },
+      {
+        "id": "conversion_readiness",
+        "dimension": "interact",
+        "method": "Trace customer install, booking, trial or checkout to the public destination without submitting."
+      },
+      {
+        "id": "commercial_roadmap",
+        "dimension": "govern",
+        "method": "Prioritize by buyer impact, dependencies, estimated effort, owners and 30/60/90-day acceptance criteria."
+      },
+      {
+        "id": "payment_applicability",
+        "dimension": "transact",
+        "method": "Determine whether the business needs ordinary checkout, commerce feeds or machine-to-machine paid API access."
+      },
+      {
+        "id": "agent_payment_protocols",
+        "dimension": "transact",
+        "method": "Review documented x402, AP2, ACP or other supported payment paths; inspect only approved public discovery and unsigned GET challenges."
+      },
+      {
+        "id": "payment_controls",
+        "dimension": "transact",
+        "method": "With owner-approved sandbox, review amount/currency, spending caps, authority, consent, confirmation, expiry, idempotency, receipts, refunds and revocation; never transact in public audit."
       }
     ]
   },
@@ -464,6 +959,51 @@
         "id": "sports_product",
         "dimension": "understand",
         "method": "Verify supported sports, app platform/install links, beta status, methodology and youth privacy."
+      },
+      {
+        "id": "brand_visibility",
+        "dimension": "discover",
+        "method": "Check named search results and independent listings; distinguish indexed pages from brand recognition."
+      },
+      {
+        "id": "customer_intent",
+        "dimension": "recommend",
+        "method": "Identify buyer problems and natural-language queries; label hypotheses separately from measured query demand."
+      },
+      {
+        "id": "competitor_intelligence",
+        "dimension": "recommend",
+        "method": "Compare primary-source product, price, availability and proof; do not call a brand-aware search a blind recommendation."
+      },
+      {
+        "id": "external_authority",
+        "dimension": "recommend",
+        "method": "Check independent reviews, directories, reporting and citations; absence in sampled results is not proof of absence."
+      },
+      {
+        "id": "conversion_readiness",
+        "dimension": "interact",
+        "method": "Trace customer install, booking, trial or checkout to the public destination without submitting."
+      },
+      {
+        "id": "commercial_roadmap",
+        "dimension": "govern",
+        "method": "Prioritize by buyer impact, dependencies, estimated effort, owners and 30/60/90-day acceptance criteria."
+      },
+      {
+        "id": "payment_applicability",
+        "dimension": "transact",
+        "method": "Determine whether the business needs ordinary checkout, commerce feeds or machine-to-machine paid API access."
+      },
+      {
+        "id": "agent_payment_protocols",
+        "dimension": "transact",
+        "method": "Review documented x402, AP2, ACP or other supported payment paths; inspect only approved public discovery and unsigned GET challenges."
+      },
+      {
+        "id": "payment_controls",
+        "dimension": "transact",
+        "method": "With owner-approved sandbox, review amount/currency, spending caps, authority, consent, confirmation, expiry, idempotency, receipts, refunds and revocation; never transact in public audit."
       }
     ]
   }

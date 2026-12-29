@@ -2,6 +2,7 @@
 import argparse
 import hashlib
 from framework import PROFILES, assess, read_lighthouse
+from payments import inspect_payment
 import datetime
 import http.client
 import ipaddress
@@ -217,6 +218,8 @@ def provider_policy(body):
 def inspect(path, accept, status, headers, data):
     mime = headers.get_content_type()
     result = dict(status=status, media_type=mime, bytes_read=len(data), sha256=hashlib.sha256(data).hexdigest())
+    if status == 402 or headers.get_all("PAYMENT-REQUIRED", []):
+        result["payment"] = inspect_payment(status, headers, data)
     if status != 200 or len(data) > LIMIT:
         return dict(result, review="Check status or response size manually")
     body = data.decode("utf-8-sig", "replace").strip()
@@ -281,7 +284,7 @@ def inspect(path, accept, status, headers, data):
     return result
 
 
-def audit(url, profile="general", pages=(), lighthouse=None):
+def audit(url, profile="general", pages=(), lighthouse=None, payment_paths=()):
     host = target(url)
     ip = resolve(host)
     checks = {}
@@ -292,13 +295,19 @@ def audit(url, profile="general", pages=(), lighthouse=None):
         if not re.fullmatch(r"/[A-Za-z0-9_/-]{1,160}",path) or "//" in path:
             raise ValueError("Use explicit public page paths without queries, fragments or encoded characters")
         extra.append(("page:"+path,path,"text/html"))
+    if len(payment_paths)>5:
+        raise ValueError("At most five explicit declared public payment paths")
+    for path in payment_paths:
+        if not re.fullmatch(r"/[A-Za-z0-9_/-]{1,160}",path) or "//" in path:
+            raise ValueError("Use explicit same-origin public GET payment paths without credentials, queries or fragments")
+        extra.append(("payment:"+path,path,"application/json"))
     if len(pages)>10:
         raise ValueError("At most ten explicit public pages")
     for name, path, accept in PROBES+tuple(extra):
         conn = PublicConnection(host, timeout=10)
         conn.ip = ip
         try:
-            conn.request("GET", path, headers={"Accept": accept, "User-Agent": "WhyThenAgentReady/0.2"})
+            conn.request("GET", path, headers={"Accept": accept, "User-Agent": "WhyThenAgentReady/0.4"})
             r = conn.getresponse()
             checks[name] = inspect(path, accept, r.status, r.headers, r.read(LIMIT + 1))
         except (OSError, http.client.HTTPException, ValueError, AssertionError) as exc:
@@ -306,7 +315,7 @@ def audit(url, profile="general", pages=(), lighthouse=None):
         finally:
             conn.close()
     return dict(origin=url, utc=datetime.datetime.now(datetime.timezone.utc).isoformat(),
-                schema_version=3, checks=checks, framework=assess(checks,profile,lighthouse))
+                schema_version=4, checks=checks, framework=assess(checks,profile,lighthouse))
 
 
 if __name__ == "__main__":
@@ -315,6 +324,7 @@ if __name__ == "__main__":
     parser.add_argument("--profile", choices=sorted(PROFILES), default="general")
     parser.add_argument("--page", action="append", default=[], help="Explicit public same-origin page path (max ten)")
     parser.add_argument("--lighthouse-json", type=Path, help="Import a local Lighthouse report for the audited URL")
+    parser.add_argument("--payment-path", action="append", default=[], help="Owner-approved declared public GET payment endpoint; unsigned request only, max five")
     parser.add_argument("--plan", action="store_true", help="Print agent workflow in dependency order")
     args = parser.parse_args()
     if args.plan:
@@ -323,7 +333,7 @@ if __name__ == "__main__":
             print(name, "<-", ", ".join(graph[name]) or "start")
     elif args.url:
         try:
-            report = audit(args.url,args.profile,args.page,read_lighthouse(args.lighthouse_json,args.url) if args.lighthouse_json else None)
+            report = audit(args.url,args.profile,args.page,read_lighthouse(args.lighthouse_json,args.url) if args.lighthouse_json else None,args.payment_path)
         except (OSError, ValueError) as exc:
             parser.error(str(exc))
         print(json.dumps(report, indent=2))

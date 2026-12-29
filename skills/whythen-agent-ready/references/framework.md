@@ -1,8 +1,8 @@
 # Why Then Agent Readiness Framework
 
-Five dimensions: **Discover** (find the business), **Understand** (accurate usable facts),
+Six dimensions: **Discover** (find the business), **Understand** (accurate usable facts),
 **Recommend** (credible buyer shortlist), **Interact** (safe customer journey),
-**Govern** (access, control, security and measurement).
+**Transact** (optional payment and commerce readiness), **Govern** (access, control, security and measurement). See [transaction readiness](payments.md) and [commercial assessment](commercial.md).
 
 Choose a profile from profiles.json. The general profile fits any public site. Use a
 small-business, startup, enterprise or industry profile for relevant follow-up checks.

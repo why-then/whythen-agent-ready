@@ -5,7 +5,7 @@ root = Path(__file__).resolve().parent
 skill = root / "skills/whythen-agent-ready"
 with ZipFile(root / "whythen-agent-ready.zip", "w", ZIP_DEFLATED) as package:
     for name in ("SKILL.md", "agents/openai.yaml", "references/buyer.md", "references/changes.md",
-                 "references/dag.json", "references/profiles.json", "references/framework.md", "references/benchmark.json", "scripts/framework.py", "scripts/audit.py", "scripts/build_agents.py",
+                 "references/dag.json", "references/profiles.json", "references/framework.md", "references/benchmark.json", "scripts/framework.py", "scripts/payments.py", "scripts/report.py", "references/payments.md", "references/commercial.md", "scripts/audit.py", "scripts/build_agents.py",
                  "references/agents.md", "references/readiness.md", "assets/example.json", "assets/server.py",
                  "assets/requirements.txt", "assets/open-assessment.js"):
         package.write(skill / name, f"{skill.name}/{name}")

@@ -2,6 +2,8 @@
 import json
 from pathlib import Path
 
+DIMENSIONS = ("discover","understand","recommend","interact","transact","govern")
+
 PROFILES = json.loads((Path(__file__).resolve().parents[1] / "references/profiles.json").read_text())
 
 def finding(id, dimension, state, evidence, priority=None, action=None):
@@ -56,13 +58,22 @@ def assess(checks, profile="general", lighthouse=None):
     add("markdown_negotiation","understand","observed" if m.get("representation_candidate") and m.get("vary_accept") else "review",
         {"status":m.get("status"),"representation_candidate":m.get("representation_candidate"),"vary_accept":m.get("vary_accept")},
         "P2","Optional: serve equivalent Markdown with Vary: Accept if negotiation is implemented.")
+    # Never infer payment support from ordinary HTTP 200 or file presence.
+    payment_observations = [(key,c) for key,c in checks.items() if key.startswith("payment:") or "payment" in c]
+    for key,c in payment_observations:
+        p = c.get("payment",{})
+        state = "observed" if p.get("state") == "challenge_candidate" else "review"
+        add("x402:"+key,"transact",state,{"status":c.get("status"),"challenge":p},
+            "P2" if state=="review" else None,"Review declared endpoint; verify authorized sandbox flow separately.")
+    if not payment_observations:
+        add("x402","transact","untested",{"method":"No declared payment GET endpoint supplied; no x402 challenge observed on tested URLs."})
     # Profile topics deliberately remain untested until evidence is collected.
     for item in PROFILES[profile]["manual"]:
         add(item["id"],item["dimension"],"untested",{"method":item["method"]})
     add("lighthouse","interact","review" if lighthouse else "untested",lighthouse or {"method":"Import a Lighthouse JSON report for this same URL; inspect agentic browsing, accessibility, CLS and tool registration."})
     return {"profile":profile,"findings":out,"summary":{s:sum(x["state"]==s for x in out)
             for s in ("observed","finding","review","optional_absent","untested")},
-            "maturity":{d:{"level":None,"reason":"Manual evidence and acceptance checks required"} for d in ("discover","understand","recommend","interact","govern")}}
+            "maturity":{d:{"level":None,"reason":"Manual evidence and acceptance checks required"} for d in DIMENSIONS}}
 
 def read_lighthouse(path, origin):
     """Import local report only; verify origin and preserve unavailable categories."""

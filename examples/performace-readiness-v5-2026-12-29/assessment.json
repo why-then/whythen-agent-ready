@@ -1,0 +1,1284 @@
+{
+  "schema_version": "1.0.0",
+  "toolkit_version": "0.5.0",
+  "origin": "https://performace.app/",
+  "audit_utc": "2026-12-29T17:43:13.600405+00:00",
+  "profile": "sports-technology",
+  "business": {
+    "name": "PerformAce",
+    "audience": "Youth athletes, parents and coaches",
+    "goal": "More appropriate app installs and sustained product use by families and coaches.",
+    "model": "Early iOS beta / youth sports science platform; current paid offer unconfirmed."
+  },
+  "scope": {
+    "http_probes": 22,
+    "http_responses": 22,
+    "read_only": true,
+    "agent_first": "Humans and authorized agents are first-class users. Prioritize discoverability, accurate retrieval, safe action, optional transactions and governance."
+  },
+  "findings": [
+    {
+      "id": "robots",
+      "dimension": "discover",
+      "section": "technical-audit",
+      "status": "pass",
+      "priority": null,
+      "title": "robots",
+      "evidence": [
+        {
+          "method": "automated",
+          "source": "https://performace.app/",
+          "observed_at": "2026-12-29T17:43:13.600405+00:00",
+          "detail": "{\"status\":200,\"media_type\":\"text/plain\"}"
+        }
+      ],
+      "action": null,
+      "impact": null,
+      "owner": null,
+      "effort": null,
+      "dependencies": [],
+      "acceptance": null,
+      "rollback": null,
+      "phase": null
+    },
+    {
+      "id": "sitemap",
+      "dimension": "discover",
+      "section": "technical-audit",
+      "status": "fail",
+      "priority": "P1",
+      "title": "Serve a valid XML sitemap",
+      "evidence": [
+        {
+          "method": "automated",
+          "source": "https://performace.app/",
+          "observed_at": "2026-12-29T17:43:13.600405+00:00",
+          "detail": "{\"status\":200,\"media_type\":\"text/html\"}"
+        }
+      ],
+      "action": "Serve real XML at /sitemap.xml with only canonical public routes; reference it in robots.txt.",
+      "impact": "Agent retrieval and buyer navigation quality; shared root causes should be grouped in implementation.",
+      "owner": "Web engineering",
+      "effort": "S",
+      "dependencies": [],
+      "acceptance": "GET responds 200 with valid sitemap XML; listed routes return correct status and content.",
+      "rollback": "Revert route configuration / content change and verify prior working routes.",
+      "phase": "30"
+    },
+    {
+      "id": "llms",
+      "dimension": "understand",
+      "section": "technical-audit",
+      "status": "review",
+      "priority": "P2",
+      "title": "Llms — representation review",
+      "evidence": [
+        {
+          "method": "automated",
+          "source": "https://performace.app/",
+          "observed_at": "2026-12-29T17:43:13.600405+00:00",
+          "detail": "{\"status\":200,\"media_type\":\"text/html\"}"
+        }
+      ],
+      "action": "If relevant, serve a real documented representation with correct media type; otherwise return honest 404 rather than SPA shell.",
+      "impact": "Agent retrieval and buyer navigation quality; shared root causes should be grouped in implementation.",
+      "owner": "Web engineering",
+      "effort": "S",
+      "dependencies": [],
+      "acceptance": "Declared optional interface returns valid content or honest unavailable status; no forced protocol adoption.",
+      "rollback": "Revert route configuration / content change and verify prior working routes.",
+      "phase": "60"
+    },
+    {
+      "id": "llm_singular",
+      "dimension": "understand",
+      "section": "technical-audit",
+      "status": "review",
+      "priority": "P2",
+      "title": "Llm Singular — representation review",
+      "evidence": [
+        {
+          "method": "automated",
+          "source": "https://performace.app/",
+          "observed_at": "2026-12-29T17:43:13.600405+00:00",
+          "detail": "{\"status\":200,\"media_type\":\"text/html\"}"
+        }
+      ],
+      "action": "If relevant, serve a real documented representation with correct media type; otherwise return honest 404 rather than SPA shell.",
+      "impact": "Agent retrieval and buyer navigation quality; shared root causes should be grouped in implementation.",
+      "owner": "Web engineering",
+      "effort": "S",
+      "dependencies": [],
+      "acceptance": "Declared optional interface returns valid content or honest unavailable status; no forced protocol adoption.",
+      "rollback": "Revert route configuration / content change and verify prior working routes.",
+      "phase": "60"
+    },
+    {
+      "id": "llms_full",
+      "dimension": "understand",
+      "section": "technical-audit",
+      "status": "review",
+      "priority": "P2",
+      "title": "Llms Full — representation review",
+      "evidence": [
+        {
+          "method": "automated",
+          "source": "https://performace.app/",
+          "observed_at": "2026-12-29T17:43:13.600405+00:00",
+          "detail": "{\"status\":200,\"media_type\":\"text/html\"}"
+        }
+      ],
+      "action": "If relevant, serve a real documented representation with correct media type; otherwise return honest 404 rather than SPA shell.",
+      "impact": "Agent retrieval and buyer navigation quality; shared root causes should be grouped in implementation.",
+      "owner": "Web engineering",
+      "effort": "S",
+      "dependencies": [],
+      "acceptance": "Declared optional interface returns valid content or honest unavailable status; no forced protocol adoption.",
+      "rollback": "Revert route configuration / content change and verify prior working routes.",
+      "phase": "60"
+    },
+    {
+      "id": "index_markdown",
+      "dimension": "understand",
+      "section": "technical-audit",
+      "status": "review",
+      "priority": "P2",
+      "title": "Index Markdown — representation review",
+      "evidence": [
+        {
+          "method": "automated",
+          "source": "https://performace.app/",
+          "observed_at": "2026-12-29T17:43:13.600405+00:00",
+          "detail": "{\"status\":200,\"media_type\":\"text/html\"}"
+        }
+      ],
+      "action": "If relevant, serve a real documented representation with correct media type; otherwise return honest 404 rather than SPA shell.",
+      "impact": "Agent retrieval and buyer navigation quality; shared root causes should be grouped in implementation.",
+      "owner": "Web engineering",
+      "effort": "S",
+      "dependencies": [],
+      "acceptance": "Declared optional interface returns valid content or honest unavailable status; no forced protocol adoption.",
+      "rollback": "Revert route configuration / content change and verify prior working routes.",
+      "phase": "60"
+    },
+    {
+      "id": "index_html_markdown",
+      "dimension": "understand",
+      "section": "technical-audit",
+      "status": "review",
+      "priority": "P2",
+      "title": "Index Html Markdown — representation review",
+      "evidence": [
+        {
+          "method": "automated",
+          "source": "https://performace.app/",
+          "observed_at": "2026-12-29T17:43:13.600405+00:00",
+          "detail": "{\"status\":200,\"media_type\":\"text/html\"}"
+        }
+      ],
+      "action": "If relevant, serve a real documented representation with correct media type; otherwise return honest 404 rather than SPA shell.",
+      "impact": "Agent retrieval and buyer navigation quality; shared root causes should be grouped in implementation.",
+      "owner": "Web engineering",
+      "effort": "S",
+      "dependencies": [],
+      "acceptance": "Declared optional interface returns valid content or honest unavailable status; no forced protocol adoption.",
+      "rollback": "Revert route configuration / content change and verify prior working routes.",
+      "phase": "60"
+    },
+    {
+      "id": "visitor_skill_index",
+      "dimension": "interact",
+      "section": "agent-interoperability",
+      "status": "review",
+      "priority": "P2",
+      "title": "Visitor Skill Index — representation review",
+      "evidence": [
+        {
+          "method": "automated",
+          "source": "https://performace.app/",
+          "observed_at": "2026-12-29T17:43:13.600405+00:00",
+          "detail": "{\"status\":200,\"media_type\":\"text/html\"}"
+        }
+      ],
+      "action": "If relevant, serve a real documented representation with correct media type; otherwise return honest 404 rather than SPA shell.",
+      "impact": "Agent retrieval and buyer navigation quality; shared root causes should be grouped in implementation.",
+      "owner": "Web engineering",
+      "effort": "S",
+      "dependencies": [],
+      "acceptance": "Declared optional interface returns valid content or honest unavailable status; no forced protocol adoption.",
+      "rollback": "Revert route configuration / content change and verify prior working routes.",
+      "phase": "90"
+    },
+    {
+      "id": "a2a_card",
+      "dimension": "interact",
+      "section": "agent-interoperability",
+      "status": "review",
+      "priority": "P2",
+      "title": "A2A Card — representation review",
+      "evidence": [
+        {
+          "method": "automated",
+          "source": "https://performace.app/",
+          "observed_at": "2026-12-29T17:43:13.600405+00:00",
+          "detail": "{\"status\":200,\"media_type\":\"text/html\"}"
+        }
+      ],
+      "action": "If relevant, serve a real documented representation with correct media type; otherwise return honest 404 rather than SPA shell.",
+      "impact": "Agent retrieval and buyer navigation quality; shared root causes should be grouped in implementation.",
+      "owner": "Web engineering",
+      "effort": "S",
+      "dependencies": [],
+      "acceptance": "Declared optional interface returns valid content or honest unavailable status; no forced protocol adoption.",
+      "rollback": "Revert route configuration / content change and verify prior working routes.",
+      "phase": "90"
+    },
+    {
+      "id": "raw_html",
+      "dimension": "understand",
+      "section": "technical-audit",
+      "status": "fail",
+      "priority": "P1",
+      "title": "Deliver meaningful initial HTML",
+      "evidence": [
+        {
+          "method": "automated",
+          "source": "https://performace.app/",
+          "observed_at": "2026-12-29T17:43:13.600405+00:00",
+          "detail": "{\"body_words\":0,\"body_headings\":0,\"body_links\":0,\"canonical_urls\":[\"https://performace.app/\"],\"schema_summary\":[{\"@type\":\"Organization\"},{\"@type\":\"WebSite\"},{\"@type\":\"SoftwareApplication\",\"operatingSystem\":\"iOS, Android, Web\",\"offers\":{\"price\":\"0\",\"priceCurrency\":\"USD\",\"availability\":\"https://schema.org/ComingSoon\"},\"aggregateRating\":{\"ratingValue\":\"5\",\"ratingCount\":\"1\"}},{\"@type\":\"FAQPage\"}]}"
+        }
+      ],
+      "action": "SSR or prerender public marketing routes with main text, headings, links and route-specific metadata; retain app behavior.",
+      "impact": "Agent retrieval and buyer navigation quality; shared root causes should be grouped in implementation.",
+      "owner": "Web engineering",
+      "effort": "L",
+      "dependencies": [],
+      "acceptance": "Non-JS GET exposes real content and route-specific canonical; human and crawler content agree.",
+      "rollback": "Revert route configuration / content change and verify prior working routes.",
+      "phase": "30"
+    },
+    {
+      "id": "structured_data",
+      "dimension": "understand",
+      "section": "technical-audit",
+      "status": "review",
+      "priority": "P1",
+      "title": "Align application structured data",
+      "evidence": [
+        {
+          "method": "automated",
+          "source": "https://performace.app/",
+          "observed_at": "2026-12-29T17:43:13.600405+00:00",
+          "detail": "[{\"@type\":\"Organization\"},{\"@type\":\"WebSite\"},{\"@type\":\"SoftwareApplication\",\"operatingSystem\":\"iOS, Android, Web\",\"offers\":{\"price\":\"0\",\"priceCurrency\":\"USD\",\"availability\":\"https://schema.org/ComingSoon\"},\"aggregateRating\":{\"ratingValue\":\"5\",\"ratingCount\":\"1\"}},{\"@type\":\"FAQPage\"}]"
+        }
+      ],
+      "action": "Set real platform, pricing and availability only after product verification.",
+      "impact": "Agent retrieval and buyer navigation quality; shared root causes should be grouped in implementation.",
+      "owner": "Web engineering",
+      "effort": "S",
+      "dependencies": [],
+      "acceptance": "Validated JSON-LD agrees with visible and approved product facts.",
+      "rollback": "Revert route configuration / content change and verify prior working routes.",
+      "phase": "30"
+    },
+    {
+      "id": "page:/faq",
+      "dimension": "discover",
+      "section": "technical-audit",
+      "status": "review",
+      "priority": "P1",
+      "title": "Verify distinct public HTML: /faq",
+      "evidence": [
+        {
+          "method": "automated",
+          "source": "https://performace.app/",
+          "observed_at": "2026-12-29T17:43:13.600405+00:00",
+          "detail": "{\"same_response_as_homepage\":true}"
+        }
+      ],
+      "action": "Publish unique initial document, metadata and canonical for this real route or remove/redirect intentionally absent route.",
+      "impact": "Agent retrieval and buyer navigation quality; shared root causes should be grouped in implementation.",
+      "owner": "Web engineering",
+      "effort": "M",
+      "dependencies": [],
+      "acceptance": "Check HTTP response is route-specific and semantically correct; intended nonexistent route returns 404.",
+      "rollback": "Revert route configuration / content change and verify prior working routes.",
+      "phase": "30"
+    },
+    {
+      "id": "page:/how",
+      "dimension": "discover",
+      "section": "technical-audit",
+      "status": "review",
+      "priority": "P1",
+      "title": "Verify distinct public HTML: /how",
+      "evidence": [
+        {
+          "method": "automated",
+          "source": "https://performace.app/",
+          "observed_at": "2026-12-29T17:43:13.600405+00:00",
+          "detail": "{\"same_response_as_homepage\":true}"
+        }
+      ],
+      "action": "Publish unique initial document, metadata and canonical for this real route or remove/redirect intentionally absent route.",
+      "impact": "Agent retrieval and buyer navigation quality; shared root causes should be grouped in implementation.",
+      "owner": "Web engineering",
+      "effort": "M",
+      "dependencies": [],
+      "acceptance": "Check HTTP response is route-specific and semantically correct; intended nonexistent route returns 404.",
+      "rollback": "Revert route configuration / content change and verify prior working routes.",
+      "phase": "30"
+    },
+    {
+      "id": "page:/coaches",
+      "dimension": "discover",
+      "section": "technical-audit",
+      "status": "review",
+      "priority": "P1",
+      "title": "Verify distinct public HTML: /coaches",
+      "evidence": [
+        {
+          "method": "automated",
+          "source": "https://performace.app/",
+          "observed_at": "2026-12-29T17:43:13.600405+00:00",
+          "detail": "{\"same_response_as_homepage\":true}"
+        }
+      ],
+      "action": "Publish unique initial document, metadata and canonical for this real route or remove/redirect intentionally absent route.",
+      "impact": "Agent retrieval and buyer navigation quality; shared root causes should be grouped in implementation.",
+      "owner": "Web engineering",
+      "effort": "M",
+      "dependencies": [],
+      "acceptance": "Check HTTP response is route-specific and semantically correct; intended nonexistent route returns 404.",
+      "rollback": "Revert route configuration / content change and verify prior working routes.",
+      "phase": "30"
+    },
+    {
+      "id": "page:/parents",
+      "dimension": "discover",
+      "section": "technical-audit",
+      "status": "review",
+      "priority": "P1",
+      "title": "Verify distinct public HTML: /parents",
+      "evidence": [
+        {
+          "method": "automated",
+          "source": "https://performace.app/",
+          "observed_at": "2026-12-29T17:43:13.600405+00:00",
+          "detail": "{\"same_response_as_homepage\":true}"
+        }
+      ],
+      "action": "Publish unique initial document, metadata and canonical for this real route or remove/redirect intentionally absent route.",
+      "impact": "Agent retrieval and buyer navigation quality; shared root causes should be grouped in implementation.",
+      "owner": "Web engineering",
+      "effort": "M",
+      "dependencies": [],
+      "acceptance": "Check HTTP response is route-specific and semantically correct; intended nonexistent route returns 404.",
+      "rollback": "Revert route configuration / content change and verify prior working routes.",
+      "phase": "30"
+    },
+    {
+      "id": "page:/pricing",
+      "dimension": "discover",
+      "section": "technical-audit",
+      "status": "review",
+      "priority": "P1",
+      "title": "Verify distinct public HTML: /pricing",
+      "evidence": [
+        {
+          "method": "automated",
+          "source": "https://performace.app/",
+          "observed_at": "2026-12-29T17:43:13.600405+00:00",
+          "detail": "{\"same_response_as_homepage\":true}"
+        }
+      ],
+      "action": "Publish unique initial document, metadata and canonical for this real route or remove/redirect intentionally absent route.",
+      "impact": "Agent retrieval and buyer navigation quality; shared root causes should be grouped in implementation.",
+      "owner": "Web engineering",
+      "effort": "M",
+      "dependencies": [],
+      "acceptance": "Check HTTP response is route-specific and semantically correct; intended nonexistent route returns 404.",
+      "rollback": "Revert route configuration / content change and verify prior working routes.",
+      "phase": "30"
+    },
+    {
+      "id": "page:/beta",
+      "dimension": "discover",
+      "section": "technical-audit",
+      "status": "review",
+      "priority": "P1",
+      "title": "Verify distinct public HTML: /beta",
+      "evidence": [
+        {
+          "method": "automated",
+          "source": "https://performace.app/",
+          "observed_at": "2026-12-29T17:43:13.600405+00:00",
+          "detail": "{\"same_response_as_homepage\":true}"
+        }
+      ],
+      "action": "Publish unique initial document, metadata and canonical for this real route or remove/redirect intentionally absent route.",
+      "impact": "Agent retrieval and buyer navigation quality; shared root causes should be grouped in implementation.",
+      "owner": "Web engineering",
+      "effort": "M",
+      "dependencies": [],
+      "acceptance": "Check HTTP response is route-specific and semantically correct; intended nonexistent route returns 404.",
+      "rollback": "Revert route configuration / content change and verify prior working routes.",
+      "phase": "30"
+    },
+    {
+      "id": "page:/privacy",
+      "dimension": "discover",
+      "section": "technical-audit",
+      "status": "review",
+      "priority": "P1",
+      "title": "Verify distinct public HTML: /privacy",
+      "evidence": [
+        {
+          "method": "automated",
+          "source": "https://performace.app/",
+          "observed_at": "2026-12-29T17:43:13.600405+00:00",
+          "detail": "{\"same_response_as_homepage\":true}"
+        }
+      ],
+      "action": "Publish unique initial document, metadata and canonical for this real route or remove/redirect intentionally absent route.",
+      "impact": "Agent retrieval and buyer navigation quality; shared root causes should be grouped in implementation.",
+      "owner": "Web engineering",
+      "effort": "M",
+      "dependencies": [],
+      "acceptance": "Check HTTP response is route-specific and semantically correct; intended nonexistent route returns 404.",
+      "rollback": "Revert route configuration / content change and verify prior working routes.",
+      "phase": "30"
+    },
+    {
+      "id": "page:/trust",
+      "dimension": "discover",
+      "section": "technical-audit",
+      "status": "review",
+      "priority": "P1",
+      "title": "Verify distinct public HTML: /trust",
+      "evidence": [
+        {
+          "method": "automated",
+          "source": "https://performace.app/",
+          "observed_at": "2026-12-29T17:43:13.600405+00:00",
+          "detail": "{\"same_response_as_homepage\":true}"
+        }
+      ],
+      "action": "Publish unique initial document, metadata and canonical for this real route or remove/redirect intentionally absent route.",
+      "impact": "Agent retrieval and buyer navigation quality; shared root causes should be grouped in implementation.",
+      "owner": "Web engineering",
+      "effort": "M",
+      "dependencies": [],
+      "acceptance": "Check HTTP response is route-specific and semantically correct; intended nonexistent route returns 404.",
+      "rollback": "Revert route configuration / content change and verify prior working routes.",
+      "phase": "30"
+    },
+    {
+      "id": "page:/ai-data",
+      "dimension": "discover",
+      "section": "technical-audit",
+      "status": "review",
+      "priority": "P1",
+      "title": "Verify distinct public HTML: /ai-data",
+      "evidence": [
+        {
+          "method": "automated",
+          "source": "https://performace.app/",
+          "observed_at": "2026-12-29T17:43:13.600405+00:00",
+          "detail": "{\"same_response_as_homepage\":true}"
+        }
+      ],
+      "action": "Publish unique initial document, metadata and canonical for this real route or remove/redirect intentionally absent route.",
+      "impact": "Agent retrieval and buyer navigation quality; shared root causes should be grouped in implementation.",
+      "owner": "Web engineering",
+      "effort": "M",
+      "dependencies": [],
+      "acceptance": "Check HTTP response is route-specific and semantically correct; intended nonexistent route returns 404.",
+      "rollback": "Revert route configuration / content change and verify prior working routes.",
+      "phase": "30"
+    },
+    {
+      "id": "page:/coppa",
+      "dimension": "discover",
+      "section": "technical-audit",
+      "status": "review",
+      "priority": "P1",
+      "title": "Verify distinct public HTML: /coppa",
+      "evidence": [
+        {
+          "method": "automated",
+          "source": "https://performace.app/",
+          "observed_at": "2026-12-29T17:43:13.600405+00:00",
+          "detail": "{\"same_response_as_homepage\":true}"
+        }
+      ],
+      "action": "Publish unique initial document, metadata and canonical for this real route or remove/redirect intentionally absent route.",
+      "impact": "Agent retrieval and buyer navigation quality; shared root causes should be grouped in implementation.",
+      "owner": "Web engineering",
+      "effort": "M",
+      "dependencies": [],
+      "acceptance": "Check HTTP response is route-specific and semantically correct; intended nonexistent route returns 404.",
+      "rollback": "Revert route configuration / content change and verify prior working routes.",
+      "phase": "30"
+    },
+    {
+      "id": "soft_404",
+      "dimension": "discover",
+      "section": "technical-audit",
+      "status": "fail",
+      "priority": "P1",
+      "title": "Return genuine 404 for missing paths",
+      "evidence": [
+        {
+          "method": "automated",
+          "source": "https://performace.app/",
+          "observed_at": "2026-12-29T17:43:13.600405+00:00",
+          "detail": "{\"status\":200,\"same_response_as_homepage\":true}"
+        }
+      ],
+      "action": "Separate SPA fallback from missing assets and unregistered URLs.",
+      "impact": "Agent retrieval and buyer navigation quality; shared root causes should be grouped in implementation.",
+      "owner": "Web engineering",
+      "effort": "M",
+      "dependencies": [],
+      "acceptance": "Unknown public path returns 404; legitimate routes render and assets resolve.",
+      "rollback": "Revert route configuration / content change and verify prior working routes.",
+      "phase": "30"
+    },
+    {
+      "id": "markdown_negotiation",
+      "dimension": "understand",
+      "section": "technical-audit",
+      "status": "review",
+      "priority": "P2",
+      "title": "Markdown Negotiation — representation review",
+      "evidence": [
+        {
+          "method": "automated",
+          "source": "https://performace.app/",
+          "observed_at": "2026-12-29T17:43:13.600405+00:00",
+          "detail": "{\"status\":200,\"representation_candidate\":false,\"vary_accept\":false}"
+        }
+      ],
+      "action": "If relevant, serve a real documented representation with correct media type; otherwise return honest 404 rather than SPA shell.",
+      "impact": "Agent retrieval and buyer navigation quality; shared root causes should be grouped in implementation.",
+      "owner": "Web engineering",
+      "effort": "S",
+      "dependencies": [],
+      "acceptance": "Declared optional interface returns valid content or honest unavailable status; no forced protocol adoption.",
+      "rollback": "Revert route configuration / content change and verify prior working routes.",
+      "phase": "60"
+    },
+    {
+      "id": "x402",
+      "dimension": "transact",
+      "section": "transaction-readiness",
+      "status": "untested",
+      "priority": null,
+      "title": "x402",
+      "evidence": [
+        {
+          "method": "automated",
+          "source": "https://performace.app/",
+          "observed_at": "2026-12-29T17:43:13.600405+00:00",
+          "detail": "{\"method\":\"No declared payment GET endpoint supplied; no x402 challenge observed on tested URLs.\"}"
+        }
+      ],
+      "action": null,
+      "impact": null,
+      "owner": null,
+      "effort": null,
+      "dependencies": [],
+      "acceptance": null,
+      "rollback": null,
+      "phase": null
+    },
+    {
+      "id": "blind_recommendations",
+      "dimension": "recommend",
+      "section": "ai-visibility",
+      "status": "untested",
+      "priority": null,
+      "title": "blind recommendations",
+      "evidence": [
+        {
+          "method": "automated",
+          "source": "https://performace.app/",
+          "observed_at": "2026-12-29T17:43:13.600405+00:00",
+          "detail": "{\"method\":\"Fresh unbranded searches in ChatGPT, Claude, Grok; capture citations, ordering and dates.\"}"
+        }
+      ],
+      "action": null,
+      "impact": null,
+      "owner": null,
+      "effort": null,
+      "dependencies": [],
+      "acceptance": null,
+      "rollback": null,
+      "phase": null
+    },
+    {
+      "id": "claim_ledger",
+      "dimension": "understand",
+      "section": "technical-audit",
+      "status": "review",
+      "priority": "P1",
+      "title": "Validate youth and AI claims",
+      "evidence": [
+        {
+          "method": "automated",
+          "source": "https://performace.app/",
+          "observed_at": "2026-12-29T17:43:13.600405+00:00",
+          "detail": "{\"method\":\"Compare visible claims, pricing, availability, evidence and independent sources.\"}"
+        },
+        {
+          "method": "public_search",
+          "source": "https://performace.app/faq",
+          "observed_at": "2026-12-29T17:49:06.981245+00:00",
+          "detail": "Indexed text describes video-based analysis, consent, no advertising use, and human decision authority. These are public claims, not tests of controls."
+        },
+        {
+          "method": "public_search",
+          "source": "https://apps.apple.com/us/app/performace/id6450515706",
+          "observed_at": "2026-12-29T17:49:06.981245+00:00",
+          "detail": "Apple privacy statement lists health/fitness and user content; developer-reported, not verified by Apple."
+        }
+      ],
+      "action": "Create approved capability and data-handling claim ledger; attach methodology, limitations and independently supportable proof.",
+      "impact": "Trust is central for families evaluating youth sport analysis.",
+      "owner": "Product / privacy",
+      "effort": "M",
+      "dependencies": [],
+      "acceptance": "Every material claim has dated evidence, approved language, limitation and public source.",
+      "rollback": "Revert the specific approved change; preserve verified prior behavior.",
+      "phase": "60"
+    },
+    {
+      "id": "browser_journey",
+      "dimension": "interact",
+      "section": "agent-interoperability",
+      "status": "untested",
+      "priority": null,
+      "title": "browser journey",
+      "evidence": [
+        {
+          "method": "automated",
+          "source": "https://performace.app/",
+          "observed_at": "2026-12-29T17:43:13.600405+00:00",
+          "detail": "{\"method\":\"Render navigation, accessibility labels, forms and safe CTA destinations; no submission.\"}"
+        }
+      ],
+      "action": null,
+      "impact": null,
+      "owner": null,
+      "effort": null,
+      "dependencies": [],
+      "acceptance": null,
+      "rollback": null,
+      "phase": null
+    },
+    {
+      "id": "traffic_governance",
+      "dimension": "govern",
+      "section": "security-governance",
+      "status": "untested",
+      "priority": null,
+      "title": "traffic governance",
+      "evidence": [
+        {
+          "method": "automated",
+          "source": "https://performace.app/",
+          "observed_at": "2026-12-29T17:43:13.600405+00:00",
+          "detail": "{\"method\":\"With owner access, inspect verified bot access, WAF decisions, training preferences and crawl logs.\"}"
+        }
+      ],
+      "action": null,
+      "impact": null,
+      "owner": null,
+      "effort": null,
+      "dependencies": [],
+      "acceptance": null,
+      "rollback": null,
+      "phase": null
+    },
+    {
+      "id": "citation_analytics",
+      "dimension": "recommend",
+      "section": "ai-visibility",
+      "status": "untested",
+      "priority": null,
+      "title": "citation analytics",
+      "evidence": [
+        {
+          "method": "automated",
+          "source": "https://performace.app/",
+          "observed_at": "2026-12-29T17:43:13.600405+00:00",
+          "detail": "{\"method\":\"With owner access, review Search Console, Bing AI Performance and referral attribution; unknown stays unknown.\"}"
+        }
+      ],
+      "action": null,
+      "impact": null,
+      "owner": null,
+      "effort": null,
+      "dependencies": [],
+      "acceptance": null,
+      "rollback": null,
+      "phase": null
+    },
+    {
+      "id": "agent_security",
+      "dimension": "govern",
+      "section": "security-governance",
+      "status": "untested",
+      "priority": null,
+      "title": "agent security",
+      "evidence": [
+        {
+          "method": "automated",
+          "source": "https://performace.app/",
+          "observed_at": "2026-12-29T17:43:13.600405+00:00",
+          "detail": "{\"method\":\"With authorization, review least privilege, injection defenses, consent, approvals, logs and data exposure; do not exploit live endpoints.\"}"
+        }
+      ],
+      "action": null,
+      "impact": null,
+      "owner": null,
+      "effort": null,
+      "dependencies": [],
+      "acceptance": null,
+      "rollback": null,
+      "phase": null
+    },
+    {
+      "id": "sports_product",
+      "dimension": "understand",
+      "section": "technical-audit",
+      "status": "review",
+      "priority": "P1",
+      "title": "Product and availability consistency",
+      "evidence": [
+        {
+          "method": "automated",
+          "source": "https://performace.app/",
+          "observed_at": "2026-12-29T17:43:13.600405+00:00",
+          "detail": "{\"method\":\"Verify supported sports, app platform/install links, beta status, methodology and youth privacy.\"}"
+        },
+        {
+          "method": "public_search",
+          "source": "https://performace.app/faq",
+          "observed_at": "2026-12-29T17:49:06.981245+00:00",
+          "detail": "Indexed FAQ describes youth athletes approximately 7–18, several initial sports, and video-derived movement analysis."
+        },
+        {
+          "method": "public_source",
+          "source": "https://itunes.apple.com/lookup?id=6450515706&country=us",
+          "observed_at": "2026-12-29T17:49:06.981245+00:00",
+          "detail": "Apple lookup returns free v1.0.1.1, release date 2024-04-09; does not establish current app features."
+        },
+        {
+          "method": "public_search",
+          "source": "https://apps.apple.com/us/app/performace/id6450515706",
+          "observed_at": "2026-12-29T17:49:06.981245+00:00",
+          "detail": "Listing describes iOS / Apple Watch and broader AI, AR, fitness positioning; beta page emphasizes youth. More recent functionality unverified."
+        }
+      ],
+      "action": "Align platform, supported sports, actual capabilities, availability and pricing across the live site, App Store, structured data and agent-readable output.",
+      "impact": "Unclear offering can make assistants or parents choose a better documented alternative.",
+      "owner": "Product / marketing",
+      "effort": "M",
+      "dependencies": [],
+      "acceptance": "Approved fact sheet matches all public channels; no unverified launch or feature claims.",
+      "rollback": "Revert the specific approved change; preserve verified prior behavior.",
+      "phase": "30"
+    },
+    {
+      "id": "brand_visibility",
+      "dimension": "discover",
+      "section": "ai-visibility",
+      "status": "pass",
+      "priority": null,
+      "title": "Named search surfaces PerformAce",
+      "evidence": [
+        {
+          "method": "automated",
+          "source": "https://performace.app/",
+          "observed_at": "2026-12-29T17:43:13.600405+00:00",
+          "detail": "{\"method\":\"Check named search results and independent listings; distinguish indexed pages from brand recognition.\"}"
+        },
+        {
+          "method": "public_search",
+          "source": "https://performace.app/",
+          "observed_at": "2026-12-29T17:49:06.981245+00:00",
+          "detail": "Named search surfaced home, beta, FAQ, and COPPA pages; indexed copies may differ from the live raw HTTP response."
+        }
+      ],
+      "action": null,
+      "impact": null,
+      "owner": null,
+      "effort": null,
+      "dependencies": [],
+      "acceptance": null,
+      "rollback": null,
+      "phase": null
+    },
+    {
+      "id": "customer_intent",
+      "dimension": "recommend",
+      "section": "ai-visibility",
+      "status": "review",
+      "priority": "P2",
+      "title": "Buyer intent hypotheses",
+      "evidence": [
+        {
+          "method": "automated",
+          "source": "https://performace.app/",
+          "observed_at": "2026-12-29T17:43:13.600405+00:00",
+          "detail": "{\"method\":\"Identify buyer problems and natural-language queries; label hypotheses separately from measured query demand.\"}"
+        },
+        {
+          "method": "other",
+          "source": "https://performace.app/faq",
+          "observed_at": "2026-12-29T17:49:06.981245+00:00",
+          "detail": "Proposed buyer questions derived from stated audience; no query volume or referral data measured."
+        }
+      ],
+      "action": "Validate the questions using independent unbranded provider sessions and first-party acquisition data.",
+      "impact": "Prioritize useful pages over generic AI keywords.",
+      "owner": "Marketing",
+      "effort": "S",
+      "dependencies": [],
+      "acceptance": "Capture exact prompts, dates, cited URLs, shortlisted brands and provider separately.",
+      "rollback": "Revert the specific approved change; preserve verified prior behavior.",
+      "phase": "60"
+    },
+    {
+      "id": "competitor_intelligence",
+      "dimension": "recommend",
+      "section": "competitor-analysis",
+      "status": "review",
+      "priority": "P2",
+      "title": "Competitor proof and pricing presentation",
+      "evidence": [
+        {
+          "method": "automated",
+          "source": "https://performace.app/",
+          "observed_at": "2026-12-29T17:43:13.600405+00:00",
+          "detail": "{\"method\":\"Compare primary-source product, price, availability and proof; do not call a brand-aware search a blind recommendation.\"}"
+        },
+        {
+          "method": "public_search",
+          "source": "https://onform.com/pricing/",
+          "observed_at": "2026-12-29T17:49:06.981245+00:00",
+          "detail": "Onform publishes coaching and athlete subscription choices, device availability distinctions, and organization pricing routes. Not a blind shortlist."
+        },
+        {
+          "method": "public_search",
+          "source": "https://help.coachnow.io/en/articles/18792155-compare-plans",
+          "observed_at": "2026-12-29T17:50:13.475549+00:00",
+          "detail": "CoachNow describes Analyze, PRO and Academy plans, video feedback, trial options and (Academy) scheduling, bookings and payments. Parent/athlete joining is documented separately."
+        }
+      ],
+      "action": "Compare the two documented alternatives using verified use cases, price, platform, onboarding and proof; publish fact-based differentiation and refresh as offers change.",
+      "impact": "A buyer needs comparable facts, not generic claims.",
+      "owner": "Marketing / product",
+      "effort": "M",
+      "dependencies": [],
+      "acceptance": "Current primary sources, dated comparison and no unsupported superiority claims.",
+      "rollback": "Revert the specific approved change; preserve verified prior behavior.",
+      "phase": "60"
+    },
+    {
+      "id": "external_authority",
+      "dimension": "recommend",
+      "section": "ai-visibility",
+      "status": "untested",
+      "priority": null,
+      "title": "external authority",
+      "evidence": [
+        {
+          "method": "automated",
+          "source": "https://performace.app/",
+          "observed_at": "2026-12-29T17:43:13.600405+00:00",
+          "detail": "{\"method\":\"Check independent reviews, directories, reporting and citations; absence in sampled results is not proof of absence.\"}"
+        }
+      ],
+      "action": null,
+      "impact": null,
+      "owner": null,
+      "effort": null,
+      "dependencies": [],
+      "acceptance": null,
+      "rollback": null,
+      "phase": null
+    },
+    {
+      "id": "conversion_readiness",
+      "dimension": "interact",
+      "section": "agent-interoperability",
+      "status": "fail",
+      "priority": "P0",
+      "title": "Beta install destination is broken",
+      "evidence": [
+        {
+          "method": "automated",
+          "source": "https://performace.app/",
+          "observed_at": "2026-12-29T17:43:13.600405+00:00",
+          "detail": "{\"method\":\"Trace customer install, booking, trial or checkout to the public destination without submitting.\"}"
+        },
+        {
+          "method": "public_source",
+          "source": "https://performace.app/assets/index-B5lR_4vr.js",
+          "observed_at": "2026-12-29T17:49:06.981245+00:00",
+          "detail": "Current public JavaScript bundle contains https://testflight.apple.com/join/XXXXXXX."
+        },
+        {
+          "method": "public_source",
+          "source": "https://testflight.apple.com/join/XXXXXXX",
+          "observed_at": "2026-12-29T17:49:06.981245+00:00",
+          "detail": "Fresh unsigned GET returned HTTP 404 with Not Found. No install or submission attempted."
+        },
+        {
+          "method": "public_search",
+          "source": "https://performace.app/beta",
+          "observed_at": "2026-12-29T17:49:06.981245+00:00",
+          "detail": "Search result crawled 4 days ago describes iOS beta and TestFlight CTA."
+        }
+      ],
+      "action": "Replace the placeholder with the owner-verified active invitation, or use a truthful waitlist CTA until beta opens. Keep agent-visible CTA and destination aligned.",
+      "impact": "A buyer or agent cannot finish the advertised install path.",
+      "owner": "Product / iOS",
+      "effort": "S",
+      "dependencies": [],
+      "acceptance": "Both beta CTAs resolve to a verified active invitation or a functioning waitlist without misleading copy.",
+      "rollback": "Revert the specific approved change; preserve verified prior behavior.",
+      "phase": "30"
+    },
+    {
+      "id": "commercial_roadmap",
+      "dimension": "govern",
+      "section": "security-governance",
+      "status": "untested",
+      "priority": null,
+      "title": "commercial roadmap",
+      "evidence": [
+        {
+          "method": "automated",
+          "source": "https://performace.app/",
+          "observed_at": "2026-12-29T17:43:13.600405+00:00",
+          "detail": "{\"method\":\"Prioritize by buyer impact, dependencies, estimated effort, owners and 30/60/90-day acceptance criteria.\"}"
+        }
+      ],
+      "action": null,
+      "impact": null,
+      "owner": null,
+      "effort": null,
+      "dependencies": [],
+      "acceptance": null,
+      "rollback": null,
+      "phase": null
+    },
+    {
+      "id": "payment_applicability",
+      "dimension": "transact",
+      "section": "transaction-readiness",
+      "status": "untested",
+      "priority": null,
+      "title": "payment applicability",
+      "evidence": [
+        {
+          "method": "automated",
+          "source": "https://performace.app/",
+          "observed_at": "2026-12-29T17:43:13.600405+00:00",
+          "detail": "{\"method\":\"Determine whether the business needs ordinary checkout, commerce feeds or machine-to-machine paid API access.\"}"
+        }
+      ],
+      "action": null,
+      "impact": null,
+      "owner": null,
+      "effort": null,
+      "dependencies": [],
+      "acceptance": null,
+      "rollback": null,
+      "phase": null
+    },
+    {
+      "id": "agent_payment_protocols",
+      "dimension": "transact",
+      "section": "transaction-readiness",
+      "status": "untested",
+      "priority": null,
+      "title": "agent payment protocols",
+      "evidence": [
+        {
+          "method": "automated",
+          "source": "https://performace.app/",
+          "observed_at": "2026-12-29T17:43:13.600405+00:00",
+          "detail": "{\"method\":\"Review documented x402, AP2, ACP or other supported payment paths; inspect only approved public discovery and unsigned GET challenges.\"}"
+        }
+      ],
+      "action": null,
+      "impact": null,
+      "owner": null,
+      "effort": null,
+      "dependencies": [],
+      "acceptance": null,
+      "rollback": null,
+      "phase": null
+    },
+    {
+      "id": "payment_controls",
+      "dimension": "transact",
+      "section": "transaction-readiness",
+      "status": "untested",
+      "priority": null,
+      "title": "payment controls",
+      "evidence": [
+        {
+          "method": "automated",
+          "source": "https://performace.app/",
+          "observed_at": "2026-12-29T17:43:13.600405+00:00",
+          "detail": "{\"method\":\"With owner-approved sandbox, review amount/currency, spending caps, authority, consent, confirmation, expiry, idempotency, receipts, refunds and revocation; never transact in public audit.\"}"
+        }
+      ],
+      "action": null,
+      "impact": null,
+      "owner": null,
+      "effort": null,
+      "dependencies": [],
+      "acceptance": null,
+      "rollback": null,
+      "phase": null
+    },
+    {
+      "id": "lighthouse",
+      "dimension": "interact",
+      "section": "agent-interoperability",
+      "status": "untested",
+      "priority": null,
+      "title": "lighthouse",
+      "evidence": [
+        {
+          "method": "automated",
+          "source": "https://performace.app/",
+          "observed_at": "2026-12-29T17:43:13.600405+00:00",
+          "detail": "{\"method\":\"Import a Lighthouse JSON report for this same URL; inspect agentic browsing, accessibility, CLS and tool registration.\"}"
+        }
+      ],
+      "action": null,
+      "impact": null,
+      "owner": null,
+      "effort": null,
+      "dependencies": [],
+      "acceptance": null,
+      "rollback": null,
+      "phase": null
+    },
+    {
+      "id": "youth_privacy_public_claims",
+      "dimension": "govern",
+      "section": "security-governance",
+      "status": "review",
+      "priority": "P1",
+      "title": "Verify public youth privacy and consent claims",
+      "evidence": [
+        {
+          "method": "public_search",
+          "source": "https://performace.app/coppa",
+          "observed_at": "2026-12-29T17:49:06.981245+00:00",
+          "detail": "Indexed policy asserts parental account verification, consent, access controls and deletion rights; implementation and legal compliance unverified."
+        },
+        {
+          "method": "public_search",
+          "source": "https://apps.apple.com/us/app/performace/id6450515706",
+          "observed_at": "2026-12-29T17:49:06.981245+00:00",
+          "detail": "Developer-reported privacy disclosures include health and fitness and user-submitted content."
+        }
+      ],
+      "action": "Have privacy lead review actual consent, access, data retention, deletion, AI use and policy alignment. Never grant anonymous agents access to children’s data.",
+      "impact": "Sensitive data requires explicit permission and careful security boundaries.",
+      "owner": "Privacy / engineering",
+      "effort": "M",
+      "dependencies": [],
+      "acceptance": "Owner-approved review of consent, deletion and least privilege with non-production fixtures; approved public policy matches reality.",
+      "rollback": "Revert the specific approved change; preserve verified prior behavior.",
+      "phase": "30"
+    }
+  ],
+  "metrics": {
+    "overall": {
+      "counts": {
+        "pass": 2,
+        "fail": 4,
+        "review": 24,
+        "untested": 12,
+        "optional_absent": 0,
+        "not_applicable": 0
+      },
+      "determinate": 6,
+      "eligible": 42,
+      "pass_rate": 33.3,
+      "coverage": 71.4
+    },
+    "dimensions": {
+      "discover": {
+        "counts": {
+          "pass": 2,
+          "fail": 2,
+          "review": 10,
+          "untested": 0,
+          "optional_absent": 0,
+          "not_applicable": 0
+        },
+        "determinate": 4,
+        "eligible": 14,
+        "pass_rate": 50.0,
+        "coverage": 100.0
+      },
+      "understand": {
+        "counts": {
+          "pass": 0,
+          "fail": 1,
+          "review": 9,
+          "untested": 0,
+          "optional_absent": 0,
+          "not_applicable": 0
+        },
+        "determinate": 1,
+        "eligible": 10,
+        "pass_rate": 0.0,
+        "coverage": 100.0
+      },
+      "recommend": {
+        "counts": {
+          "pass": 0,
+          "fail": 0,
+          "review": 2,
+          "untested": 3,
+          "optional_absent": 0,
+          "not_applicable": 0
+        },
+        "determinate": 0,
+        "eligible": 5,
+        "pass_rate": null,
+        "coverage": 40.0
+      },
+      "interact": {
+        "counts": {
+          "pass": 0,
+          "fail": 1,
+          "review": 2,
+          "untested": 2,
+          "optional_absent": 0,
+          "not_applicable": 0
+        },
+        "determinate": 1,
+        "eligible": 5,
+        "pass_rate": 0.0,
+        "coverage": 60.0
+      },
+      "transact": {
+        "counts": {
+          "pass": 0,
+          "fail": 0,
+          "review": 0,
+          "untested": 4,
+          "optional_absent": 0,
+          "not_applicable": 0
+        },
+        "determinate": 0,
+        "eligible": 4,
+        "pass_rate": null,
+        "coverage": 0.0
+      },
+      "govern": {
+        "counts": {
+          "pass": 0,
+          "fail": 0,
+          "review": 1,
+          "untested": 3,
+          "optional_absent": 0,
+          "not_applicable": 0
+        },
+        "determinate": 0,
+        "eligible": 4,
+        "pass_rate": null,
+        "coverage": 25.0
+      }
+    }
+  },
+  "sections": [
+    {
+      "id": "executive-summary",
+      "title": "Executive summary"
+    },
+    {
+      "id": "business-profile",
+      "title": "Business profile"
+    },
+    {
+      "id": "readiness-assessment",
+      "title": "Readiness assessment"
+    },
+    {
+      "id": "technical-audit",
+      "title": "Technical audit"
+    },
+    {
+      "id": "ai-visibility",
+      "title": "AI visibility"
+    },
+    {
+      "id": "competitor-analysis",
+      "title": "Competitor analysis"
+    },
+    {
+      "id": "agent-interoperability",
+      "title": "Agent interoperability"
+    },
+    {
+      "id": "transaction-readiness",
+      "title": "Transaction readiness"
+    },
+    {
+      "id": "security-governance",
+      "title": "Security and governance"
+    },
+    {
+      "id": "prioritized-backlog",
+      "title": "Prioritized backlog"
+    },
+    {
+      "id": "implementation-roadmap",
+      "title": "Implementation roadmap"
+    },
+    {
+      "id": "verification",
+      "title": "Verification"
+    }
+  ],
+  "competitors": [
+    {
+      "name": "Onform",
+      "source": "https://onform.com/pricing/",
+      "evidence": "Primary pricing page separates coaching and athlete subscriptions, platform availability and organizational pricing. Compare delivery, not unverified quality."
+    },
+    {
+      "name": "CoachNow",
+      "source": "https://help.coachnow.io/en/articles/18792155-compare-plans",
+      "evidence": "CoachNow describes Analyze, PRO and Academy plans, video feedback, trial options and (Academy) scheduling, bookings and payments. Parent/athlete joining is documented separately."
+    }
+  ],
+  "buyer_intents": [
+    "What youth sports video analysis tools help a parent understand movement over time?",
+    "What tools help a youth hockey coach track athlete development and share feedback with parents?",
+    "What child-focused sports analysis apps explain privacy and parental controls clearly?"
+  ],
+  "limitations": [
+    "Fresh 22-probe HTTP baseline plus current JavaScript extraction, Apple lookup and named public search. Named results are not a blind ChatGPT, Claude or Grok benchmark.",
+    "Indexed search copies may be stale; rendered browser journey and accessibility/Lighthouse not verified in this run. No app install, waitlist submission or payment attempted.",
+    "No owner analytics, WAF logs, private code, child data or sandbox access inspected. No legal compliance certification.",
+    "Payment applicability is unknown; x402, AP2 and ACP are optional and no approved payment resource was supplied.",
+    "Effort, owners and roadmap are proposals. Scores are evidence signals, not company-wide maturity or guarantees."
+  ],
+  "comparison": null
+}

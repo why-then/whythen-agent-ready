@@ -1,0 +1,1367 @@
+{
+  "origin": "https://performace.app/",
+  "utc": "2026-12-29T17:43:13.600405+00:00",
+  "schema_version": 4,
+  "checks": {
+    "html": {
+      "status": 200,
+      "media_type": "text/html",
+      "bytes_read": 6558,
+      "sha256": "543337d762ef62db7aa384cbc410e4e4d86a5e439e99836d87423013ff7a480e",
+      "body_nonempty": true,
+      "vary_accept": false,
+      "link_fields": 0,
+      "x_robots": [],
+      "meta_robots": [
+        "index, follow"
+      ],
+      "json_ld": [
+        "parsed",
+        "parsed",
+        "parsed",
+        "parsed"
+      ],
+      "body_words": 0,
+      "body_headings": 0,
+      "body_links": 0,
+      "canonical_links": 1,
+      "canonical_urls": [
+        "https://performace.app/"
+      ],
+      "schema_summary": [
+        {
+          "@type": "Organization"
+        },
+        {
+          "@type": "WebSite"
+        },
+        {
+          "@type": "SoftwareApplication",
+          "operatingSystem": "iOS, Android, Web",
+          "offers": {
+            "price": "0",
+            "priceCurrency": "USD",
+            "availability": "https://schema.org/ComingSoon"
+          },
+          "aggregateRating": {
+            "ratingValue": "5",
+            "ratingCount": "1"
+          }
+        },
+        {
+          "@type": "FAQPage"
+        }
+      ],
+      "markdown_alternate_links": 0,
+      "describedby_links": 0,
+      "representation_candidate": true
+    },
+    "markdown": {
+      "status": 200,
+      "media_type": "text/html",
+      "bytes_read": 6558,
+      "sha256": "543337d762ef62db7aa384cbc410e4e4d86a5e439e99836d87423013ff7a480e",
+      "body_nonempty": true,
+      "vary_accept": false,
+      "link_fields": 0,
+      "x_robots": [],
+      "meta_robots": [
+        "index, follow"
+      ],
+      "json_ld": [
+        "parsed",
+        "parsed",
+        "parsed",
+        "parsed"
+      ],
+      "body_words": 0,
+      "body_headings": 0,
+      "body_links": 0,
+      "canonical_links": 1,
+      "canonical_urls": [
+        "https://performace.app/"
+      ],
+      "schema_summary": [
+        {
+          "@type": "Organization"
+        },
+        {
+          "@type": "WebSite"
+        },
+        {
+          "@type": "SoftwareApplication",
+          "operatingSystem": "iOS, Android, Web",
+          "offers": {
+            "price": "0",
+            "priceCurrency": "USD",
+            "availability": "https://schema.org/ComingSoon"
+          },
+          "aggregateRating": {
+            "ratingValue": "5",
+            "ratingCount": "1"
+          }
+        },
+        {
+          "@type": "FAQPage"
+        }
+      ],
+      "markdown_alternate_links": 0,
+      "describedby_links": 0,
+      "representation_candidate": false
+    },
+    "robots": {
+      "status": 200,
+      "media_type": "text/plain",
+      "bytes_read": 248,
+      "sha256": "5d642bbc978f5fbdd6c1a6aa40a1085c07a7a324f2aa65447d548cb1e3d7544a",
+      "body_nonempty": true,
+      "plain_text": true,
+      "sitemap_declarations": 1,
+      "provider_policy_indications": {
+        "OAI-SearchBot": {
+          "provider": "ChatGPT",
+          "purpose": "search",
+          "homepage": {
+            "indication": "allowed",
+            "group": "wildcard"
+          },
+          "llms_txt": {
+            "indication": "allowed",
+            "group": "wildcard"
+          }
+        },
+        "GPTBot": {
+          "provider": "OpenAI",
+          "purpose": "training",
+          "homepage": {
+            "indication": "allowed",
+            "group": "wildcard"
+          },
+          "llms_txt": {
+            "indication": "allowed",
+            "group": "wildcard"
+          }
+        },
+        "ChatGPT-User": {
+          "provider": "ChatGPT",
+          "purpose": "user-directed retrieval",
+          "homepage": {
+            "indication": "allowed",
+            "group": "wildcard"
+          },
+          "llms_txt": {
+            "indication": "allowed",
+            "group": "wildcard"
+          }
+        },
+        "Claude-SearchBot": {
+          "provider": "Claude",
+          "purpose": "search",
+          "homepage": {
+            "indication": "allowed",
+            "group": "wildcard"
+          },
+          "llms_txt": {
+            "indication": "allowed",
+            "group": "wildcard"
+          }
+        },
+        "ClaudeBot": {
+          "provider": "Anthropic",
+          "purpose": "training",
+          "homepage": {
+            "indication": "allowed",
+            "group": "wildcard"
+          },
+          "llms_txt": {
+            "indication": "allowed",
+            "group": "wildcard"
+          }
+        },
+        "Claude-User": {
+          "provider": "Claude",
+          "purpose": "user-directed retrieval",
+          "homepage": {
+            "indication": "allowed",
+            "group": "wildcard"
+          },
+          "llms_txt": {
+            "indication": "allowed",
+            "group": "wildcard"
+          }
+        },
+        "Claude-Agent": {
+          "provider": "Claude",
+          "purpose": "agentic browser",
+          "homepage": {
+            "indication": "allowed",
+            "group": "wildcard"
+          },
+          "llms_txt": {
+            "indication": "allowed",
+            "group": "wildcard"
+          }
+        },
+        "Googlebot": {
+          "provider": "Google",
+          "purpose": "search",
+          "homepage": {
+            "indication": "allowed",
+            "group": "wildcard"
+          },
+          "llms_txt": {
+            "indication": "allowed",
+            "group": "wildcard"
+          }
+        },
+        "Google-Extended": {
+          "provider": "Google",
+          "purpose": "AI content-use control",
+          "homepage": {
+            "indication": "allowed",
+            "group": "wildcard"
+          },
+          "llms_txt": {
+            "indication": "allowed",
+            "group": "wildcard"
+          }
+        },
+        "Grok": {
+          "provider": "xAI",
+          "purpose": "web retrieval",
+          "status": "untested",
+          "note": "No verified provider crawler token in this toolkit; use independent web-enabled Grok test."
+        }
+      },
+      "policy_caveat": "Fixed-path robots rules only; provider-specific implementation, noindex, WAF and IP access not verified."
+    },
+    "sitemap": {
+      "status": 200,
+      "media_type": "text/html",
+      "bytes_read": 6558,
+      "sha256": "543337d762ef62db7aa384cbc410e4e4d86a5e439e99836d87423013ff7a480e",
+      "body_nonempty": true,
+      "sitemap_root": false
+    },
+    "llms": {
+      "status": 200,
+      "media_type": "text/html",
+      "bytes_read": 6558,
+      "sha256": "543337d762ef62db7aa384cbc410e4e4d86a5e439e99836d87423013ff7a480e",
+      "body_nonempty": true,
+      "text_candidate": false,
+      "markdown_h1": false,
+      "markdown_links": 0,
+      "llms_index_candidate": false
+    },
+    "llm_singular": {
+      "status": 200,
+      "media_type": "text/html",
+      "bytes_read": 6558,
+      "sha256": "543337d762ef62db7aa384cbc410e4e4d86a5e439e99836d87423013ff7a480e",
+      "body_nonempty": true,
+      "text_candidate": false,
+      "markdown_h1": false,
+      "markdown_links": 0,
+      "note": "Singular alias diagnostic only; /llms.txt is the proposed convention."
+    },
+    "llms_full": {
+      "status": 200,
+      "media_type": "text/html",
+      "bytes_read": 6558,
+      "sha256": "543337d762ef62db7aa384cbc410e4e4d86a5e439e99836d87423013ff7a480e",
+      "body_nonempty": true,
+      "text_candidate": false,
+      "markdown_h1": false,
+      "markdown_links": 0
+    },
+    "index_markdown": {
+      "status": 200,
+      "media_type": "text/html",
+      "bytes_read": 6558,
+      "sha256": "543337d762ef62db7aa384cbc410e4e4d86a5e439e99836d87423013ff7a480e",
+      "body_nonempty": true,
+      "text_candidate": false,
+      "markdown_h1": false,
+      "markdown_links": 0
+    },
+    "index_html_markdown": {
+      "status": 200,
+      "media_type": "text/html",
+      "bytes_read": 6558,
+      "sha256": "543337d762ef62db7aa384cbc410e4e4d86a5e439e99836d87423013ff7a480e",
+      "body_nonempty": true,
+      "text_candidate": false,
+      "markdown_h1": false,
+      "markdown_links": 0
+    },
+    "visitor_skill_index": {
+      "status": 200,
+      "media_type": "text/html",
+      "bytes_read": 6558,
+      "sha256": "543337d762ef62db7aa384cbc410e4e4d86a5e439e99836d87423013ff7a480e",
+      "body_nonempty": true,
+      "json_object_candidate": false,
+      "shape_candidate": false,
+      "note": "Optional discovery metadata; not protocol, schema or tool execution validation."
+    },
+    "a2a_card": {
+      "status": 200,
+      "media_type": "text/html",
+      "bytes_read": 6558,
+      "sha256": "543337d762ef62db7aa384cbc410e4e4d86a5e439e99836d87423013ff7a480e",
+      "body_nonempty": true,
+      "json_object_candidate": false,
+      "shape_candidate": false,
+      "note": "Optional discovery metadata; not protocol, schema or tool execution validation."
+    },
+    "unregistered_path": {
+      "status": 200,
+      "media_type": "text/html",
+      "bytes_read": 6558,
+      "sha256": "543337d762ef62db7aa384cbc410e4e4d86a5e439e99836d87423013ff7a480e",
+      "body_nonempty": true,
+      "soft_404_candidate": true
+    },
+    "page:/faq": {
+      "status": 200,
+      "media_type": "text/html",
+      "bytes_read": 6558,
+      "sha256": "543337d762ef62db7aa384cbc410e4e4d86a5e439e99836d87423013ff7a480e",
+      "body_nonempty": true,
+      "vary_accept": false,
+      "link_fields": 0,
+      "x_robots": [],
+      "meta_robots": [
+        "index, follow"
+      ],
+      "json_ld": [
+        "parsed",
+        "parsed",
+        "parsed",
+        "parsed"
+      ],
+      "body_words": 0,
+      "body_headings": 0,
+      "body_links": 0,
+      "canonical_links": 1,
+      "canonical_urls": [
+        "https://performace.app/"
+      ],
+      "schema_summary": [
+        {
+          "@type": "Organization"
+        },
+        {
+          "@type": "WebSite"
+        },
+        {
+          "@type": "SoftwareApplication",
+          "operatingSystem": "iOS, Android, Web",
+          "offers": {
+            "price": "0",
+            "priceCurrency": "USD",
+            "availability": "https://schema.org/ComingSoon"
+          },
+          "aggregateRating": {
+            "ratingValue": "5",
+            "ratingCount": "1"
+          }
+        },
+        {
+          "@type": "FAQPage"
+        }
+      ],
+      "markdown_alternate_links": 0,
+      "describedby_links": 0,
+      "representation_candidate": true
+    },
+    "page:/how": {
+      "status": 200,
+      "media_type": "text/html",
+      "bytes_read": 6558,
+      "sha256": "543337d762ef62db7aa384cbc410e4e4d86a5e439e99836d87423013ff7a480e",
+      "body_nonempty": true,
+      "vary_accept": false,
+      "link_fields": 0,
+      "x_robots": [],
+      "meta_robots": [
+        "index, follow"
+      ],
+      "json_ld": [
+        "parsed",
+        "parsed",
+        "parsed",
+        "parsed"
+      ],
+      "body_words": 0,
+      "body_headings": 0,
+      "body_links": 0,
+      "canonical_links": 1,
+      "canonical_urls": [
+        "https://performace.app/"
+      ],
+      "schema_summary": [
+        {
+          "@type": "Organization"
+        },
+        {
+          "@type": "WebSite"
+        },
+        {
+          "@type": "SoftwareApplication",
+          "operatingSystem": "iOS, Android, Web",
+          "offers": {
+            "price": "0",
+            "priceCurrency": "USD",
+            "availability": "https://schema.org/ComingSoon"
+          },
+          "aggregateRating": {
+            "ratingValue": "5",
+            "ratingCount": "1"
+          }
+        },
+        {
+          "@type": "FAQPage"
+        }
+      ],
+      "markdown_alternate_links": 0,
+      "describedby_links": 0,
+      "representation_candidate": true
+    },
+    "page:/coaches": {
+      "status": 200,
+      "media_type": "text/html",
+      "bytes_read": 6558,
+      "sha256": "543337d762ef62db7aa384cbc410e4e4d86a5e439e99836d87423013ff7a480e",
+      "body_nonempty": true,
+      "vary_accept": false,
+      "link_fields": 0,
+      "x_robots": [],
+      "meta_robots": [
+        "index, follow"
+      ],
+      "json_ld": [
+        "parsed",
+        "parsed",
+        "parsed",
+        "parsed"
+      ],
+      "body_words": 0,
+      "body_headings": 0,
+      "body_links": 0,
+      "canonical_links": 1,
+      "canonical_urls": [
+        "https://performace.app/"
+      ],
+      "schema_summary": [
+        {
+          "@type": "Organization"
+        },
+        {
+          "@type": "WebSite"
+        },
+        {
+          "@type": "SoftwareApplication",
+          "operatingSystem": "iOS, Android, Web",
+          "offers": {
+            "price": "0",
+            "priceCurrency": "USD",
+            "availability": "https://schema.org/ComingSoon"
+          },
+          "aggregateRating": {
+            "ratingValue": "5",
+            "ratingCount": "1"
+          }
+        },
+        {
+          "@type": "FAQPage"
+        }
+      ],
+      "markdown_alternate_links": 0,
+      "describedby_links": 0,
+      "representation_candidate": true
+    },
+    "page:/parents": {
+      "status": 200,
+      "media_type": "text/html",
+      "bytes_read": 6558,
+      "sha256": "543337d762ef62db7aa384cbc410e4e4d86a5e439e99836d87423013ff7a480e",
+      "body_nonempty": true,
+      "vary_accept": false,
+      "link_fields": 0,
+      "x_robots": [],
+      "meta_robots": [
+        "index, follow"
+      ],
+      "json_ld": [
+        "parsed",
+        "parsed",
+        "parsed",
+        "parsed"
+      ],
+      "body_words": 0,
+      "body_headings": 0,
+      "body_links": 0,
+      "canonical_links": 1,
+      "canonical_urls": [
+        "https://performace.app/"
+      ],
+      "schema_summary": [
+        {
+          "@type": "Organization"
+        },
+        {
+          "@type": "WebSite"
+        },
+        {
+          "@type": "SoftwareApplication",
+          "operatingSystem": "iOS, Android, Web",
+          "offers": {
+            "price": "0",
+            "priceCurrency": "USD",
+            "availability": "https://schema.org/ComingSoon"
+          },
+          "aggregateRating": {
+            "ratingValue": "5",
+            "ratingCount": "1"
+          }
+        },
+        {
+          "@type": "FAQPage"
+        }
+      ],
+      "markdown_alternate_links": 0,
+      "describedby_links": 0,
+      "representation_candidate": true
+    },
+    "page:/pricing": {
+      "status": 200,
+      "media_type": "text/html",
+      "bytes_read": 6558,
+      "sha256": "543337d762ef62db7aa384cbc410e4e4d86a5e439e99836d87423013ff7a480e",
+      "body_nonempty": true,
+      "vary_accept": false,
+      "link_fields": 0,
+      "x_robots": [],
+      "meta_robots": [
+        "index, follow"
+      ],
+      "json_ld": [
+        "parsed",
+        "parsed",
+        "parsed",
+        "parsed"
+      ],
+      "body_words": 0,
+      "body_headings": 0,
+      "body_links": 0,
+      "canonical_links": 1,
+      "canonical_urls": [
+        "https://performace.app/"
+      ],
+      "schema_summary": [
+        {
+          "@type": "Organization"
+        },
+        {
+          "@type": "WebSite"
+        },
+        {
+          "@type": "SoftwareApplication",
+          "operatingSystem": "iOS, Android, Web",
+          "offers": {
+            "price": "0",
+            "priceCurrency": "USD",
+            "availability": "https://schema.org/ComingSoon"
+          },
+          "aggregateRating": {
+            "ratingValue": "5",
+            "ratingCount": "1"
+          }
+        },
+        {
+          "@type": "FAQPage"
+        }
+      ],
+      "markdown_alternate_links": 0,
+      "describedby_links": 0,
+      "representation_candidate": true
+    },
+    "page:/beta": {
+      "status": 200,
+      "media_type": "text/html",
+      "bytes_read": 6558,
+      "sha256": "543337d762ef62db7aa384cbc410e4e4d86a5e439e99836d87423013ff7a480e",
+      "body_nonempty": true,
+      "vary_accept": false,
+      "link_fields": 0,
+      "x_robots": [],
+      "meta_robots": [
+        "index, follow"
+      ],
+      "json_ld": [
+        "parsed",
+        "parsed",
+        "parsed",
+        "parsed"
+      ],
+      "body_words": 0,
+      "body_headings": 0,
+      "body_links": 0,
+      "canonical_links": 1,
+      "canonical_urls": [
+        "https://performace.app/"
+      ],
+      "schema_summary": [
+        {
+          "@type": "Organization"
+        },
+        {
+          "@type": "WebSite"
+        },
+        {
+          "@type": "SoftwareApplication",
+          "operatingSystem": "iOS, Android, Web",
+          "offers": {
+            "price": "0",
+            "priceCurrency": "USD",
+            "availability": "https://schema.org/ComingSoon"
+          },
+          "aggregateRating": {
+            "ratingValue": "5",
+            "ratingCount": "1"
+          }
+        },
+        {
+          "@type": "FAQPage"
+        }
+      ],
+      "markdown_alternate_links": 0,
+      "describedby_links": 0,
+      "representation_candidate": true
+    },
+    "page:/privacy": {
+      "status": 200,
+      "media_type": "text/html",
+      "bytes_read": 6558,
+      "sha256": "543337d762ef62db7aa384cbc410e4e4d86a5e439e99836d87423013ff7a480e",
+      "body_nonempty": true,
+      "vary_accept": false,
+      "link_fields": 0,
+      "x_robots": [],
+      "meta_robots": [
+        "index, follow"
+      ],
+      "json_ld": [
+        "parsed",
+        "parsed",
+        "parsed",
+        "parsed"
+      ],
+      "body_words": 0,
+      "body_headings": 0,
+      "body_links": 0,
+      "canonical_links": 1,
+      "canonical_urls": [
+        "https://performace.app/"
+      ],
+      "schema_summary": [
+        {
+          "@type": "Organization"
+        },
+        {
+          "@type": "WebSite"
+        },
+        {
+          "@type": "SoftwareApplication",
+          "operatingSystem": "iOS, Android, Web",
+          "offers": {
+            "price": "0",
+            "priceCurrency": "USD",
+            "availability": "https://schema.org/ComingSoon"
+          },
+          "aggregateRating": {
+            "ratingValue": "5",
+            "ratingCount": "1"
+          }
+        },
+        {
+          "@type": "FAQPage"
+        }
+      ],
+      "markdown_alternate_links": 0,
+      "describedby_links": 0,
+      "representation_candidate": true
+    },
+    "page:/trust": {
+      "status": 200,
+      "media_type": "text/html",
+      "bytes_read": 6558,
+      "sha256": "543337d762ef62db7aa384cbc410e4e4d86a5e439e99836d87423013ff7a480e",
+      "body_nonempty": true,
+      "vary_accept": false,
+      "link_fields": 0,
+      "x_robots": [],
+      "meta_robots": [
+        "index, follow"
+      ],
+      "json_ld": [
+        "parsed",
+        "parsed",
+        "parsed",
+        "parsed"
+      ],
+      "body_words": 0,
+      "body_headings": 0,
+      "body_links": 0,
+      "canonical_links": 1,
+      "canonical_urls": [
+        "https://performace.app/"
+      ],
+      "schema_summary": [
+        {
+          "@type": "Organization"
+        },
+        {
+          "@type": "WebSite"
+        },
+        {
+          "@type": "SoftwareApplication",
+          "operatingSystem": "iOS, Android, Web",
+          "offers": {
+            "price": "0",
+            "priceCurrency": "USD",
+            "availability": "https://schema.org/ComingSoon"
+          },
+          "aggregateRating": {
+            "ratingValue": "5",
+            "ratingCount": "1"
+          }
+        },
+        {
+          "@type": "FAQPage"
+        }
+      ],
+      "markdown_alternate_links": 0,
+      "describedby_links": 0,
+      "representation_candidate": true
+    },
+    "page:/ai-data": {
+      "status": 200,
+      "media_type": "text/html",
+      "bytes_read": 6558,
+      "sha256": "543337d762ef62db7aa384cbc410e4e4d86a5e439e99836d87423013ff7a480e",
+      "body_nonempty": true,
+      "vary_accept": false,
+      "link_fields": 0,
+      "x_robots": [],
+      "meta_robots": [
+        "index, follow"
+      ],
+      "json_ld": [
+        "parsed",
+        "parsed",
+        "parsed",
+        "parsed"
+      ],
+      "body_words": 0,
+      "body_headings": 0,
+      "body_links": 0,
+      "canonical_links": 1,
+      "canonical_urls": [
+        "https://performace.app/"
+      ],
+      "schema_summary": [
+        {
+          "@type": "Organization"
+        },
+        {
+          "@type": "WebSite"
+        },
+        {
+          "@type": "SoftwareApplication",
+          "operatingSystem": "iOS, Android, Web",
+          "offers": {
+            "price": "0",
+            "priceCurrency": "USD",
+            "availability": "https://schema.org/ComingSoon"
+          },
+          "aggregateRating": {
+            "ratingValue": "5",
+            "ratingCount": "1"
+          }
+        },
+        {
+          "@type": "FAQPage"
+        }
+      ],
+      "markdown_alternate_links": 0,
+      "describedby_links": 0,
+      "representation_candidate": true
+    },
+    "page:/coppa": {
+      "status": 200,
+      "media_type": "text/html",
+      "bytes_read": 6558,
+      "sha256": "543337d762ef62db7aa384cbc410e4e4d86a5e439e99836d87423013ff7a480e",
+      "body_nonempty": true,
+      "vary_accept": false,
+      "link_fields": 0,
+      "x_robots": [],
+      "meta_robots": [
+        "index, follow"
+      ],
+      "json_ld": [
+        "parsed",
+        "parsed",
+        "parsed",
+        "parsed"
+      ],
+      "body_words": 0,
+      "body_headings": 0,
+      "body_links": 0,
+      "canonical_links": 1,
+      "canonical_urls": [
+        "https://performace.app/"
+      ],
+      "schema_summary": [
+        {
+          "@type": "Organization"
+        },
+        {
+          "@type": "WebSite"
+        },
+        {
+          "@type": "SoftwareApplication",
+          "operatingSystem": "iOS, Android, Web",
+          "offers": {
+            "price": "0",
+            "priceCurrency": "USD",
+            "availability": "https://schema.org/ComingSoon"
+          },
+          "aggregateRating": {
+            "ratingValue": "5",
+            "ratingCount": "1"
+          }
+        },
+        {
+          "@type": "FAQPage"
+        }
+      ],
+      "markdown_alternate_links": 0,
+      "describedby_links": 0,
+      "representation_candidate": true
+    }
+  },
+  "framework": {
+    "profile": "sports-technology",
+    "findings": [
+      {
+        "id": "robots",
+        "dimension": "discover",
+        "state": "observed",
+        "evidence": {
+          "status": 200,
+          "media_type": "text/plain"
+        },
+        "priority": null,
+        "action": null
+      },
+      {
+        "id": "sitemap",
+        "dimension": "discover",
+        "state": "finding",
+        "evidence": {
+          "status": 200,
+          "media_type": "text/html"
+        },
+        "priority": "P1",
+        "action": "Serve real XML with canonical public URLs."
+      },
+      {
+        "id": "llms",
+        "dimension": "understand",
+        "state": "review",
+        "evidence": {
+          "status": 200,
+          "media_type": "text/html"
+        },
+        "priority": "P2",
+        "action": "If intended, serve a curated Markdown index; otherwise return 404."
+      },
+      {
+        "id": "llm_singular",
+        "dimension": "understand",
+        "state": "review",
+        "evidence": {
+          "status": 200,
+          "media_type": "text/html"
+        },
+        "priority": "P2",
+        "action": "Optional resource; serve valid content or truthful 404."
+      },
+      {
+        "id": "llms_full",
+        "dimension": "understand",
+        "state": "review",
+        "evidence": {
+          "status": 200,
+          "media_type": "text/html"
+        },
+        "priority": "P2",
+        "action": "Optional resource; serve valid content or truthful 404."
+      },
+      {
+        "id": "index_markdown",
+        "dimension": "understand",
+        "state": "review",
+        "evidence": {
+          "status": 200,
+          "media_type": "text/html"
+        },
+        "priority": "P2",
+        "action": "Optional resource; serve valid content or truthful 404."
+      },
+      {
+        "id": "index_html_markdown",
+        "dimension": "understand",
+        "state": "review",
+        "evidence": {
+          "status": 200,
+          "media_type": "text/html"
+        },
+        "priority": "P2",
+        "action": "Optional resource; serve valid content or truthful 404."
+      },
+      {
+        "id": "visitor_skill_index",
+        "dimension": "interact",
+        "state": "review",
+        "evidence": {
+          "status": 200,
+          "media_type": "text/html"
+        },
+        "priority": "P2",
+        "action": "Only expose metadata for a real, approved service; otherwise return 404."
+      },
+      {
+        "id": "a2a_card",
+        "dimension": "interact",
+        "state": "review",
+        "evidence": {
+          "status": 200,
+          "media_type": "text/html"
+        },
+        "priority": "P2",
+        "action": "Only expose metadata for a real, approved service; otherwise return 404."
+      },
+      {
+        "id": "raw_html",
+        "dimension": "understand",
+        "state": "finding",
+        "evidence": {
+          "body_words": 0,
+          "body_headings": 0,
+          "body_links": 0,
+          "canonical_urls": [
+            "https://performace.app/"
+          ],
+          "schema_summary": [
+            {
+              "@type": "Organization"
+            },
+            {
+              "@type": "WebSite"
+            },
+            {
+              "@type": "SoftwareApplication",
+              "operatingSystem": "iOS, Android, Web",
+              "offers": {
+                "price": "0",
+                "priceCurrency": "USD",
+                "availability": "https://schema.org/ComingSoon"
+              },
+              "aggregateRating": {
+                "ratingValue": "5",
+                "ratingCount": "1"
+              }
+            },
+            {
+              "@type": "FAQPage"
+            }
+          ]
+        },
+        "priority": "P1",
+        "action": "Ensure essential public content is available in initial HTML."
+      },
+      {
+        "id": "structured_data",
+        "dimension": "understand",
+        "state": "review",
+        "evidence": [
+          {
+            "@type": "Organization"
+          },
+          {
+            "@type": "WebSite"
+          },
+          {
+            "@type": "SoftwareApplication",
+            "operatingSystem": "iOS, Android, Web",
+            "offers": {
+              "price": "0",
+              "priceCurrency": "USD",
+              "availability": "https://schema.org/ComingSoon"
+            },
+            "aggregateRating": {
+              "ratingValue": "5",
+              "ratingCount": "1"
+            }
+          },
+          {
+            "@type": "FAQPage"
+          }
+        ],
+        "priority": "P1",
+        "action": "Compare declared facts, offers, ratings, availability and identity against rendered pages and authoritative terms."
+      },
+      {
+        "id": "page:/faq",
+        "dimension": "discover",
+        "state": "review",
+        "evidence": {
+          "same_response_as_homepage": true
+        },
+        "priority": "P1",
+        "action": "Verify rendered route and route-specific canonical/metadata; consider prerendering."
+      },
+      {
+        "id": "page:/how",
+        "dimension": "discover",
+        "state": "review",
+        "evidence": {
+          "same_response_as_homepage": true
+        },
+        "priority": "P1",
+        "action": "Verify rendered route and route-specific canonical/metadata; consider prerendering."
+      },
+      {
+        "id": "page:/coaches",
+        "dimension": "discover",
+        "state": "review",
+        "evidence": {
+          "same_response_as_homepage": true
+        },
+        "priority": "P1",
+        "action": "Verify rendered route and route-specific canonical/metadata; consider prerendering."
+      },
+      {
+        "id": "page:/parents",
+        "dimension": "discover",
+        "state": "review",
+        "evidence": {
+          "same_response_as_homepage": true
+        },
+        "priority": "P1",
+        "action": "Verify rendered route and route-specific canonical/metadata; consider prerendering."
+      },
+      {
+        "id": "page:/pricing",
+        "dimension": "discover",
+        "state": "review",
+        "evidence": {
+          "same_response_as_homepage": true
+        },
+        "priority": "P1",
+        "action": "Verify rendered route and route-specific canonical/metadata; consider prerendering."
+      },
+      {
+        "id": "page:/beta",
+        "dimension": "discover",
+        "state": "review",
+        "evidence": {
+          "same_response_as_homepage": true
+        },
+        "priority": "P1",
+        "action": "Verify rendered route and route-specific canonical/metadata; consider prerendering."
+      },
+      {
+        "id": "page:/privacy",
+        "dimension": "discover",
+        "state": "review",
+        "evidence": {
+          "same_response_as_homepage": true
+        },
+        "priority": "P1",
+        "action": "Verify rendered route and route-specific canonical/metadata; consider prerendering."
+      },
+      {
+        "id": "page:/trust",
+        "dimension": "discover",
+        "state": "review",
+        "evidence": {
+          "same_response_as_homepage": true
+        },
+        "priority": "P1",
+        "action": "Verify rendered route and route-specific canonical/metadata; consider prerendering."
+      },
+      {
+        "id": "page:/ai-data",
+        "dimension": "discover",
+        "state": "review",
+        "evidence": {
+          "same_response_as_homepage": true
+        },
+        "priority": "P1",
+        "action": "Verify rendered route and route-specific canonical/metadata; consider prerendering."
+      },
+      {
+        "id": "page:/coppa",
+        "dimension": "discover",
+        "state": "review",
+        "evidence": {
+          "same_response_as_homepage": true
+        },
+        "priority": "P1",
+        "action": "Verify rendered route and route-specific canonical/metadata; consider prerendering."
+      },
+      {
+        "id": "soft_404",
+        "dimension": "discover",
+        "state": "finding",
+        "evidence": {
+          "status": 200,
+          "same_response_as_homepage": true
+        },
+        "priority": "P1",
+        "action": "Return a truthful status for confirmed absent paths."
+      },
+      {
+        "id": "markdown_negotiation",
+        "dimension": "understand",
+        "state": "review",
+        "evidence": {
+          "status": 200,
+          "representation_candidate": false,
+          "vary_accept": false
+        },
+        "priority": "P2",
+        "action": "Optional: serve equivalent Markdown with Vary: Accept if negotiation is implemented."
+      },
+      {
+        "id": "x402",
+        "dimension": "transact",
+        "state": "untested",
+        "evidence": {
+          "method": "No declared payment GET endpoint supplied; no x402 challenge observed on tested URLs."
+        },
+        "priority": null,
+        "action": null
+      },
+      {
+        "id": "blind_recommendations",
+        "dimension": "recommend",
+        "state": "untested",
+        "evidence": {
+          "method": "Fresh unbranded searches in ChatGPT, Claude, Grok; capture citations, ordering and dates."
+        },
+        "priority": null,
+        "action": null
+      },
+      {
+        "id": "claim_ledger",
+        "dimension": "understand",
+        "state": "untested",
+        "evidence": {
+          "method": "Compare visible claims, pricing, availability, evidence and independent sources."
+        },
+        "priority": null,
+        "action": null
+      },
+      {
+        "id": "browser_journey",
+        "dimension": "interact",
+        "state": "untested",
+        "evidence": {
+          "method": "Render navigation, accessibility labels, forms and safe CTA destinations; no submission."
+        },
+        "priority": null,
+        "action": null
+      },
+      {
+        "id": "traffic_governance",
+        "dimension": "govern",
+        "state": "untested",
+        "evidence": {
+          "method": "With owner access, inspect verified bot access, WAF decisions, training preferences and crawl logs."
+        },
+        "priority": null,
+        "action": null
+      },
+      {
+        "id": "citation_analytics",
+        "dimension": "recommend",
+        "state": "untested",
+        "evidence": {
+          "method": "With owner access, review Search Console, Bing AI Performance and referral attribution; unknown stays unknown."
+        },
+        "priority": null,
+        "action": null
+      },
+      {
+        "id": "agent_security",
+        "dimension": "govern",
+        "state": "untested",
+        "evidence": {
+          "method": "With authorization, review least privilege, injection defenses, consent, approvals, logs and data exposure; do not exploit live endpoints."
+        },
+        "priority": null,
+        "action": null
+      },
+      {
+        "id": "sports_product",
+        "dimension": "understand",
+        "state": "untested",
+        "evidence": {
+          "method": "Verify supported sports, app platform/install links, beta status, methodology and youth privacy."
+        },
+        "priority": null,
+        "action": null
+      },
+      {
+        "id": "brand_visibility",
+        "dimension": "discover",
+        "state": "untested",
+        "evidence": {
+          "method": "Check named search results and independent listings; distinguish indexed pages from brand recognition."
+        },
+        "priority": null,
+        "action": null
+      },
+      {
+        "id": "customer_intent",
+        "dimension": "recommend",
+        "state": "untested",
+        "evidence": {
+          "method": "Identify buyer problems and natural-language queries; label hypotheses separately from measured query demand."
+        },
+        "priority": null,
+        "action": null
+      },
+      {
+        "id": "competitor_intelligence",
+        "dimension": "recommend",
+        "state": "untested",
+        "evidence": {
+          "method": "Compare primary-source product, price, availability and proof; do not call a brand-aware search a blind recommendation."
+        },
+        "priority": null,
+        "action": null
+      },
+      {
+        "id": "external_authority",
+        "dimension": "recommend",
+        "state": "untested",
+        "evidence": {
+          "method": "Check independent reviews, directories, reporting and citations; absence in sampled results is not proof of absence."
+        },
+        "priority": null,
+        "action": null
+      },
+      {
+        "id": "conversion_readiness",
+        "dimension": "interact",
+        "state": "untested",
+        "evidence": {
+          "method": "Trace customer install, booking, trial or checkout to the public destination without submitting."
+        },
+        "priority": null,
+        "action": null
+      },
+      {
+        "id": "commercial_roadmap",
+        "dimension": "govern",
+        "state": "untested",
+        "evidence": {
+          "method": "Prioritize by buyer impact, dependencies, estimated effort, owners and 30/60/90-day acceptance criteria."
+        },
+        "priority": null,
+        "action": null
+      },
+      {
+        "id": "payment_applicability",
+        "dimension": "transact",
+        "state": "untested",
+        "evidence": {
+          "method": "Determine whether the business needs ordinary checkout, commerce feeds or machine-to-machine paid API access."
+        },
+        "priority": null,
+        "action": null
+      },
+      {
+        "id": "agent_payment_protocols",
+        "dimension": "transact",
+        "state": "untested",
+        "evidence": {
+          "method": "Review documented x402, AP2, ACP or other supported payment paths; inspect only approved public discovery and unsigned GET challenges."
+        },
+        "priority": null,
+        "action": null
+      },
+      {
+        "id": "payment_controls",
+        "dimension": "transact",
+        "state": "untested",
+        "evidence": {
+          "method": "With owner-approved sandbox, review amount/currency, spending caps, authority, consent, confirmation, expiry, idempotency, receipts, refunds and revocation; never transact in public audit."
+        },
+        "priority": null,
+        "action": null
+      },
+      {
+        "id": "lighthouse",
+        "dimension": "interact",
+        "state": "untested",
+        "evidence": {
+          "method": "Import a Lighthouse JSON report for this same URL; inspect agentic browsing, accessibility, CLS and tool registration."
+        },
+        "priority": null,
+        "action": null
+      }
+    ],
+    "summary": {
+      "observed": 1,
+      "finding": 3,
+      "review": 19,
+      "optional_absent": 0,
+      "untested": 18
+    },
+    "maturity": {
+      "discover": {
+        "level": null,
+        "reason": "Manual evidence and acceptance checks required"
+      },
+      "understand": {
+        "level": null,
+        "reason": "Manual evidence and acceptance checks required"
+      },
+      "recommend": {
+        "level": null,
+        "reason": "Manual evidence and acceptance checks required"
+      },
+      "interact": {
+        "level": null,
+        "reason": "Manual evidence and acceptance checks required"
+      },
+      "transact": {
+        "level": null,
+        "reason": "Manual evidence and acceptance checks required"
+      },
+      "govern": {
+        "level": null,
+        "reason": "Manual evidence and acceptance checks required"
+      }
+    }
+  }
+}

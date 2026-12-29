@@ -7,6 +7,6 @@ with ZipFile(root / "whythen-agent-ready.zip", "w", ZIP_DEFLATED) as package:
     for name in ("SKILL.md", "agents/openai.yaml", "references/buyer.md", "references/changes.md",
                  "references/dag.json", "references/profiles.json", "references/framework.md", "references/benchmark.json", "scripts/framework.py", "scripts/payments.py", "scripts/report.py", "references/payments.md", "references/commercial.md", "scripts/audit.py", "scripts/build_agents.py",
                  "references/agents.md", "references/readiness.md", "assets/example.json", "assets/server.py",
-                 "assets/requirements.txt", "assets/open-assessment.js"):
+                 "assets/requirements.txt", "assets/open-assessment.js", "scripts/standard_report.py", "scripts/validate_report.py", "schemas/audit.schema.json", "schemas/finding.schema.json", "references/reporting.md", "templates/manual-evidence.json"):
         package.write(skill / name, f"{skill.name}/{name}")
     package.write(root / "LICENSE", f"{skill.name}/LICENSE")

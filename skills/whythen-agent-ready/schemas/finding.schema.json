@@ -1,0 +1,170 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "finding.schema.json",
+  "type": "object",
+  "properties": {
+    "id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "dimension": {
+      "enum": [
+        "discover",
+        "understand",
+        "recommend",
+        "interact",
+        "transact",
+        "govern"
+      ]
+    },
+    "section": {
+      "enum": [
+        "executive-summary",
+        "business-profile",
+        "readiness-assessment",
+        "technical-audit",
+        "ai-visibility",
+        "competitor-analysis",
+        "agent-interoperability",
+        "transaction-readiness",
+        "security-governance",
+        "prioritized-backlog",
+        "implementation-roadmap",
+        "verification"
+      ]
+    },
+    "status": {
+      "enum": [
+        "pass",
+        "fail",
+        "review",
+        "untested",
+        "optional_absent",
+        "not_applicable"
+      ]
+    },
+    "priority": {
+      "enum": [
+        "P0",
+        "P1",
+        "P2",
+        "P3",
+        null
+      ]
+    },
+    "title": {
+      "type": "string",
+      "minLength": 1
+    },
+    "evidence": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "method": {
+            "enum": [
+              "automated",
+              "browser",
+              "public_search",
+              "public_source",
+              "owner_decision",
+              "sandbox",
+              "other"
+            ]
+          },
+          "source": {
+            "type": "string",
+            "minLength": 1
+          },
+          "observed_at": {
+            "type": "string",
+            "minLength": 1
+          },
+          "detail": {
+            "type": "string",
+            "minLength": 1
+          }
+        },
+        "required": [
+          "method",
+          "source",
+          "observed_at",
+          "detail"
+        ],
+        "additionalProperties": false
+      },
+      "minItems": 1
+    },
+    "action": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "impact": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "owner": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "effort": {
+      "enum": [
+        "S",
+        "M",
+        "L",
+        null
+      ]
+    },
+    "dependencies": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "minLength": 1
+      }
+    },
+    "acceptance": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "rollback": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "phase": {
+      "enum": [
+        "30",
+        "60",
+        "90",
+        null
+      ]
+    }
+  },
+  "required": [
+    "id",
+    "dimension",
+    "section",
+    "status",
+    "priority",
+    "title",
+    "evidence",
+    "action",
+    "impact",
+    "owner",
+    "effort",
+    "dependencies",
+    "acceptance",
+    "rollback",
+    "phase"
+  ],
+  "additionalProperties": false
+}

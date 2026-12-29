@@ -1,0 +1,261 @@
+{
+  "origin": "https://performace.app/",
+  "utc": "2026-12-29T06:28:39.221913+00:00",
+  "schema_version": 2,
+  "checks": {
+    "html": {
+      "status": 200,
+      "media_type": "text/html",
+      "bytes_read": 6558,
+      "body_nonempty": true,
+      "vary_accept": false,
+      "link_fields": 0,
+      "x_robots": [],
+      "meta_robots": [
+        "index, follow"
+      ],
+      "json_ld": [
+        "parsed",
+        "parsed",
+        "parsed",
+        "parsed"
+      ],
+      "body_words": 0,
+      "body_headings": 0,
+      "body_links": 0,
+      "canonical_links": 1,
+      "markdown_alternate_links": 0,
+      "describedby_links": 0,
+      "representation_candidate": true
+    },
+    "markdown": {
+      "status": 200,
+      "media_type": "text/html",
+      "bytes_read": 6558,
+      "body_nonempty": true,
+      "vary_accept": false,
+      "link_fields": 0,
+      "x_robots": [],
+      "meta_robots": [
+        "index, follow"
+      ],
+      "json_ld": [
+        "parsed",
+        "parsed",
+        "parsed",
+        "parsed"
+      ],
+      "body_words": 0,
+      "body_headings": 0,
+      "body_links": 0,
+      "canonical_links": 1,
+      "markdown_alternate_links": 0,
+      "describedby_links": 0,
+      "representation_candidate": false
+    },
+    "robots": {
+      "status": 200,
+      "media_type": "text/plain",
+      "bytes_read": 248,
+      "body_nonempty": true,
+      "plain_text": true,
+      "sitemap_declarations": 1,
+      "provider_policy_indications": {
+        "OAI-SearchBot": {
+          "provider": "ChatGPT",
+          "purpose": "search",
+          "homepage": {
+            "indication": "allowed",
+            "group": "wildcard"
+          },
+          "llms_txt": {
+            "indication": "allowed",
+            "group": "wildcard"
+          }
+        },
+        "GPTBot": {
+          "provider": "OpenAI",
+          "purpose": "training",
+          "homepage": {
+            "indication": "allowed",
+            "group": "wildcard"
+          },
+          "llms_txt": {
+            "indication": "allowed",
+            "group": "wildcard"
+          }
+        },
+        "ChatGPT-User": {
+          "provider": "ChatGPT",
+          "purpose": "user-directed retrieval",
+          "homepage": {
+            "indication": "allowed",
+            "group": "wildcard"
+          },
+          "llms_txt": {
+            "indication": "allowed",
+            "group": "wildcard"
+          }
+        },
+        "Claude-SearchBot": {
+          "provider": "Claude",
+          "purpose": "search",
+          "homepage": {
+            "indication": "allowed",
+            "group": "wildcard"
+          },
+          "llms_txt": {
+            "indication": "allowed",
+            "group": "wildcard"
+          }
+        },
+        "ClaudeBot": {
+          "provider": "Anthropic",
+          "purpose": "training",
+          "homepage": {
+            "indication": "allowed",
+            "group": "wildcard"
+          },
+          "llms_txt": {
+            "indication": "allowed",
+            "group": "wildcard"
+          }
+        },
+        "Claude-User": {
+          "provider": "Claude",
+          "purpose": "user-directed retrieval",
+          "homepage": {
+            "indication": "allowed",
+            "group": "wildcard"
+          },
+          "llms_txt": {
+            "indication": "allowed",
+            "group": "wildcard"
+          }
+        },
+        "Claude-Agent": {
+          "provider": "Claude",
+          "purpose": "agentic browser",
+          "homepage": {
+            "indication": "allowed",
+            "group": "wildcard"
+          },
+          "llms_txt": {
+            "indication": "allowed",
+            "group": "wildcard"
+          }
+        },
+        "Googlebot": {
+          "provider": "Google",
+          "purpose": "search",
+          "homepage": {
+            "indication": "allowed",
+            "group": "wildcard"
+          },
+          "llms_txt": {
+            "indication": "allowed",
+            "group": "wildcard"
+          }
+        },
+        "Google-Extended": {
+          "provider": "Google",
+          "purpose": "AI content-use control",
+          "homepage": {
+            "indication": "allowed",
+            "group": "wildcard"
+          },
+          "llms_txt": {
+            "indication": "allowed",
+            "group": "wildcard"
+          }
+        },
+        "Grok": {
+          "provider": "xAI",
+          "purpose": "web retrieval",
+          "status": "untested",
+          "note": "No verified provider crawler token in this toolkit; use independent web-enabled Grok test."
+        }
+      },
+      "policy_caveat": "Fixed-path robots rules only; provider-specific implementation, noindex, WAF and IP access not verified."
+    },
+    "sitemap": {
+      "status": 200,
+      "media_type": "text/html",
+      "bytes_read": 6558,
+      "body_nonempty": true,
+      "sitemap_root": false
+    },
+    "llms": {
+      "status": 200,
+      "media_type": "text/html",
+      "bytes_read": 6558,
+      "body_nonempty": true,
+      "text_candidate": false,
+      "markdown_h1": false,
+      "markdown_links": 0,
+      "llms_index_candidate": false
+    },
+    "llm_singular": {
+      "status": 200,
+      "media_type": "text/html",
+      "bytes_read": 6558,
+      "body_nonempty": true,
+      "text_candidate": false,
+      "markdown_h1": false,
+      "markdown_links": 0,
+      "note": "Singular alias diagnostic only; /llms.txt is the proposed convention."
+    },
+    "llms_full": {
+      "status": 200,
+      "media_type": "text/html",
+      "bytes_read": 6558,
+      "body_nonempty": true,
+      "text_candidate": false,
+      "markdown_h1": false,
+      "markdown_links": 0
+    },
+    "index_markdown": {
+      "status": 200,
+      "media_type": "text/html",
+      "bytes_read": 6558,
+      "body_nonempty": true,
+      "text_candidate": false,
+      "markdown_h1": false,
+      "markdown_links": 0
+    },
+    "index_html_markdown": {
+      "status": 200,
+      "media_type": "text/html",
+      "bytes_read": 6558,
+      "body_nonempty": true,
+      "text_candidate": false,
+      "markdown_h1": false,
+      "markdown_links": 0
+    },
+    "visitor_skill_index": {
+      "status": 200,
+      "media_type": "text/html",
+      "bytes_read": 6558,
+      "body_nonempty": true,
+      "json_object_candidate": false,
+      "shape_candidate": false,
+      "note": "Optional discovery metadata; not protocol, schema or tool execution validation."
+    },
+    "a2a_card": {
+      "status": 200,
+      "media_type": "text/html",
+      "bytes_read": 6558,
+      "body_nonempty": true,
+      "json_object_candidate": false,
+      "shape_candidate": false,
+      "note": "Optional discovery metadata; not protocol, schema or tool execution validation."
+    },
+    "unregistered_path": {
+      "status": 200,
+      "media_type": "text/html",
+      "bytes_read": 6558,
+      "body_nonempty": true,
+      "soft_404_candidate": true
+    }
+  }
+}

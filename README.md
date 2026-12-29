@@ -25,7 +25,7 @@ For an independent blind discovery result, start a **separate brand-free chat** 
 
 ## Real-world example: PerformAce
 
-The public [PerformAce baseline audit](examples/performace-baseline-2026-12-29.md) demonstrates why HTTP 200 is not the same as machine-readable content. The released helper identified a sitemap returning HTML and a homepage that returned HTML to a Markdown request. A separate source inspection found usable metadata but little text in the initial HTML response. The example includes reproducible commands, evidence, prioritised fixes and retest criteria; it does not claim recommendations or rankings improved.
+The public [PerformAce baseline audit](examples/performace-baseline-2026-12-29.md) demonstrates why HTTP 200 is not the same as machine-readable content. The released helper identified a sitemap returning HTML and a homepage that returned HTML to a Markdown request. A separate source inspection found usable metadata but little text in the initial HTML response. The example includes reproducible commands, evidence, prioritised fixes and retest criteria; it does not claim recommendations or rankings improved. The [expanded agent-readiness baseline](examples/performace-agent-readiness-2026-12-29.md) shows the exact llms.txt, provider-policy and optional discovery checks against the same unchanged site.
 
 If your assistant has access to your website project, follow up with this request.
 
@@ -88,13 +88,13 @@ python3 -m unittest discover -s tests -v
 python3 package.py
 ```
 
-Four GETs check HTML, Markdown, robots.txt and the conventional sitemap path. Requires public IPv4 and direct HTTPS. No redirects or credentials. Responses over 1 MiB need manual review. A representation candidate is a content-type and body heuristic. Review actual meaning, linked resources and crawler policies separately. JSON parsing alone cannot establish schema validity.
+Twelve fixed read-only GETs check HTML, Markdown negotiation and alternate root paths, robots.txt, sitemap.xml, llms.txt (plus singular alias and optional full file), optional visitor-skill/A2A metadata, and a likely-absent path. The output includes initial HTML body heuristics and advisory provider policy indications for ChatGPT/OpenAI, Claude/Anthropic and Google; Grok requires a separate web-enabled test. The [agent-readiness checklist](skills/whythen-agent-ready/references/readiness.md) explains automated vs manual checks, current provider documentation, and optional MCP/WebMCP/A2A integration verification. Requires public IPv4 and direct HTTPS. No redirects or credentials. Responses over 1 MiB need manual review. A representation candidate is a content-type and body heuristic. Review actual meaning, linked resources and crawler policies separately. JSON parsing alone cannot establish schema validity.
 
 ## Hypothetical example finding
 
 A buyer asks for a technical leader to stabilise a ten-person team. The provider misses the shortlist. When named, the assistant quotes an obsolete fee. Supplying the service page corrects the price. Record three observations. Check current pages and downloadable materials for conflicting fees before editing anything. If the live sources agree, investigate the cited source and recrawl status. Avoid guessing why a model used old information.
 
-Use [the buyer protocol](skills/whythen-agent-ready/references/buyer.md) in separate clean sessions for each provider. A skill cannot independently query another assistant without access. Keep blind mentions, prompted rankings and qualified leads separate.
+Use [the buyer protocol](skills/whythen-agent-ready/references/buyer.md) in separate clean ChatGPT, Claude and Grok sessions. A skill cannot independently query another assistant without access. Keep blind mentions, prompted rankings and qualified leads separate.
 
 ## Work with Why Then
 

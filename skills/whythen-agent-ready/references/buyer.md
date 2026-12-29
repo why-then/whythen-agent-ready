@@ -1,6 +1,6 @@
 # Buyer tests
 
-Use a new session with web search, no connected company tools and no prior brand context. A named follow-up permanently ends the blind phase for that chat. If assistant access is missing, return the exact prompt and mark pending. Keep sensitive buyer details out of external prompts.
+Use separate new sessions with web search, no connected company tools and no prior brand context for ChatGPT, Claude and Grok. Gemini or Perplexity may be added if useful. Record the provider, exact model if shown, search mode, retrieval/citations, and date. If any provider is unavailable, mark pending/untested rather than simulate its answer; an HTTP or web-search probe is not an independent assistant run. A named follow-up permanently ends the blind phase for that chat. If assistant access is missing, return the exact prompt and mark pending. Keep sensitive buyer details out of external prompts.
 
 ## Blind
 

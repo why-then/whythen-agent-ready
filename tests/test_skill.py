@@ -49,8 +49,54 @@ class Checks(unittest.TestCase):
             response.headers["Location"] = "http://localhost/"
             response.read.return_value = b""
             report = audit.audit("https://example.org")
-            self.assertEqual(4, conn.return_value.request.call_count)
+            self.assertEqual(len(audit.PROBES), conn.return_value.request.call_count)
             self.assertIn("review", report["checks"]["html"])
+
+    def test_agent_files(self):
+        headers = Message()
+        headers["Content-Type"] = "text/plain; charset=utf-8"
+        valid = b"# Example\n\n> Summary\n\n## Pages\n- [Pricing](https://example.org/pricing): Terms"
+        result = audit.inspect("/llms.txt", "text/markdown", 200, headers, valid)
+        self.assertTrue(result["llms_index_candidate"])
+        self.assertEqual(result["markdown_links"], 1)
+        self.assertFalse(audit.inspect("/llms.txt", "text/markdown", 200, headers,
+                                       b"<!DOCTYPE html><html>fallback</html>")["llms_index_candidate"])
+        headers.replace_header("Content-Type", "text/html")
+        self.assertFalse(audit.inspect("/llms.txt", "text/markdown", 200, headers, valid)
+                         ["llms_index_candidate"])
+        headers.replace_header("Content-Type", "application/json")
+        self.assertTrue(audit.inspect("/.well-known/agent-skills/index.json", "application/json",
+                                      200, headers, b'{"skills": []}')["shape_candidate"])
+        self.assertFalse(audit.inspect("/.well-known/agent-card.json", "application/json",
+                                       200, headers, b'{"skills": []}')["shape_candidate"])
+        self.assertFalse(audit.inspect("/.well-known/agent-card.json", "application/json",
+                                       200, headers, b'not-json')["shape_candidate"])
+
+    def test_raw_body_and_links(self):
+        headers = Message()
+        headers["Content-Type"] = "text/html"
+        body = b'<html><head><title>Example</title><link rel="alternate" type="text/markdown" href="/index.md"><link rel="describedby" href="/llms.txt"></head><body><div id="root"></div><script>Lots of code here</script></body></html>'
+        result = audit.inspect("/", "text/html", 200, headers, body)
+        self.assertEqual(result["body_words"], 0)
+        self.assertEqual(result["markdown_alternate_links"], 1)
+        self.assertEqual(result["describedby_links"], 1)
+        visible = audit.inspect("/", "text/html", 200, headers,
+                                b"<html><body><h1>Real heading</h1><a href='/pricing'>Pricing</a></body></html>")
+        self.assertEqual(visible["body_words"], 3)
+        self.assertEqual(visible["body_headings"], 1)
+        self.assertEqual(visible["body_links"], 1)
+
+    def test_provider_policy(self):
+        body = "User-agent: *\nDisallow: /\nUser-agent: OAI-SearchBot\nAllow: /\nDisallow: /*.txt$\nAllow: /llms.txt$\nUser-agent: GPTBot\nDisallow: /\nUser-agent: GPTBot\nAllow: /llms.txt\n"
+        result = audit.provider_policy(body)
+        self.assertEqual(result["OAI-SearchBot"]["homepage"]["indication"], "allowed")
+        self.assertEqual(result["OAI-SearchBot"]["llms_txt"]["indication"], "allowed")
+        self.assertEqual(result["GPTBot"]["homepage"]["indication"], "disallowed")
+        self.assertEqual(result["GPTBot"]["llms_txt"]["indication"], "allowed")
+        self.assertEqual(result["Claude-SearchBot"]["homepage"]["indication"], "disallowed")
+        self.assertEqual(result["Grok"]["status"], "untested")
+        self.assertEqual(audit.robots_indication(audit.robots_groups("User-agent: *\nDisallow: /%2F"), "GPTBot", "/")["indication"], "review")
+        self.assertEqual(audit.robots_indication(audit.robots_groups("User-agent: *\nDisallow: /*.txt$"), "GPTBot", "/llms.txt")["indication"], "disallowed")
 
     def test_dag(self):
         graph = json.loads((skill / "references/dag.json").read_text())

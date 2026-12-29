@@ -13,9 +13,19 @@ An open-format agent skill by [Patrick Henry at Why Then](https://whythen.us/) f
 | Recommendable | What makes you credible against alternatives? | Evidence gaps and proposed service copy |
 | Actionable | What can a visitor safely do next? | Optional visitor skill, MCP server and WebMCP action |
 
-## Try it
+## Try it in ChatGPT Work (no permanent installation required)
 
-> Use whythen-agent-ready on my website [URL]. We sell [service] to [buyer] when they struggle with [problem]. Our goal is [conversion]. Test discovery without naming us first. Compare us with the shortlist, check our pricing and proof, then give me prioritised tickets and replacement copy.
+1. [Download the packaged skill ZIP](https://github.com/why-then/whythen-agent-ready/releases/latest/download/whythen-agent-ready.zip).
+2. Open a ChatGPT Work chat, attach the ZIP and paste the prompt below. Replace the brackets with your business details.
+3. Review the results. If the chat cannot unpack the archive, access the web, or run Python, use the [local workflow](#run-locally) and provide the resulting JSON. The assistant must identify any untested checks.
+
+> Read SKILL.md and its referenced files from the attached whythen-agent-ready.zip. Audit my public website [URL]. We sell [service] to [buyer] when they struggle with [problem]. Our goal is [conversion]. Start with the public HTTP baseline. Prepare an unbranded buyer prompt for a separate clean chat, then compare the evidence on my website and other sources. Give me prioritised tickets and replacement copy. Do not change or deploy anything.
+
+For an independent blind discovery result, start a **separate brand-free chat** with web search, no connected company tools, and the unbranded prompt. Do not provide this ZIP, brand name, or website URL to that chat. Return its answer to the audit chat. Use the [buyer protocol](skills/whythen-agent-ready/references/buyer.md) to keep the blind result separate from the named follow-up.
+
+## Real-world example: PerformAce
+
+The public [PerformAce baseline audit](examples/performace-baseline-2026-12-29.md) demonstrates why HTTP 200 is not the same as machine-readable content. The released helper identified a sitemap returning HTML and a homepage that returned HTML to a Markdown request. A separate source inspection found usable metadata but little text in the initial HTML response. The example includes reproducible commands, evidence, prioritised fixes and retest criteria; it does not claim recommendations or rankings improved.
 
 If your assistant has access to your website project, follow up with this request.
 
@@ -26,7 +36,7 @@ If your assistant has access to your website project, follow up with this reques
 Review [the skill](skills/whythen-agent-ready/SKILL.md) and its [Python helper](skills/whythen-agent-ready/scripts/audit.py). Use the packaged `whythen-agent-ready.zip` or build it with `python3 package.py` from the repository root. The GitHub source archive contains the whole project and has a different layout.
 
 - [Claude](https://support.claude.com/en/articles/12512180-use-skills-in-claude) — enable code execution and file creation, open Skills and upload the skill ZIP.
-- [ChatGPT](https://help.openai.com/en/articles/20001066-skills-in-chatgpt) — in eligible workspaces use Skills → Add → Upload from your computer. If Skills is unavailable, supply the instructions and reference files as chat context and run the audit locally.
+- [ChatGPT](https://help.openai.com/en/articles/20001066-skills-in-chatgpt) — where skill upload is available, use Plugins → Skills → Add → Upload from your computer. Otherwise use the no-install Work workflow above; attaching a ZIP is not a permanent skill installation. A skill-only plugin can also distribute the same files where supported.
 - Claude Code or Codex — copy `skills/whythen-agent-ready` into the website project's `.claude/skills/` or `.agents/skills/` respectively.
 
 ## Build visitor tools
@@ -80,7 +90,7 @@ python3 package.py
 
 Four GETs check HTML, Markdown, robots.txt and the conventional sitemap path. Requires public IPv4 and direct HTTPS. No redirects or credentials. Responses over 1 MiB need manual review. A representation candidate is a content-type and body heuristic. Review actual meaning, linked resources and crawler policies separately. JSON parsing alone cannot establish schema validity.
 
-## Example finding
+## Hypothetical example finding
 
 A buyer asks for a technical leader to stabilise a ten-person team. The provider misses the shortlist. When named, the assistant quotes an obsolete fee. Supplying the service page corrects the price. Record three observations. Check current pages and downloadable materials for conflicting fees before editing anything. If the live sources agree, investigate the cited source and recrawl status. Avoid guessing why a model used old information.
 
@@ -89,5 +99,7 @@ Use [the buyer protocol](skills/whythen-agent-ready/references/buyer.md) in sepa
 ## Work with Why Then
 
 For a hands-on review, integration into your existing site or ongoing testing against real buyer questions, [talk to Patrick at Why Then](https://whythen.us/#contact). Keep customer data and private site reports out of public GitHub issues.
+
+If you find the toolkit useful, star the repository. Share reproducible findings or issues without disclosing private customer data.
 
 Released under the [MIT License](LICENSE).

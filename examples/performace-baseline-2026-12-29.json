@@ -1,0 +1,55 @@
+{
+  "origin": "https://performace.app/",
+  "utc": "2026-12-29T06:08:35.477932+00:00",
+  "checks": {
+    "html": {
+      "status": 200,
+      "media_type": "text/html",
+      "bytes_read": 6558,
+      "vary_accept": false,
+      "link_fields": 0,
+      "x_robots": [],
+      "meta_robots": [
+        "index, follow"
+      ],
+      "json_ld": [
+        "parsed",
+        "parsed",
+        "parsed",
+        "parsed"
+      ],
+      "representation_candidate": true
+    },
+    "markdown": {
+      "status": 200,
+      "media_type": "text/html",
+      "bytes_read": 6558,
+      "vary_accept": false,
+      "link_fields": 0,
+      "x_robots": [],
+      "meta_robots": [
+        "index, follow"
+      ],
+      "json_ld": [
+        "parsed",
+        "parsed",
+        "parsed",
+        "parsed"
+      ],
+      "representation_candidate": false
+    },
+    "robots": {
+      "status": 200,
+      "media_type": "text/plain",
+      "bytes_read": 248,
+      "plain_text": true,
+      "sitemap_declarations": 1
+    },
+    "sitemap": {
+      "status": 200,
+      "media_type": "text/html",
+      "bytes_read": 6558,
+      "sitemap_root": false
+    }
+  }
+}

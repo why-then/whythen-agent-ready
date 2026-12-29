@@ -12,16 +12,22 @@ from collections import Counter
 from pathlib import Path
 from urllib.parse import urlsplit
 from framework import DIMENSIONS
+from scorecards import AREAS, area, provider_rows, protocols
 
 ROOT = Path(__file__).resolve().parents[1]
-VERSION = "0.5.0"
+VERSION = "0.6.0"
 STATUSES = ("pass","fail","review","untested","optional_absent","not_applicable")
 SECTIONS = ("executive-summary","business-profile","readiness-assessment","technical-audit",
             "ai-visibility","competitor-analysis","agent-interoperability","transaction-readiness",
             "security-governance","prioritized-backlog","implementation-roadmap","verification")
+LEGACY_SECTIONS=SECTIONS
 LABELS = dict(zip(SECTIONS, ("Executive summary","Business profile","Readiness assessment","Technical audit",
     "AI visibility","Competitor analysis","Agent interoperability","Transaction readiness",
     "Security and governance","Prioritized backlog","Implementation roadmap","Verification")))
+LEGACY_LABELS=LABELS.copy()
+LABELS["provider-scorecard"]="Independent AI provider scorecard"
+LABELS["protocol-matrix"]="Agent protocol readiness matrix"
+SECTIONS=SECTIONS[:5]+("provider-scorecard","protocol-matrix")+SECTIONS[5:]
 STATE_MAP = {"observed":"pass","finding":"fail","review":"review","untested":"untested","optional_absent":"optional_absent"}
 
 def load(path):
@@ -51,6 +57,9 @@ def metrics(findings):
                 "pass_rate":round(100*c["pass"]/n,1) if n else None,
                 "coverage":round(100*reviewed/eligible,1) if eligible else None}
     return {"overall":m(findings),"dimensions":{d:m([f for f in findings if f["dimension"]==d]) for d in DIMENSIONS}}
+
+def area_metrics(findings):
+    return {k:metrics([f for f in findings if area(f)==k])["overall"] for k in AREAS}
 
 def normalize(raw, manual=None, previous=None):
     origin_key(raw["origin"])
@@ -93,12 +102,25 @@ def normalize(raw, manual=None, previous=None):
         if id not in rows or rows[id]["status"] not in ("fail","review") or not set(fields)<=editable:
             raise ValueError("Invalid ticket enrichment: "+id)
         rows[id].update(fields)
+    providers=provider_rows(manual.get("provider_runs",[]))
+    # Provider observations are separately scored only for completed unbranded runs.
+    for p in providers:
+        if p["phase"]!="blind": continue
+        id="provider:"+p["provider"]
+        if id in rows: raise ValueError("Reserved provider finding ID")
+        status="review" if p["status"]=="incomplete" else "untested" if p["status"]!="completed" else "pass" if p["target_rank"] is not None else "fail"
+        rows[id]={"id":id,"dimension":"recommend","section":"ai-visibility","status":status,
+            "priority":"P1" if status=="fail" else "P2" if status=="review" else None,
+            "title":p["provider"]+" independent blind shortlist",
+            "evidence":[{"method":"other","source":p["session"] or p["provider"],"observed_at":p["observed_at"] or raw["utc"],"detail":json.dumps(p,ensure_ascii=False)}],
+            "action":"Repeat a complete unbranded, web-enabled test and verify the cited evidence." if status in ("fail","review") else None,
+            "impact":None,"owner":None,"effort":None,"dependencies":[],"acceptance":None,"rollback":None,"phase":None}
     findings=list(rows.values())
-    report={"schema_version":"1.0.0","toolkit_version":VERSION,"origin":raw["origin"],"audit_utc":raw["utc"],
+    report={"schema_version":"2.0.0","toolkit_version":VERSION,"origin":raw["origin"],"audit_utc":raw["utc"],
             "profile":profile,"business":manual.get("business",{"name":None,"audience":None,"goal":None,"model":None}),
             "scope":{"http_probes":len(raw["checks"]),"http_responses":sum("status" in x for x in raw["checks"].values()),
                      "read_only":True,"agent_first":"Humans and authorized agents are first-class users. Prioritize discoverability, accurate retrieval, safe action, optional transactions and governance."},
-            "findings":findings,"metrics":metrics(findings),
+            "findings":findings,"metrics":metrics(findings),"area_metrics":area_metrics(findings),"providers":providers,"protocols":protocols(findings),
             "sections":[{"id":id,"title":LABELS[id]} for id in SECTIONS],
             "competitors":manual.get("competitors",[]),"buyer_intents":manual.get("buyer_intents",[]),
             "limitations":manual.get("limitations",["Public HTTP baseline only; rendered and independent provider tests pending."]),
@@ -149,13 +171,23 @@ def schema_check(value,schema,path="$"):
 
 def validate(report):
     from datetime import datetime
-    schema_check(report,load(ROOT/"schemas"/"audit.schema.json"))
+    legacy=report.get("schema_version")=="1.0.0"
+    schema_check(report,load(ROOT/"schemas"/("audit-v1.schema.json" if legacy else "audit.schema.json")))
     origin_key(report["origin"])
-    if [x["id"] for x in report["sections"]]!=list(SECTIONS): raise ValueError("Unexpected section order")
-    if [x["title"] for x in report["sections"]]!=list(LABELS.values()): raise ValueError("Unexpected section titles")
+    if [x["id"] for x in report["sections"]]!=list(LEGACY_SECTIONS if legacy else SECTIONS): raise ValueError("Unexpected section order")
+    if [x["title"] for x in report["sections"]]!=[LABELS[id] for id in (LEGACY_SECTIONS if legacy else SECTIONS)]: raise ValueError("Unexpected section titles")
     ids=[x["id"] for x in report["findings"]]
     if len(ids)!=len(set(ids)): raise ValueError("Duplicate finding IDs")
     if report["metrics"]!=metrics(report["findings"]): raise ValueError("Metrics do not match findings")
+    if not legacy:
+        if report["area_metrics"]!=area_metrics(report["findings"]): raise ValueError("Area metrics do not match findings")
+        if report["providers"]!=provider_rows(report["providers"]): raise ValueError("Provider rows missing or out of order")
+        if report["protocols"]!=protocols(report["findings"]): raise ValueError("Protocol matrix does not match findings")
+        by={f["id"]:f for f in report["findings"]}
+        for p in report["providers"]:
+            if p["phase"]!="blind": continue
+            status="review" if p["status"]=="incomplete" else "untested" if p["status"]!="completed" else "pass" if p["target_rank"] is not None else "fail"
+            if by.get("provider:"+p["provider"],{}).get("status")!=status: raise ValueError("Provider finding disagrees with scorecard")
     def timestamp(v):
         t=datetime.fromisoformat(v.replace("Z","+00:00"))
         if t.tzinfo is None: raise ValueError("Timestamp requires timezone")
@@ -177,32 +209,32 @@ def pct(x): return "N/A" if x is None else f"{x:g}%"
 
 def radar(r):
     """Actual pass rate over determinate checks; unknown axes have no point or zero."""
-    ds=r["metrics"]["dimensions"]; cx,cy,rad=300,220,145
+    ds=r["area_metrics"]; axes=list(AREAS); cx,cy,rad=380,295,185
     def xy(i,v):
-        a=i*math.tau/6
+        a=i*math.tau/len(axes)
         return cx+rad*v/100*math.sin(a),cy-rad*v/100*math.cos(a)
     def points(values):return " ".join(f"{x:.1f},{y:.1f}" for i,v in enumerate(values) for x,y in [xy(i,v)])
-    svg=['<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 485" font-family="system-ui,sans-serif" role="img" aria-label="Six-axis evidence coverage and determinate pass rate radar chart">']
+    svg=['<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 640" font-family="system-ui,sans-serif" role="img" aria-label="Twelve-axis evidence coverage and determinate pass rate radar chart">']
     for v in (20,40,60,80,100):
-        svg.append(f'<polygon points="{points([v]*6)}" fill="none" stroke="#d5dce4"/>')
-    for i,d in enumerate(DIMENSIONS):
+        svg.append(f'<polygon points="{points([v]*len(axes))}" fill="none" stroke="#d5dce4"/>')
+    for i,d in enumerate(axes):
         x,y=xy(i,100); lx,ly=xy(i,127)
         svg.append(f'<line x1="{cx}" y1="{cy}" x2="{x:.1f}" y2="{y:.1f}" stroke="#d5dce4"/>')
-        svg.append(f'<text x="{lx:.1f}" y="{ly:.1f}" text-anchor="middle" font-size="15" fill="#172d3a" font-weight="600">{d.title()}</text>')
+        svg.append(f'<text x="{lx:.1f}" y="{ly:.1f}" text-anchor="middle" font-size="13" fill="#172d3a" font-weight="600">{e(AREAS[d])}</text>')
         svg.append(f'<text x="{lx:.1f}" y="{ly+18:.1f}" text-anchor="middle" font-size="12" fill="#61717a">{e(pct(ds[d]["pass_rate"]))} · {ds[d]["determinate"]} rated</text>')
     for key,col in (("coverage","#21877d"),("pass_rate","#e18d3b")):
-        vals=[ds[d][key] for d in DIMENSIONS]
+        vals=[ds[d][key] for d in axes]
         if all(v is not None for v in vals):
             svg.append(f'<polygon points="{points(vals)}" fill="{col}" fill-opacity=".09" stroke="{col}" stroke-width="2"/>')
         else:
             for i,v in enumerate(vals):
-                nxt=(i+1)%6
+                nxt=(i+1)%len(axes)
                 if v is not None and vals[nxt] is not None:
                     x,y=xy(i,v);xx,yy=xy(nxt,vals[nxt]);svg.append(f'<line x1="{x:.1f}" y1="{y:.1f}" x2="{xx:.1f}" y2="{yy:.1f}" stroke="{col}" stroke-width="2"/>')
         for i,v in enumerate(vals):
             if v is not None:
                 x,y=xy(i,v);svg.append(f'<circle cx="{x:.1f}" cy="{y:.1f}" r="5" fill="{col}" stroke="white" stroke-width="1.5"/>')
-    svg.append('<circle cx="115" cy="461" r="5" fill="#21877d"/><text x="128" y="465" font-size="12" fill="#172d3a">Evidence coverage</text><circle cx="327" cy="461" r="5" fill="#e18d3b"/><text x="340" y="465" font-size="12" fill="#172d3a">Determinate pass rate</text></svg>')
+    svg.append('<circle cx="185" cy="610" r="5" fill="#21877d"/><text x="198" y="614" font-size="12" fill="#172d3a">Evidence coverage</text><circle cx="397" cy="610" r="5" fill="#e18d3b"/><text x="410" y="614" font-size="12" fill="#172d3a">Determinate pass rate</text></svg>')
     return "".join(svg)
 
 def render_markdown(r):
@@ -216,10 +248,21 @@ def render_markdown(r):
         elif s=="business-profile":
             out += [f"- **{k.title()}:** {md(v)}" for k,v in r["business"].items()]
         elif s=="readiness-assessment":
-            out += ["![Six-dimensional radar chart](radar.svg)", "", "Pass rate = pass / (pass + fail); assessed coverage = (pass + fail + review) / eligible checks. No universal maturity score. Optional absences and owner-confirmed not-applicable items excluded.",
+            out += ["![Twelve-area radar chart](radar.svg)", "", "Pass rate = pass / (pass + fail); assessed coverage = (pass + fail + review) / eligible checks. No universal maturity score. Optional absences and owner-confirmed not-applicable items excluded.",
                     "| Dimension | Pass | Fail | Review | Untested | Determinate pass rate | Coverage |","|---|---:|---:|---:|---:|---:|---:|"]
             for d,m in r["metrics"]["dimensions"].items():
                 c=m["counts"];out.append(f"| {d.title()} | {c['pass']} | {c['fail']} | {c['review']} | {c['untested']} | {pct(m['pass_rate'])} ({m['determinate']} rated) | {pct(m['coverage'])} |")
+            out += ["", "| Agent-first area | Pass rate | Coverage |", "|---|---:|---:|"]
+            for d,m in r["area_metrics"].items():out.append(f"| {AREAS[d]} | {pct(m['pass_rate'])} ({m['determinate']} rated) | {pct(m['coverage'])} |")
+        elif s=="provider-scorecard":
+            out += ["A completed blind test is one sampled answer, not universal ranking. Incomplete/blocked runs have no rank; named claims require actual evidence.", "| Provider | Phase | Status | Rank | Candidates observed | Accuracy | Evidence / notes |","|---|---|---|---|---|---|---|"]
+            for p in r["providers"]:out.append("| "+" | ".join(md(x) for x in (p["provider"],p["phase"],p["status"],p["target_rank"],"; ".join(p["candidates"]),p["accuracy"],p["notes"]))+" |")
+            for p in r["providers"]:
+                if p["status"]!="untested":
+                    out += ["",f"**{md(p['provider'])} / {md(p['phase'])} — evidence**",f"- Model: {md(p['model'])}; timestamp: {md(p['observed_at'])}; session: {md(p['session'])}",f"- Submitted prompt: {md(p['prompt'])}",f"- Observed URLs: {md('; '.join(p['citations']))}"]
+        elif s=="protocol-matrix":
+            out += ["Presence and shape are not live protocol conformance. Optional capabilities depend on business need.","| Protocol | Endpoint / scope | Evidence status | Observation | Finding IDs |","|---|---|---|---|---|"]
+            for p in r["protocols"]:out.append("| "+" | ".join(md(x) for x in (p["label"],p["endpoint"],p["status"],p["observation"],", ".join(p["findings"])))+" |")
         elif s=="prioritized-backlog":
             out += ["| ID | Priority | Issue | Action | Owner | Effort | Acceptance | Rollback |","|---|---|---|---|---|---|---|---|"]
             for f in issues(r):out.append("| "+" | ".join(md(f[k]) for k in ("id","priority","title","action","owner","effort","acceptance","rollback"))+" |")
@@ -252,6 +295,10 @@ def render_html(r):
     road="".join(f'<article><h3>Days {label}</h3><ul>'+ "".join(f'<li>{e(f["title"])}</li>' for f in issues(r) if f["phase"]==phase)+'</ul></article>' for phase,label in (("30","1–30"),("60","31–60"),("90","61–90")))
     details="".join(f'<details><summary>{e(f["title"])} <span class="status {e(f["status"])}">{e(f["status"])}</span></summary><p>{e(f["action"])}</p><ul>'+ "".join(f'<li>{e(a["method"])} · {e(a["observed_at"])} · {e(a["source"])}<br>{e(a["detail"])}</li>' for a in f["evidence"])+'</ul></details>' for f in r["findings"])
     comp="".join(f'<li><strong>{e(x["name"])}</strong> — {e(x["evidence"])} <small>{e(x["source"])}</small></li>' for x in r["competitors"])
+    p_rows="".join("<tr>"+"".join(f"<td>{e(v)}</td>" for v in (p["provider"],p["phase"],p["status"],p["target_rank"],"; ".join(p["candidates"]),p["accuracy"],p["notes"]))+"</tr>" for p in r["providers"])
+    provider_detail="".join(f'<details><summary>{e(p["provider"])} / {e(p["phase"])} evidence</summary><p>Model: {e(p["model"])} · {e(p["observed_at"])} · {e(p["session"])}</p><p>Prompt: {e(p["prompt"])}</p><p>Observed URLs: {e("; ".join(p["citations"]))}</p></details>' for p in r["providers"] if p["status"]!="untested")
+    proto_rows="".join("<tr>"+"".join(f"<td>{e(v)}</td>" for v in (p["label"],p["endpoint"],p["status"],p["observation"],", ".join(p["findings"])))+"</tr>" for p in r["protocols"])
+    area_rows="".join(f'<tr><td>{e(AREAS[d])}</td><td>{pct(m["pass_rate"])} ({m["determinate"]})</td><td>{pct(m["coverage"])}</td></tr>' for d,m in r["area_metrics"].items())
     compare="<p>No comparable previous normalized report supplied.</p>"
     if r["comparison"]:
         q=r["comparison"];compare=f'<p>Matched finding IDs: {len(q["matched"])} · Previous: {e(q["previous_utc"])} · Changed status: {sum(x["before"]!=x["after"] for x in q["matched"])} · New: {len(q["new_ids"])} · Removed: {len(q["removed_ids"])}.</p>'
@@ -260,7 +307,10 @@ def render_html(r):
 :root{{font-family:Inter,system-ui,sans-serif;color:#172d3a;background:#f4f7f8;font-size:15px}}*{{box-sizing:border-box}}body{{margin:0}}main{{max-width:1240px;margin:auto;padding:32px 24px 60px}}header{{border-bottom:1px solid #d5dce4;padding-bottom:24px;margin-bottom:24px}}h1{{font-size:clamp(28px,4vw,44px);margin:12px 0;letter-spacing:-.04em}}h2{{font-size:23px;margin:0 0 16px}}h3{{font-size:16px}}p,li{{line-height:1.55}}.brand{{font-weight:800;letter-spacing:.05em;color:#21877d}}.sub,small{{color:#61717a;display:block;font-size:12px}}.hero{{max-width:850px}}.kpis,.columns,.road{{display:grid;gap:16px}}.kpis{{grid-template-columns:repeat(4,1fr);margin-bottom:18px}}.columns{{grid-template-columns:1.2fr 1fr}}.road{{grid-template-columns:repeat(3,1fr)}}section,article,.kpi{{background:white;border:1px solid #dce4e8;border-radius:14px;padding:23px;margin-bottom:16px}}.kpi{{margin:0}}.kpi b{{font-size:32px;display:block}}.legend{{display:flex;gap:18px;flex-wrap:wrap;font-size:13px}}.dot{{display:inline-block;width:11px;height:11px;border-radius:50%;margin-right:5px}}svg{{width:100%;height:auto;display:block}}.barrow{{display:grid;grid-template-columns:110px 1fr 40px;align-items:center;gap:10px;margin:15px 0}}.track{{height:10px;border-radius:12px;background:#edf1f3;overflow:hidden}}.track i{{display:block;height:100%;border-radius:12px}}.barrow b{{text-align:right}}.tablewrap{{overflow-x:auto}}table{{width:100%;border-collapse:collapse;font-size:14px}}th,td{{text-align:left;vertical-align:top;padding:12px;border-bottom:1px solid #e5eaed}}th{{font-size:12px;color:#61717a}}.status{{display:inline-block;padding:4px 8px;border-radius:6px;background:#edf1f3;white-space:nowrap;font-size:12px}}.fail{{background:#fee7e6;color:#8c3030}}.review{{background:#fff0de;color:#8a4d17}}.pass{{background:#e0f3ea;color:#176357}}details{{border-bottom:1px solid #dce4e8;padding:10px 0;overflow-wrap:anywhere}}summary{{cursor:pointer;font-weight:600}}footer{{font-size:12px;color:#61717a}}@media(max-width:780px){{.kpis{{grid-template-columns:repeat(2,1fr)}}.columns,.road{{grid-template-columns:1fr}}main{{padding:20px 12px}}section,article,.kpi{{padding:17px}}}}@media print{{body{{background:white}}details{{display:none}}section,article{{break-inside:avoid}}}}
 </style></head><body><main><header><div class="brand">why/then · AGENT READY</div><h1>{e(r["business"]["name"] or r["origin"])}</h1><div class="sub">{e(r["origin"])} · {e(r["audit_utc"])} · {e(r["profile"])}</div><p class="hero">{e(r["scope"]["agent_first"])}</p></header>
 <div class="kpis"><div class="kpi"><small>Public HTTP probes</small><b>{r["scope"]["http_probes"]}</b></div><div class="kpi"><small>Confirmed failures</small><b style="color:#c84d4c">{c["fail"]}</b></div><div class="kpi"><small>Review signals</small><b style="color:#b87529">{c["review"]}</b></div><div class="kpi"><small>Untested</small><b>{c["untested"]}</b></div></div>
-<div class="columns"><section><h2>Six-dimensional readiness</h2>{radar(r)}<div class="legend"><span><i class="dot" style="background:#21877d"></i>Evidence coverage</span><span><i class="dot" style="background:#e18d3b"></i>Determinate pass rate</span></div><p class="sub">Pass rate = pass ÷ (pass + fail). Coverage = (pass + fail + review) ÷ eligible checks. N/A is omitted, not plotted as zero. Coverage is not maturity. Sparse ratings are directional only.</p></section><section><h2>Issue breakdown</h2>{bars}<p class="sub">Optional absence and confirmed not applicable are tracked separately, not penalized.</p><h3>Business goal</h3><p>{e(r["business"]["goal"])}</p><h3>Commercial context</h3><p>{e(r["business"]["audience"])}</p></section></div>
+<div class="columns"><section><h2>Twelve-area agent-first readiness</h2>{radar(r)}<div class="legend"><span><i class="dot" style="background:#21877d"></i>Evidence coverage</span><span><i class="dot" style="background:#e18d3b"></i>Determinate pass rate</span></div><p class="sub">Pass rate = pass ÷ (pass + fail). Coverage = (pass + fail + review) ÷ eligible checks. N/A is omitted, not plotted as zero. Coverage is not maturity. Sparse ratings are directional only.</p></section><section><h2>Issue breakdown</h2>{bars}<p class="sub">Optional absence and confirmed not applicable are tracked separately, not penalized.</p><h3>Business goal</h3><p>{e(r["business"]["goal"])}</p><h3>Commercial context</h3><p>{e(r["business"]["audience"])}</p></section></div>
+<section><h2>Independent AI provider scorecard</h2><p class="sub">Blind and named tests are distinct. Partial or blocked sessions have no rank.</p><div class="tablewrap"><table><thead><tr><th>Provider</th><th>Phase</th><th>Status</th><th>Target rank</th><th>Observed candidates</th><th>Accuracy</th><th>Evidence / notes</th></tr></thead><tbody>{p_rows}</tbody></table></div>{provider_detail}</section>
+<section><h2>Protocol readiness matrix</h2><p class="sub">Review signals do not establish working protocols; only adopt appropriate capabilities.</p><div class="tablewrap"><table><thead><tr><th>Protocol</th><th>Endpoint / scope</th><th>Status</th><th>Observation</th><th>Finding IDs</th></tr></thead><tbody>{proto_rows}</tbody></table></div></section>
+<section><h2>Agent-first areas</h2><div class="tablewrap"><table><thead><tr><th>Area</th><th>Pass rate (rated)</th><th>Coverage</th></tr></thead><tbody>{area_rows}</tbody></table></div></section>
 <section><h2>Evidence by dimension</h2><div class="tablewrap"><table><thead><tr><th>Area</th><th>Pass</th><th>Fail</th><th>Review</th><th>Untested</th><th>Pass rate (rated)</th><th>Coverage</th></tr></thead><tbody>{dims}</tbody></table></div></section>
 <section><h2>Priority backlog</h2><div class="tablewrap"><table><thead><tr><th>Status</th><th>Priority</th><th>Issue</th><th>Action</th><th>Owner / effort</th></tr></thead><tbody>{rows}</tbody></table></div></section>
 <section><h2>30 / 60 / 90-day roadmap</h2><p class="sub">Proposed phases, not delivery commitments.</p><div class="road">{road}</div></section>

@@ -1,0 +1,551 @@
+{
+  "origin": "https://performace.app/",
+  "profile": "sports-technology",
+  "audit_utc": "2026-12-29T18:27:17.084790+00:00",
+  "business": {
+    "name": "PerformAce",
+    "audience": "Youth athletes, parents and coaches",
+    "goal": "Increase appropriate athlete/coach installs and sustained product use.",
+    "model": "Early iOS beta / youth sports science platform; paid offer unconfirmed."
+  },
+  "findings": [
+    {
+      "id": "conversion_readiness",
+      "dimension": "interact",
+      "section": "agent-interoperability",
+      "status": "fail",
+      "priority": "P0",
+      "title": "Advertised TestFlight destination still returns 404",
+      "evidence": [
+        {
+          "method": "public_source",
+          "source": "https://performace.app/assets/index-B5lR_4vr.js",
+          "observed_at": "2026-12-29T18:28:49.031836+00:00",
+          "detail": "Current home document references this bundle; contains https://testflight.apple.com/join/XXXXXXX."
+        },
+        {
+          "method": "public_source",
+          "source": "https://testflight.apple.com/join/XXXXXXX",
+          "observed_at": "2026-12-29T18:28:49.031836+00:00",
+          "detail": "Fresh GET returned HTTP 404."
+        },
+        {
+          "method": "public_search",
+          "source": "https://performace.app/beta",
+          "observed_at": "2026-12-29T18:28:49.031836+00:00",
+          "detail": "Indexed beta description advertises TestFlight access."
+        }
+      ],
+      "action": "Replace placeholder with active verified invite or truthful waitlist until available.",
+      "impact": "Agent or human cannot complete advertised action.",
+      "owner": "Product / iOS",
+      "effort": "S",
+      "dependencies": [],
+      "acceptance": "Both advertised CTAs resolve to verified active invite or approved functional waitlist.",
+      "rollback": "Revert only the approved change and verify previous behavior.",
+      "phase": "30"
+    },
+    {
+      "id": "brand_visibility",
+      "dimension": "discover",
+      "section": "ai-visibility",
+      "status": "pass",
+      "priority": null,
+      "title": "Named search surfaces PerformAce content",
+      "evidence": [
+        {
+          "method": "public_search",
+          "source": "https://performace.app/faq",
+          "observed_at": "2026-12-29T18:28:49.031836+00:00",
+          "detail": "Named public web query surfaced FAQ, pricing and beta pages; indexed copies may differ from live HTTP. Not an independent AI-provider recommendation."
+        }
+      ],
+      "action": null,
+      "impact": null,
+      "owner": null,
+      "effort": null,
+      "dependencies": [],
+      "acceptance": null,
+      "rollback": null,
+      "phase": null
+    },
+    {
+      "id": "sports_product",
+      "dimension": "understand",
+      "section": "technical-audit",
+      "status": "review",
+      "priority": "P1",
+      "title": "Product availability and platform consistency",
+      "evidence": [
+        {
+          "method": "public_search",
+          "source": "https://performace.app/faq",
+          "observed_at": "2026-12-29T18:28:49.031836+00:00",
+          "detail": "Indexed FAQ describes youth athletes approximately 7–18 and video-derived movement analysis; initial sports listed."
+        },
+        {
+          "method": "public_source",
+          "source": "https://itunes.apple.com/lookup?id=6450515706&country=us",
+          "observed_at": "2026-12-29T18:28:49.031836+00:00",
+          "detail": "Apple lookup: free v1.0.1.1, release date 2024-04-09."
+        },
+        {
+          "method": "public_search",
+          "source": "https://apps.apple.com/us/app/performace/id6450515706",
+          "observed_at": "2026-12-29T18:28:49.031836+00:00",
+          "detail": "Listing emphasizes broader AI, AR and fitness benefits; listed iPhone and Watch. Current capabilities not verified."
+        },
+        {
+          "method": "public_search",
+          "source": "https://performace.app/pricing",
+          "observed_at": "2026-12-29T18:28:49.031836+00:00",
+          "detail": "Indexed page describes Athlete/Family early access and team pilot without exact prices."
+        }
+      ],
+      "action": "Align actual platform, feature, price, and availability across app listing, HTML, structured data and agent text.",
+      "impact": "Inconsistent product facts undermine recommendations.",
+      "owner": "Product / marketing",
+      "effort": "M",
+      "dependencies": [],
+      "acceptance": "Approved dated fact sheet matches all public channels.",
+      "rollback": "Revert only the approved change and verify previous behavior.",
+      "phase": "30"
+    },
+    {
+      "id": "claim_ledger",
+      "dimension": "understand",
+      "section": "technical-audit",
+      "status": "review",
+      "priority": "P1",
+      "title": "Validate youth and AI claims",
+      "evidence": [
+        {
+          "method": "public_search",
+          "source": "https://performace.app/faq",
+          "observed_at": "2026-12-29T18:28:49.031836+00:00",
+          "detail": "Indexed FAQ says parents control access, coaches need invitation, data is not sold and human decisions remain with adults; implementation unverified."
+        },
+        {
+          "method": "public_search",
+          "source": "https://apps.apple.com/us/app/performace/id6450515706",
+          "observed_at": "2026-12-29T18:28:49.031836+00:00",
+          "detail": "Developer-reported privacy details include fitness and user content; not independently verified."
+        }
+      ],
+      "action": "Build dated claim ledger for capability, limitations and consent.",
+      "impact": "Trust and factual accuracy are critical for families.",
+      "owner": "Product / privacy",
+      "effort": "M",
+      "dependencies": [],
+      "acceptance": "Every material public claim has approved evidence, scope and limitation.",
+      "rollback": "Revert only the approved change and verify previous behavior.",
+      "phase": "60"
+    },
+    {
+      "id": "competitor_intelligence",
+      "dimension": "recommend",
+      "section": "competitor-analysis",
+      "status": "review",
+      "priority": "P2",
+      "title": "Competitor clarity and proof",
+      "evidence": [
+        {
+          "method": "public_search",
+          "source": "https://onform.com/pricing/",
+          "observed_at": "2026-12-29T18:28:49.031836+00:00",
+          "detail": "Published athlete and coach prices; public matrix and trial."
+        },
+        {
+          "method": "public_search",
+          "source": "https://help.coachnow.io/en/articles/18792155-compare-plans",
+          "observed_at": "2026-12-29T18:28:49.031836+00:00",
+          "detail": "Plan details, video feedback features and Academy booking/payment functionality."
+        }
+      ],
+      "action": "Publish accurate, sourced differentiation for youth development rather than broad superiority claims.",
+      "impact": "Better documented competitors are easier for buyers and agents to compare.",
+      "owner": "Marketing / product",
+      "effort": "M",
+      "dependencies": [],
+      "acceptance": "Dated primary sources and approved fair comparison.",
+      "rollback": "Revert only the approved change and verify previous behavior.",
+      "phase": "60"
+    },
+    {
+      "id": "customer_intent",
+      "dimension": "recommend",
+      "section": "ai-visibility",
+      "status": "review",
+      "priority": "P2",
+      "title": "Buyer intent hypotheses",
+      "evidence": [
+        {
+          "method": "other",
+          "source": "https://performace.app/faq",
+          "observed_at": "2026-12-29T18:28:49.031836+00:00",
+          "detail": "Audience-derived hypotheses, not measured query volume."
+        }
+      ],
+      "action": "Run independent blind provider sessions, capture referrals and conversion data.",
+      "impact": "Useful intent pages beat generic AI keywords.",
+      "owner": "Marketing",
+      "effort": "S",
+      "dependencies": [],
+      "acceptance": "Document exact frozen prompts and separate observed provider responses.",
+      "rollback": "Revert only the approved change and verify previous behavior.",
+      "phase": "60"
+    },
+    {
+      "id": "youth_privacy_public_claims",
+      "dimension": "govern",
+      "section": "security-governance",
+      "status": "review",
+      "priority": "P1",
+      "title": "Verify youth privacy and data claims",
+      "evidence": [
+        {
+          "method": "public_search",
+          "source": "https://performace.app/faq",
+          "observed_at": "2026-12-29T18:28:49.031836+00:00",
+          "detail": "Indexed FAQ asserts parental control, invited coaches and human oversight."
+        },
+        {
+          "method": "public_search",
+          "source": "https://apps.apple.com/us/app/performace/id6450515706",
+          "observed_at": "2026-12-29T18:28:49.031836+00:00",
+          "detail": "Developer-reported privacy includes health and fitness data and user content."
+        }
+      ],
+      "action": "Owner-approved review of consent, access, deletion, AI use and evidence; never disclose youth data to anonymous agents.",
+      "impact": "Sensitive information demands explicit authorization.",
+      "owner": "Privacy / engineering",
+      "effort": "M",
+      "dependencies": [],
+      "acceptance": "Non-production fixtures validate least privilege, consent and deletion; approved documentation is accurate.",
+      "rollback": "Revert only the approved change and verify previous behavior.",
+      "phase": "30"
+    },
+    {
+      "id": "webmcp",
+      "dimension": "interact",
+      "section": "agent-interoperability",
+      "status": "review",
+      "priority": "P2",
+      "title": "WebMCP not evidenced by initial bundle scan",
+      "evidence": [
+        {
+          "method": "public_source",
+          "source": "https://performace.app/assets/index-B5lR_4vr.js",
+          "observed_at": "2026-12-29T18:28:49.031836+00:00",
+          "detail": "Literal searches for navigator.modelContext, modelContext and registerTool returned no matches in the initial bundle. Minification/lazy loads may hide behavior. Runtime untested."
+        }
+      ],
+      "action": "Inspect browser-exposed tool registrations if supported; design read-only public tools only for concrete visitor tasks.",
+      "impact": "Optional agent actions may improve safe navigation, but absence not established.",
+      "owner": "Web engineering",
+      "effort": "M",
+      "dependencies": [],
+      "acceptance": "Authorized capable-browser inspection documents actual registration, inputs and side effects; no youth data exposure.",
+      "rollback": "Revert only the approved change and verify previous behavior.",
+      "phase": "90"
+    }
+  ],
+  "competitors": [
+    {
+      "name": "Onform",
+      "source": "https://onform.com/pricing/",
+      "evidence": "Public pricing matrix lists free athlete basic; paid athlete and coach plans; trial and organization routes."
+    },
+    {
+      "name": "CoachNow",
+      "source": "https://help.coachnow.io/en/articles/18792155-compare-plans",
+      "evidence": "Describes Analyze, PRO, Academy, video coaching tools and bookings/payments in Academy."
+    }
+  ],
+  "buyer_intents": [
+    "What youth sports video analysis helps parents follow movement over a season?",
+    "What tools support a youth hockey coach and feedback shared with parents?",
+    "Which child-focused sports analysis services clearly describe privacy and parental controls?"
+  ],
+  "limitations": [
+    "Fresh public HTTP baseline, current initial JS inspection, Apple lookup and named public search. No production changes.",
+    "ChatGPT signed-out private browser test was interrupted during prompt input/response capture; first two candidates visible only. No completed blind or named provider run; no rank or provider accuracy assigned. Other provider tests were not completed or attempted after browser interruption.",
+    "No Lighthouse/rendered accessibility, live MCP initialize/tools/list, A2A task, WebMCP registration or payment execution. No provider-specific verified crawler logs, auth, private source or youth data inspected.",
+    "Optional protocols are business dependent. A GET HTML fallback at /mcp is not proof of absence at other declared endpoints. No declared payment endpoint supplied; AP2/ACP and x402 untested.",
+    "No claim of legal compliance, ranking improvement, or conversion results. Efforts and owners are proposals."
+  ],
+  "ticket_enrichment": {
+    "sitemap": {
+      "title": "Serve a valid XML sitemap",
+      "action": "Serve XML with actual canonical URLs, referenced in robots.txt.",
+      "owner": "Web engineering",
+      "effort": "S",
+      "acceptance": "GET returns valid sitemap XML and each listed URL resolves correctly.",
+      "rollback": "Revert specific content or route configuration, verify existing working routes.",
+      "phase": "30",
+      "impact": "Agent retrieval and navigation; group shared root causes for implementation."
+    },
+    "llms": {
+      "title": "Publish valid, curated llms.txt",
+      "action": "Replace HTML fallback at /llms.txt with Markdown summary and links to factual pages. llms.txt is optional but useful; no ranking guarantee.",
+      "owner": "Web engineering",
+      "effort": "S",
+      "acceptance": "GET returns nonempty text/Markdown, H1, approved summary and working canonical links.",
+      "rollback": "Revert specific content or route configuration, verify existing working routes.",
+      "phase": "30",
+      "impact": "Agent retrieval and navigation; group shared root causes for implementation."
+    },
+    "llm_singular": {
+      "title": "Llm Singular — representation review",
+      "action": "If relevant, provide valid text representation with correct media type; otherwise honest 404.",
+      "owner": "Web engineering",
+      "effort": "S",
+      "acceptance": "Actual representation and links verified or truthful unavailable status.",
+      "rollback": "Revert specific content or route configuration, verify existing working routes.",
+      "phase": "60",
+      "impact": "Agent retrieval and navigation; group shared root causes for implementation."
+    },
+    "llms_full": {
+      "title": "Llms Full — representation review",
+      "action": "If relevant, provide valid text representation with correct media type; otherwise honest 404.",
+      "owner": "Web engineering",
+      "effort": "S",
+      "acceptance": "Actual representation and links verified or truthful unavailable status.",
+      "rollback": "Revert specific content or route configuration, verify existing working routes.",
+      "phase": "60",
+      "impact": "Agent retrieval and navigation; group shared root causes for implementation."
+    },
+    "index_markdown": {
+      "title": "Index Markdown — representation review",
+      "action": "If relevant, provide valid text representation with correct media type; otherwise honest 404.",
+      "owner": "Web engineering",
+      "effort": "S",
+      "acceptance": "Actual representation and links verified or truthful unavailable status.",
+      "rollback": "Revert specific content or route configuration, verify existing working routes.",
+      "phase": "60",
+      "impact": "Agent retrieval and navigation; group shared root causes for implementation."
+    },
+    "index_html_markdown": {
+      "title": "Index Html Markdown — representation review",
+      "action": "If relevant, provide valid text representation with correct media type; otherwise honest 404.",
+      "owner": "Web engineering",
+      "effort": "S",
+      "acceptance": "Actual representation and links verified or truthful unavailable status.",
+      "rollback": "Revert specific content or route configuration, verify existing working routes.",
+      "phase": "60",
+      "impact": "Agent retrieval and navigation; group shared root causes for implementation."
+    },
+    "visitor_skill_index": {
+      "title": "Visitor Skill Index — no valid representation at tested path",
+      "action": "Identify actual approved service and declared endpoint. If not implemented, serve truthful 404 or appropriate auth/status instead of HTML shell; do not add unused services.",
+      "owner": "Web engineering",
+      "effort": "M",
+      "acceptance": "Declared service discovery passes separately authorized read-only validation; nonexistent routes return 404.",
+      "rollback": "Revert specific content or route configuration, verify existing working routes.",
+      "phase": "90",
+      "impact": "Agent retrieval and navigation; group shared root causes for implementation."
+    },
+    "a2a_card": {
+      "title": "A2A Card — no valid representation at tested path",
+      "action": "Identify actual approved service and declared endpoint. If not implemented, serve truthful 404 or appropriate auth/status instead of HTML shell; do not add unused services.",
+      "owner": "Web engineering",
+      "effort": "M",
+      "acceptance": "Declared service discovery passes separately authorized read-only validation; nonexistent routes return 404.",
+      "rollback": "Revert specific content or route configuration, verify existing working routes.",
+      "phase": "90",
+      "impact": "Agent retrieval and navigation; group shared root causes for implementation."
+    },
+    "openapi": {
+      "title": "Openapi — no valid representation at tested path",
+      "action": "Identify actual approved service and declared endpoint. If not implemented, serve truthful 404 or appropriate auth/status instead of HTML shell; do not add unused services.",
+      "owner": "Web engineering",
+      "effort": "M",
+      "acceptance": "Declared service discovery passes separately authorized read-only validation; nonexistent routes return 404.",
+      "rollback": "Revert specific content or route configuration, verify existing working routes.",
+      "phase": "90",
+      "impact": "Agent retrieval and navigation; group shared root causes for implementation."
+    },
+    "oauth_resource": {
+      "title": "Oauth Resource — no valid representation at tested path",
+      "action": "Identify actual approved service and declared endpoint. If not implemented, serve truthful 404 or appropriate auth/status instead of HTML shell; do not add unused services.",
+      "owner": "Web engineering",
+      "effort": "M",
+      "acceptance": "Declared service discovery passes separately authorized read-only validation; nonexistent routes return 404.",
+      "rollback": "Revert specific content or route configuration, verify existing working routes.",
+      "phase": "90",
+      "impact": "Agent retrieval and navigation; group shared root causes for implementation."
+    },
+    "mcp_conventional": {
+      "title": "Mcp Conventional — no valid representation at tested path",
+      "action": "Identify actual approved service and declared endpoint. If not implemented, serve truthful 404 or appropriate auth/status instead of HTML shell; do not add unused services.",
+      "owner": "Web engineering",
+      "effort": "M",
+      "acceptance": "Declared service discovery passes separately authorized read-only validation; nonexistent routes return 404.",
+      "rollback": "Revert specific content or route configuration, verify existing working routes.",
+      "phase": "90",
+      "impact": "Agent retrieval and navigation; group shared root causes for implementation."
+    },
+    "raw_html": {
+      "title": "Deliver meaningful initial HTML",
+      "action": "SSR or prerender public marketing routes with main content, headings and links.",
+      "owner": "Web engineering",
+      "effort": "L",
+      "acceptance": "Non-JS GET exposes accurate content and route-specific canonical.",
+      "rollback": "Revert specific content or route configuration, verify existing working routes.",
+      "phase": "30",
+      "impact": "Agent retrieval and navigation; group shared root causes for implementation."
+    },
+    "structured_data": {
+      "title": "Align structured application facts",
+      "action": "Verify actual platform, pricing and beta status before changing JSON-LD.",
+      "owner": "Web engineering",
+      "effort": "S",
+      "acceptance": "Validated JSON-LD agrees with approved visible facts.",
+      "rollback": "Revert specific content or route configuration, verify existing working routes.",
+      "phase": "30",
+      "impact": "Agent retrieval and navigation; group shared root causes for implementation."
+    },
+    "page:/faq": {
+      "title": "Distinct route HTML: /faq",
+      "action": "Serve unique initial content and canonical or intentional redirect/404.",
+      "owner": "Web engineering",
+      "effort": "M",
+      "acceptance": "Check each route has accurate unique content and status.",
+      "rollback": "Revert specific content or route configuration, verify existing working routes.",
+      "phase": "30",
+      "impact": "Agent retrieval and navigation; group shared root causes for implementation."
+    },
+    "page:/how": {
+      "title": "Distinct route HTML: /how",
+      "action": "Serve unique initial content and canonical or intentional redirect/404.",
+      "owner": "Web engineering",
+      "effort": "M",
+      "acceptance": "Check each route has accurate unique content and status.",
+      "rollback": "Revert specific content or route configuration, verify existing working routes.",
+      "phase": "30",
+      "impact": "Agent retrieval and navigation; group shared root causes for implementation."
+    },
+    "page:/coaches": {
+      "title": "Distinct route HTML: /coaches",
+      "action": "Serve unique initial content and canonical or intentional redirect/404.",
+      "owner": "Web engineering",
+      "effort": "M",
+      "acceptance": "Check each route has accurate unique content and status.",
+      "rollback": "Revert specific content or route configuration, verify existing working routes.",
+      "phase": "30",
+      "impact": "Agent retrieval and navigation; group shared root causes for implementation."
+    },
+    "page:/parents": {
+      "title": "Distinct route HTML: /parents",
+      "action": "Serve unique initial content and canonical or intentional redirect/404.",
+      "owner": "Web engineering",
+      "effort": "M",
+      "acceptance": "Check each route has accurate unique content and status.",
+      "rollback": "Revert specific content or route configuration, verify existing working routes.",
+      "phase": "30",
+      "impact": "Agent retrieval and navigation; group shared root causes for implementation."
+    },
+    "page:/pricing": {
+      "title": "Distinct route HTML: /pricing",
+      "action": "Serve unique initial content and canonical or intentional redirect/404.",
+      "owner": "Web engineering",
+      "effort": "M",
+      "acceptance": "Check each route has accurate unique content and status.",
+      "rollback": "Revert specific content or route configuration, verify existing working routes.",
+      "phase": "30",
+      "impact": "Agent retrieval and navigation; group shared root causes for implementation."
+    },
+    "page:/beta": {
+      "title": "Distinct route HTML: /beta",
+      "action": "Serve unique initial content and canonical or intentional redirect/404.",
+      "owner": "Web engineering",
+      "effort": "M",
+      "acceptance": "Check each route has accurate unique content and status.",
+      "rollback": "Revert specific content or route configuration, verify existing working routes.",
+      "phase": "30",
+      "impact": "Agent retrieval and navigation; group shared root causes for implementation."
+    },
+    "page:/privacy": {
+      "title": "Distinct route HTML: /privacy",
+      "action": "Serve unique initial content and canonical or intentional redirect/404.",
+      "owner": "Web engineering",
+      "effort": "M",
+      "acceptance": "Check each route has accurate unique content and status.",
+      "rollback": "Revert specific content or route configuration, verify existing working routes.",
+      "phase": "30",
+      "impact": "Agent retrieval and navigation; group shared root causes for implementation."
+    },
+    "page:/trust": {
+      "title": "Distinct route HTML: /trust",
+      "action": "Serve unique initial content and canonical or intentional redirect/404.",
+      "owner": "Web engineering",
+      "effort": "M",
+      "acceptance": "Check each route has accurate unique content and status.",
+      "rollback": "Revert specific content or route configuration, verify existing working routes.",
+      "phase": "30",
+      "impact": "Agent retrieval and navigation; group shared root causes for implementation."
+    },
+    "page:/ai-data": {
+      "title": "Distinct route HTML: /ai-data",
+      "action": "Serve unique initial content and canonical or intentional redirect/404.",
+      "owner": "Web engineering",
+      "effort": "M",
+      "acceptance": "Check each route has accurate unique content and status.",
+      "rollback": "Revert specific content or route configuration, verify existing working routes.",
+      "phase": "30",
+      "impact": "Agent retrieval and navigation; group shared root causes for implementation."
+    },
+    "page:/coppa": {
+      "title": "Distinct route HTML: /coppa",
+      "action": "Serve unique initial content and canonical or intentional redirect/404.",
+      "owner": "Web engineering",
+      "effort": "M",
+      "acceptance": "Check each route has accurate unique content and status.",
+      "rollback": "Revert specific content or route configuration, verify existing working routes.",
+      "phase": "30",
+      "impact": "Agent retrieval and navigation; group shared root causes for implementation."
+    },
+    "soft_404": {
+      "title": "Return genuine 404 on missing URLs",
+      "action": "Separate SPA fallback from absent routes and optional metadata.",
+      "owner": "Web engineering",
+      "effort": "M",
+      "acceptance": "Missing paths return 404; valid routes and assets resolve.",
+      "rollback": "Revert specific content or route configuration, verify existing working routes.",
+      "phase": "30",
+      "impact": "Agent retrieval and navigation; group shared root causes for implementation."
+    },
+    "markdown_negotiation": {
+      "title": "Markdown Negotiation — representation review",
+      "action": "If relevant, provide valid text representation with correct media type; otherwise honest 404.",
+      "owner": "Web engineering",
+      "effort": "S",
+      "acceptance": "Actual representation and links verified or truthful unavailable status.",
+      "rollback": "Revert specific content or route configuration, verify existing working routes.",
+      "phase": "60",
+      "impact": "Agent retrieval and navigation; group shared root causes for implementation."
+    }
+  },
+  "provider_runs": [
+    {
+      "provider": "ChatGPT",
+      "phase": "blind",
+      "status": "incomplete",
+      "prompt": "I am a US parent of a youth athlete looking for apps or services that analyze short sports videos, help track movement and development over a season, and support sharing feedback with a coach. Search the web and recommend up to five current options, in order of fit. For each give the exact name, official UR",
+      "observed_at": "2026-12-29T18:28:49.031836+00:00",
+      "model": null,
+      "session": "Signed-out private Safari ChatGPT UI; partial observation recorded after interruption",
+      "candidates": [
+        "Sprongo",
+        "Onform"
+      ],
+      "target_rank": null,
+      "citations": [
+        "https://sprongo.com/",
+        "https://apps.apple.com/us/app/sprongo/id1037745646"
+      ],
+      "accuracy": null,
+      "notes": "Prompt was submitted before typing finished, ending in official UR. Response was visibly searching; only first two ranked headings visible. No conclusion about whether PerformAce appears later. Timestamp is evidence recording time, not exact prompt time."
+    }
+  ]
+}

@@ -16,7 +16,9 @@ class ReportTests(unittest.TestCase):
     def test_unknown_and_optional(self):
         self.assertIsNone(self.r["metrics"]["dimensions"]["transact"]["pass_rate"])
         self.assertEqual(1,self.r["metrics"]["overall"]["counts"]["optional_absent"])
-        self.assertEqual(12,len(self.r["sections"]))
+        self.assertEqual(14,len(self.r["sections"]))
+        self.assertEqual(12,len(self.r["area_metrics"]))
+        self.assertEqual(12,len(self.r["providers"]))
         ET.fromstring(sr.radar(self.r))
     def test_validation_detects_tampered_metrics(self):
         bad=copy.deepcopy(self.r);bad["metrics"]["overall"]["coverage"]=99
@@ -46,3 +48,17 @@ class ReportTests(unittest.TestCase):
     def test_html_escaped(self):
         self.r["business"]["name"]="<script>alert(1)</script>"
         self.assertNotIn("<script>",sr.render_html(self.r))
+
+    def test_provider_states_and_legacy(self):
+        from scorecards import provider_rows
+        p=provider_rows([])[0]
+        p.update(status="incomplete",candidates=["Example"],target_rank=1)
+        with self.assertRaises(ValueError):provider_rows([p])
+        p.update(target_rank=None,notes="Response interrupted")
+        m={"origin":"https://example.com/","profile":"startup","audit_utc":self.raw["utc"],"provider_runs":[p]}
+        r=sr.normalize(self.raw,m)
+        self.assertEqual("review",next(x["status"] for x in r["findings"] if x["id"]=="provider:ChatGPT"))
+        bad=copy.deepcopy(r);bad["protocols"][0]["status"]="pass"
+        with self.assertRaises(ValueError):sr.validate(bad)
+        old=Path(__file__).resolve().parents[1]/"examples/performace-readiness-v5-2026-12-29/assessment.json"
+        sr.validate(sr.load(old))

@@ -32,11 +32,25 @@ def assess(checks, profile="general", lighthouse=None):
     probe("robots","discover",lambda c:c.get("plain_text"),True,"Verify crawler policy and declared sitemap.")
     probe("sitemap","discover",lambda c:c.get("sitemap_root"),True,"Serve real XML with canonical public URLs.")
     probe("llms","understand",lambda c:c.get("llms_index_candidate"),False,"If intended, serve a curated Markdown index; otherwise return 404.")
+    if out[-1]["state"]=="review": out[-1]["priority"]="P1"
     for key in ("llm_singular","llms_full","index_markdown","index_html_markdown"):
         probe(key,"understand",lambda c:c.get("text_candidate"),False,"Optional resource; serve valid content or truthful 404.")
     for key in ("visitor_skill_index","a2a_card","openapi","oauth_resource"):
         if key in checks:
             probe(key,"interact",lambda c:c.get("shape_candidate"),False,"Only expose metadata for a real, approved service; otherwise return 404.")
+    if "mcp_conventional" in checks:
+        c=checks["mcp_conventional"]
+        add("mcp_conventional","interact","review" if c.get("status") is not None else "untested",
+            {"status":c.get("status"),"media_type":c.get("media_type"),"method":"GET /mcp diagnostic; no universal MCP discovery URL, no protocol negotiation."},
+            "P2","Find approved declared MCP endpoint, if useful; verify transport and read-only tool discovery in a separate authorized test.")
+    for id,dim,method in (
+        ("mcp_live","interact","Declared endpoint and authorized MCP initialize/tools/list needed; no tool invocation."),
+        ("webmcp","interact","Rendered browser registration/tool inspection required; source snippets alone are not proof."),
+        ("provider_access","discover","Provider-specific access requires verified identity and operator logs, not robots policy alone."),
+        ("app_checkout","transact","Review appropriate install, booking or checkout flow; no transaction."),
+        ("agent_measurement","govern","Verify first-party agent traffic, attribution and business outcomes."),
+    ):
+        add(id,dim,"untested",{"method":method})
     h = checks.get("html", {})
     if h.get("status") == 200 and "body_words" in h:
         empty = h.get("body_words",0)==0

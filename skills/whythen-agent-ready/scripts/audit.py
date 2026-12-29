@@ -30,6 +30,9 @@ PROBES = (
     ("index_html_markdown", "/index.html.md", "text/markdown, text/plain;q=0.9"),
     ("visitor_skill_index", "/.well-known/agent-skills/index.json", "application/json"),
     ("a2a_card", "/.well-known/agent-card.json", "application/json"),
+    ("openapi", "/openapi.json", "application/json"),
+    ("oauth_resource", "/.well-known/oauth-protected-resource", "application/json"),
+    ("mcp_conventional", "/mcp", "application/json, text/event-stream"),
     ("unregistered_path", "/.well-known/whythen-agent-ready-check-not-found", "text/html"),
 )
 # Documented provider product tokens, not spoofed user-agent requests.
@@ -265,6 +268,8 @@ def inspect(path, accept, status, headers, data):
             result["llms_index_candidate"] = text_candidate and result["markdown_h1"]
         elif path == "/llm.txt":
             result["note"] = "Singular alias diagnostic only; /llms.txt is the proposed convention."
+    elif path == "/mcp":
+        result["note"] = "Conventional path GET diagnostic only; no universal MCP URL; no initialize, session, tool list or execution attempted."
     elif path.endswith(".json") or path == "/.well-known/oauth-protected-resource":
         try:
             obj = json.loads(body) if mime == "application/json" or mime.endswith("+json") else None
@@ -289,8 +294,6 @@ def audit(url, profile="general", pages=(), lighthouse=None, payment_paths=()):
     ip = resolve(host)
     checks = {}
     extra = []
-    if profile in ("saas","enterprise","startup","ecommerce"):
-        extra.extend((("openapi","/openapi.json","application/json"),("oauth_resource","/.well-known/oauth-protected-resource","application/json")))
     for path in pages:
         if not re.fullmatch(r"/[A-Za-z0-9_/-]{1,160}",path) or "//" in path:
             raise ValueError("Use explicit public page paths without queries, fragments or encoded characters")
@@ -307,7 +310,7 @@ def audit(url, profile="general", pages=(), lighthouse=None, payment_paths=()):
         conn = PublicConnection(host, timeout=10)
         conn.ip = ip
         try:
-            conn.request("GET", path, headers={"Accept": accept, "User-Agent": "WhyThenAgentReady/0.4"})
+            conn.request("GET", path, headers={"Accept": accept, "User-Agent": "WhyThenAgentReady/0.6"})
             r = conn.getresponse()
             checks[name] = inspect(path, accept, r.status, r.headers, r.read(LIMIT + 1))
         except (OSError, http.client.HTTPException, ValueError, AssertionError) as exc:
@@ -315,7 +318,7 @@ def audit(url, profile="general", pages=(), lighthouse=None, payment_paths=()):
         finally:
             conn.close()
     return dict(origin=url, utc=datetime.datetime.now(datetime.timezone.utc).isoformat(),
-                schema_version=4, checks=checks, framework=assess(checks,profile,lighthouse))
+                schema_version=5, checks=checks, framework=assess(checks,profile,lighthouse))
 
 
 if __name__ == "__main__":

@@ -15,11 +15,11 @@ An open-format agent skill by [Patrick Henry at Why Then](https://whythen.us/) f
 | Governable | Can the business control, secure and measure agent interactions? | Owner-authorized crawler, analytics and security review |
 | Actionable | What can a visitor safely do next? | Optional visitor skill, MCP server and WebMCP action |
 
-## v0.5 — agent-first reporting
+## v0.6 — agent-first reporting and provider visibility
 
 Build for people **and authorized agents** from the outset. Cloudflare’s [2026 Radar Year in Review](https://blog.cloudflare.com/radar-2026-year-in-review/) reports that roughly three in five HTML requests on its network came from bots; this is not the share from AI agents and does not establish your site's traffic composition. Optimize valuable access and safe conversion, not blanket bot access.
 
-Every fresh audit produces a consistent assessment, six-axis spider chart, offline visual dashboard, and prioritized implementation backlog. Scores distinguish determinate pass rate from evidence coverage; untested areas never receive invented zeros. [Reporting contract](skills/whythen-agent-ready/references/reporting.md).
+Every fresh audit produces a consistent assessment, twelve-axis spider chart, offline visual dashboard, and prioritized implementation backlog. Scores distinguish determinate pass rate from evidence coverage; untested areas never receive invented zeros. [Reporting contract](skills/whythen-agent-ready/references/reporting.md).
 
 ```sh
 python3 skills/whythen-agent-ready/scripts/audit.py https://example.com/ --profile startup > audit.json
@@ -28,7 +28,7 @@ python3 skills/whythen-agent-ready/scripts/validate_report.py report/assessment.
 # Optional: --manual manual.json --previous previous/assessment.json
 ```
 
-Open `report/dashboard.html` locally, or share `assessment.md`, `radar.svg`, `backlog.csv` and `assessment.json`. See the [fresh PerformAce v0.5 example](examples/performace-readiness-v5-2026-12-29/assessment.md) and [dashboard download](https://github.com/why-then/whythen-agent-ready/releases/download/v0.5.0/performace-agent-readiness-dashboard.html).
+Open `report/dashboard.html` locally, or share `assessment.md`, `radar.svg`, `backlog.csv` and `assessment.json`. See the [fresh PerformAce v0.6 example](examples/performace-readiness-v6-2026-12-29/assessment.md) and [dashboard download](https://github.com/why-then/whythen-agent-ready/releases/download/v0.6.0/performace-agent-readiness-dashboard.html). Every audit now includes separate blind and named runs for six AI providers, a protocol matrix, and twelve explicitly scored areas. [Provider and protocol guide](skills/whythen-agent-ready/references/provider-protocols.md).
 
 ## Expanded readiness framework
 

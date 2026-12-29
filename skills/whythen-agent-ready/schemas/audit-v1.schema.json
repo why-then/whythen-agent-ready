@@ -1,0 +1,803 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "properties": {
+    "schema_version": {
+      "const": "1.0.0"
+    },
+    "toolkit_version": {
+      "const": "0.5.0"
+    },
+    "origin": {
+      "type": "string",
+      "minLength": 1
+    },
+    "audit_utc": {
+      "type": "string",
+      "minLength": 1
+    },
+    "profile": {
+      "type": "string",
+      "minLength": 1
+    },
+    "business": {
+      "type": "object",
+      "properties": {
+        "name": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "audience": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "goal": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "model": {
+          "type": [
+            "string",
+            "null"
+          ]
+        }
+      },
+      "required": [
+        "name",
+        "audience",
+        "goal",
+        "model"
+      ],
+      "additionalProperties": false
+    },
+    "scope": {
+      "type": "object",
+      "properties": {
+        "http_probes": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "http_responses": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "read_only": {
+          "const": true
+        },
+        "agent_first": {
+          "type": "string",
+          "minLength": 1
+        }
+      },
+      "required": [
+        "http_probes",
+        "http_responses",
+        "read_only",
+        "agent_first"
+      ],
+      "additionalProperties": false
+    },
+    "findings": {
+      "type": "array",
+      "items": {
+        "$ref": "finding.schema.json"
+      }
+    },
+    "metrics": {
+      "type": "object",
+      "properties": {
+        "overall": {
+          "type": "object",
+          "properties": {
+            "counts": {
+              "type": "object",
+              "properties": {
+                "pass": {
+                  "type": "integer",
+                  "minimum": 0
+                },
+                "fail": {
+                  "type": "integer",
+                  "minimum": 0
+                },
+                "review": {
+                  "type": "integer",
+                  "minimum": 0
+                },
+                "untested": {
+                  "type": "integer",
+                  "minimum": 0
+                },
+                "optional_absent": {
+                  "type": "integer",
+                  "minimum": 0
+                },
+                "not_applicable": {
+                  "type": "integer",
+                  "minimum": 0
+                }
+              },
+              "required": [
+                "pass",
+                "fail",
+                "review",
+                "untested",
+                "optional_absent",
+                "not_applicable"
+              ],
+              "additionalProperties": false
+            },
+            "determinate": {
+              "type": "integer",
+              "minimum": 0
+            },
+            "eligible": {
+              "type": "integer",
+              "minimum": 0
+            },
+            "pass_rate": {
+              "type": [
+                "number",
+                "null"
+              ],
+              "minimum": 0,
+              "maximum": 100
+            },
+            "coverage": {
+              "type": [
+                "number",
+                "null"
+              ],
+              "minimum": 0,
+              "maximum": 100
+            }
+          },
+          "required": [
+            "counts",
+            "determinate",
+            "eligible",
+            "pass_rate",
+            "coverage"
+          ],
+          "additionalProperties": false
+        },
+        "dimensions": {
+          "type": "object",
+          "properties": {
+            "discover": {
+              "type": "object",
+              "properties": {
+                "counts": {
+                  "type": "object",
+                  "properties": {
+                    "pass": {
+                      "type": "integer",
+                      "minimum": 0
+                    },
+                    "fail": {
+                      "type": "integer",
+                      "minimum": 0
+                    },
+                    "review": {
+                      "type": "integer",
+                      "minimum": 0
+                    },
+                    "untested": {
+                      "type": "integer",
+                      "minimum": 0
+                    },
+                    "optional_absent": {
+                      "type": "integer",
+                      "minimum": 0
+                    },
+                    "not_applicable": {
+                      "type": "integer",
+                      "minimum": 0
+                    }
+                  },
+                  "required": [
+                    "pass",
+                    "fail",
+                    "review",
+                    "untested",
+                    "optional_absent",
+                    "not_applicable"
+                  ],
+                  "additionalProperties": false
+                },
+                "determinate": {
+                  "type": "integer",
+                  "minimum": 0
+                },
+                "eligible": {
+                  "type": "integer",
+                  "minimum": 0
+                },
+                "pass_rate": {
+                  "type": [
+                    "number",
+                    "null"
+                  ],
+                  "minimum": 0,
+                  "maximum": 100
+                },
+                "coverage": {
+                  "type": [
+                    "number",
+                    "null"
+                  ],
+                  "minimum": 0,
+                  "maximum": 100
+                }
+              },
+              "required": [
+                "counts",
+                "determinate",
+                "eligible",
+                "pass_rate",
+                "coverage"
+              ],
+              "additionalProperties": false
+            },
+            "understand": {
+              "type": "object",
+              "properties": {
+                "counts": {
+                  "type": "object",
+                  "properties": {
+                    "pass": {
+                      "type": "integer",
+                      "minimum": 0
+                    },
+                    "fail": {
+                      "type": "integer",
+                      "minimum": 0
+                    },
+                    "review": {
+                      "type": "integer",
+                      "minimum": 0
+                    },
+                    "untested": {
+                      "type": "integer",
+                      "minimum": 0
+                    },
+                    "optional_absent": {
+                      "type": "integer",
+                      "minimum": 0
+                    },
+                    "not_applicable": {
+                      "type": "integer",
+                      "minimum": 0
+                    }
+                  },
+                  "required": [
+                    "pass",
+                    "fail",
+                    "review",
+                    "untested",
+                    "optional_absent",
+                    "not_applicable"
+                  ],
+                  "additionalProperties": false
+                },
+                "determinate": {
+                  "type": "integer",
+                  "minimum": 0
+                },
+                "eligible": {
+                  "type": "integer",
+                  "minimum": 0
+                },
+                "pass_rate": {
+                  "type": [
+                    "number",
+                    "null"
+                  ],
+                  "minimum": 0,
+                  "maximum": 100
+                },
+                "coverage": {
+                  "type": [
+                    "number",
+                    "null"
+                  ],
+                  "minimum": 0,
+                  "maximum": 100
+                }
+              },
+              "required": [
+                "counts",
+                "determinate",
+                "eligible",
+                "pass_rate",
+                "coverage"
+              ],
+              "additionalProperties": false
+            },
+            "recommend": {
+              "type": "object",
+              "properties": {
+                "counts": {
+                  "type": "object",
+                  "properties": {
+                    "pass": {
+                      "type": "integer",
+                      "minimum": 0
+                    },
+                    "fail": {
+                      "type": "integer",
+                      "minimum": 0
+                    },
+                    "review": {
+                      "type": "integer",
+                      "minimum": 0
+                    },
+                    "untested": {
+                      "type": "integer",
+                      "minimum": 0
+                    },
+                    "optional_absent": {
+                      "type": "integer",
+                      "minimum": 0
+                    },
+                    "not_applicable": {
+                      "type": "integer",
+                      "minimum": 0
+                    }
+                  },
+                  "required": [
+                    "pass",
+                    "fail",
+                    "review",
+                    "untested",
+                    "optional_absent",
+                    "not_applicable"
+                  ],
+                  "additionalProperties": false
+                },
+                "determinate": {
+                  "type": "integer",
+                  "minimum": 0
+                },
+                "eligible": {
+                  "type": "integer",
+                  "minimum": 0
+                },
+                "pass_rate": {
+                  "type": [
+                    "number",
+                    "null"
+                  ],
+                  "minimum": 0,
+                  "maximum": 100
+                },
+                "coverage": {
+                  "type": [
+                    "number",
+                    "null"
+                  ],
+                  "minimum": 0,
+                  "maximum": 100
+                }
+              },
+              "required": [
+                "counts",
+                "determinate",
+                "eligible",
+                "pass_rate",
+                "coverage"
+              ],
+              "additionalProperties": false
+            },
+            "interact": {
+              "type": "object",
+              "properties": {
+                "counts": {
+                  "type": "object",
+                  "properties": {
+                    "pass": {
+                      "type": "integer",
+                      "minimum": 0
+                    },
+                    "fail": {
+                      "type": "integer",
+                      "minimum": 0
+                    },
+                    "review": {
+                      "type": "integer",
+                      "minimum": 0
+                    },
+                    "untested": {
+                      "type": "integer",
+                      "minimum": 0
+                    },
+                    "optional_absent": {
+                      "type": "integer",
+                      "minimum": 0
+                    },
+                    "not_applicable": {
+                      "type": "integer",
+                      "minimum": 0
+                    }
+                  },
+                  "required": [
+                    "pass",
+                    "fail",
+                    "review",
+                    "untested",
+                    "optional_absent",
+                    "not_applicable"
+                  ],
+                  "additionalProperties": false
+                },
+                "determinate": {
+                  "type": "integer",
+                  "minimum": 0
+                },
+                "eligible": {
+                  "type": "integer",
+                  "minimum": 0
+                },
+                "pass_rate": {
+                  "type": [
+                    "number",
+                    "null"
+                  ],
+                  "minimum": 0,
+                  "maximum": 100
+                },
+                "coverage": {
+                  "type": [
+                    "number",
+                    "null"
+                  ],
+                  "minimum": 0,
+                  "maximum": 100
+                }
+              },
+              "required": [
+                "counts",
+                "determinate",
+                "eligible",
+                "pass_rate",
+                "coverage"
+              ],
+              "additionalProperties": false
+            },
+            "transact": {
+              "type": "object",
+              "properties": {
+                "counts": {
+                  "type": "object",
+                  "properties": {
+                    "pass": {
+                      "type": "integer",
+                      "minimum": 0
+                    },
+                    "fail": {
+                      "type": "integer",
+                      "minimum": 0
+                    },
+                    "review": {
+                      "type": "integer",
+                      "minimum": 0
+                    },
+                    "untested": {
+                      "type": "integer",
+                      "minimum": 0
+                    },
+                    "optional_absent": {
+                      "type": "integer",
+                      "minimum": 0
+                    },
+                    "not_applicable": {
+                      "type": "integer",
+                      "minimum": 0
+                    }
+                  },
+                  "required": [
+                    "pass",
+                    "fail",
+                    "review",
+                    "untested",
+                    "optional_absent",
+                    "not_applicable"
+                  ],
+                  "additionalProperties": false
+                },
+                "determinate": {
+                  "type": "integer",
+                  "minimum": 0
+                },
+                "eligible": {
+                  "type": "integer",
+                  "minimum": 0
+                },
+                "pass_rate": {
+                  "type": [
+                    "number",
+                    "null"
+                  ],
+                  "minimum": 0,
+                  "maximum": 100
+                },
+                "coverage": {
+                  "type": [
+                    "number",
+                    "null"
+                  ],
+                  "minimum": 0,
+                  "maximum": 100
+                }
+              },
+              "required": [
+                "counts",
+                "determinate",
+                "eligible",
+                "pass_rate",
+                "coverage"
+              ],
+              "additionalProperties": false
+            },
+            "govern": {
+              "type": "object",
+              "properties": {
+                "counts": {
+                  "type": "object",
+                  "properties": {
+                    "pass": {
+                      "type": "integer",
+                      "minimum": 0
+                    },
+                    "fail": {
+                      "type": "integer",
+                      "minimum": 0
+                    },
+                    "review": {
+                      "type": "integer",
+                      "minimum": 0
+                    },
+                    "untested": {
+                      "type": "integer",
+                      "minimum": 0
+                    },
+                    "optional_absent": {
+                      "type": "integer",
+                      "minimum": 0
+                    },
+                    "not_applicable": {
+                      "type": "integer",
+                      "minimum": 0
+                    }
+                  },
+                  "required": [
+                    "pass",
+                    "fail",
+                    "review",
+                    "untested",
+                    "optional_absent",
+                    "not_applicable"
+                  ],
+                  "additionalProperties": false
+                },
+                "determinate": {
+                  "type": "integer",
+                  "minimum": 0
+                },
+                "eligible": {
+                  "type": "integer",
+                  "minimum": 0
+                },
+                "pass_rate": {
+                  "type": [
+                    "number",
+                    "null"
+                  ],
+                  "minimum": 0,
+                  "maximum": 100
+                },
+                "coverage": {
+                  "type": [
+                    "number",
+                    "null"
+                  ],
+                  "minimum": 0,
+                  "maximum": 100
+                }
+              },
+              "required": [
+                "counts",
+                "determinate",
+                "eligible",
+                "pass_rate",
+                "coverage"
+              ],
+              "additionalProperties": false
+            }
+          },
+          "required": [
+            "discover",
+            "understand",
+            "recommend",
+            "interact",
+            "transact",
+            "govern"
+          ],
+          "additionalProperties": false
+        }
+      },
+      "required": [
+        "overall",
+        "dimensions"
+      ],
+      "additionalProperties": false
+    },
+    "sections": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "id": {
+            "enum": [
+              "executive-summary",
+              "business-profile",
+              "readiness-assessment",
+              "technical-audit",
+              "ai-visibility",
+              "competitor-analysis",
+              "agent-interoperability",
+              "transaction-readiness",
+              "security-governance",
+              "prioritized-backlog",
+              "implementation-roadmap",
+              "verification"
+            ]
+          },
+          "title": {
+            "type": "string",
+            "minLength": 1
+          }
+        },
+        "required": [
+          "id",
+          "title"
+        ],
+        "additionalProperties": false
+      }
+    },
+    "competitors": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "name": {
+            "type": "string",
+            "minLength": 1
+          },
+          "source": {
+            "type": "string",
+            "minLength": 1
+          },
+          "evidence": {
+            "type": "string",
+            "minLength": 1
+          }
+        },
+        "required": [
+          "name",
+          "source",
+          "evidence"
+        ],
+        "additionalProperties": false
+      }
+    },
+    "buyer_intents": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "minLength": 1
+      }
+    },
+    "limitations": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "minLength": 1
+      }
+    },
+    "comparison": {
+      "type": [
+        "object",
+        "null"
+      ],
+      "properties": {
+        "previous_utc": {
+          "type": "string",
+          "minLength": 1
+        },
+        "matched": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "id": {
+                "type": "string",
+                "minLength": 1
+              },
+              "before": {
+                "enum": [
+                  "pass",
+                  "fail",
+                  "review",
+                  "untested",
+                  "optional_absent",
+                  "not_applicable"
+                ]
+              },
+              "after": {
+                "enum": [
+                  "pass",
+                  "fail",
+                  "review",
+                  "untested",
+                  "optional_absent",
+                  "not_applicable"
+                ]
+              }
+            },
+            "required": [
+              "id",
+              "before",
+              "after"
+            ],
+            "additionalProperties": false
+          }
+        },
+        "new_ids": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          }
+        },
+        "removed_ids": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          }
+        }
+      },
+      "required": [
+        "previous_utc",
+        "matched",
+        "new_ids",
+        "removed_ids"
+      ],
+      "additionalProperties": false
+    }
+  },
+  "required": [
+    "schema_version",
+    "toolkit_version",
+    "origin",
+    "audit_utc",
+    "profile",
+    "business",
+    "scope",
+    "findings",
+    "metrics",
+    "sections",
+    "competitors",
+    "buyer_intents",
+    "limitations",
+    "comparison"
+  ],
+  "additionalProperties": false
+}

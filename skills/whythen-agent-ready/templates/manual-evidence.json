@@ -2,10 +2,18 @@
   "origin": "https://example.com/",
   "profile": "startup",
   "audit_utc": "2000-01-01T00:00:00+00:00",
-  "business": {"name": null, "audience": null, "goal": null, "model": null},
+  "business": {
+    "name": null,
+    "audience": null,
+    "goal": null,
+    "model": null
+  },
   "findings": [],
   "ticket_enrichment": {},
   "competitors": [],
   "buyer_intents": [],
-  "limitations": ["Example template only; replace origin, profile and timestamp with the actual audit. Record evidence before grading."]
+  "limitations": [
+    "Example template only; replace origin, profile and timestamp with the actual audit. Record evidence before grading."
+  ],
+  "provider_runs": []
 }

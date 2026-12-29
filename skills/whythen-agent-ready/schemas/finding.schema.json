@@ -30,7 +30,9 @@
         "security-governance",
         "prioritized-backlog",
         "implementation-roadmap",
-        "verification"
+        "verification",
+        "provider-scorecard",
+        "protocol-matrix"
       ]
     },
     "status": {

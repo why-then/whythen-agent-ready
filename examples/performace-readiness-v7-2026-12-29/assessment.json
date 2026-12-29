@@ -1,0 +1,4848 @@
+{
+  "schema_version": "1.0.0",
+  "toolkit_version": "0.7.0",
+  "name": "PerformAce",
+  "generated_utc": "2026-12-29T18:50:14.332987+00:00",
+  "origins": [
+    {
+      "origin": "https://performace.app/",
+      "role": "website",
+      "audit_utc": "2026-12-29T18:43:23.391054+00:00",
+      "http_probes": 25,
+      "http_responses": 25,
+      "http_checks": {
+        "html": {
+          "status": 200,
+          "media_type": "text/html",
+          "bytes_read": 6558,
+          "sha256": "543337d762ef62db7aa384cbc410e4e4d86a5e439e99836d87423013ff7a480e",
+          "body_nonempty": true,
+          "vary_accept": false,
+          "link_fields": 0,
+          "x_robots": [],
+          "meta_robots": [
+            "index, follow"
+          ],
+          "json_ld": [
+            "parsed",
+            "parsed",
+            "parsed",
+            "parsed"
+          ],
+          "body_words": 0,
+          "body_headings": 0,
+          "body_links": 0,
+          "canonical_links": 1,
+          "canonical_urls": [
+            "https://performace.app/"
+          ],
+          "schema_summary": [
+            {
+              "@type": "Organization"
+            },
+            {
+              "@type": "WebSite"
+            },
+            {
+              "@type": "SoftwareApplication",
+              "operatingSystem": "iOS, Android, Web",
+              "offers": {
+                "price": "0",
+                "priceCurrency": "USD",
+                "availability": "https://schema.org/ComingSoon"
+              },
+              "aggregateRating": {
+                "ratingValue": "5",
+                "ratingCount": "1"
+              }
+            },
+            {
+              "@type": "FAQPage"
+            }
+          ],
+          "markdown_alternate_links": 0,
+          "describedby_links": 0,
+          "representation_candidate": true
+        },
+        "markdown": {
+          "status": 200,
+          "media_type": "text/html",
+          "bytes_read": 6558,
+          "sha256": "543337d762ef62db7aa384cbc410e4e4d86a5e439e99836d87423013ff7a480e",
+          "body_nonempty": true,
+          "vary_accept": false,
+          "link_fields": 0,
+          "x_robots": [],
+          "meta_robots": [
+            "index, follow"
+          ],
+          "json_ld": [
+            "parsed",
+            "parsed",
+            "parsed",
+            "parsed"
+          ],
+          "body_words": 0,
+          "body_headings": 0,
+          "body_links": 0,
+          "canonical_links": 1,
+          "canonical_urls": [
+            "https://performace.app/"
+          ],
+          "schema_summary": [
+            {
+              "@type": "Organization"
+            },
+            {
+              "@type": "WebSite"
+            },
+            {
+              "@type": "SoftwareApplication",
+              "operatingSystem": "iOS, Android, Web",
+              "offers": {
+                "price": "0",
+                "priceCurrency": "USD",
+                "availability": "https://schema.org/ComingSoon"
+              },
+              "aggregateRating": {
+                "ratingValue": "5",
+                "ratingCount": "1"
+              }
+            },
+            {
+              "@type": "FAQPage"
+            }
+          ],
+          "markdown_alternate_links": 0,
+          "describedby_links": 0,
+          "representation_candidate": false
+        },
+        "robots": {
+          "status": 200,
+          "media_type": "text/plain",
+          "bytes_read": 248,
+          "sha256": "5d642bbc978f5fbdd6c1a6aa40a1085c07a7a324f2aa65447d548cb1e3d7544a",
+          "body_nonempty": true,
+          "plain_text": true,
+          "sitemap_declarations": 1,
+          "provider_policy_indications": {
+            "OAI-SearchBot": {
+              "provider": "ChatGPT",
+              "purpose": "search",
+              "homepage": {
+                "indication": "allowed",
+                "group": "wildcard"
+              },
+              "llms_txt": {
+                "indication": "allowed",
+                "group": "wildcard"
+              }
+            },
+            "GPTBot": {
+              "provider": "OpenAI",
+              "purpose": "training",
+              "homepage": {
+                "indication": "allowed",
+                "group": "wildcard"
+              },
+              "llms_txt": {
+                "indication": "allowed",
+                "group": "wildcard"
+              }
+            },
+            "ChatGPT-User": {
+              "provider": "ChatGPT",
+              "purpose": "user-directed retrieval",
+              "homepage": {
+                "indication": "allowed",
+                "group": "wildcard"
+              },
+              "llms_txt": {
+                "indication": "allowed",
+                "group": "wildcard"
+              }
+            },
+            "Claude-SearchBot": {
+              "provider": "Claude",
+              "purpose": "search",
+              "homepage": {
+                "indication": "allowed",
+                "group": "wildcard"
+              },
+              "llms_txt": {
+                "indication": "allowed",
+                "group": "wildcard"
+              }
+            },
+            "ClaudeBot": {
+              "provider": "Anthropic",
+              "purpose": "training",
+              "homepage": {
+                "indication": "allowed",
+                "group": "wildcard"
+              },
+              "llms_txt": {
+                "indication": "allowed",
+                "group": "wildcard"
+              }
+            },
+            "Claude-User": {
+              "provider": "Claude",
+              "purpose": "user-directed retrieval",
+              "homepage": {
+                "indication": "allowed",
+                "group": "wildcard"
+              },
+              "llms_txt": {
+                "indication": "allowed",
+                "group": "wildcard"
+              }
+            },
+            "Claude-Agent": {
+              "provider": "Claude",
+              "purpose": "agentic browser",
+              "homepage": {
+                "indication": "allowed",
+                "group": "wildcard"
+              },
+              "llms_txt": {
+                "indication": "allowed",
+                "group": "wildcard"
+              }
+            },
+            "Googlebot": {
+              "provider": "Google",
+              "purpose": "search",
+              "homepage": {
+                "indication": "allowed",
+                "group": "wildcard"
+              },
+              "llms_txt": {
+                "indication": "allowed",
+                "group": "wildcard"
+              }
+            },
+            "Google-Extended": {
+              "provider": "Google",
+              "purpose": "AI content-use control",
+              "homepage": {
+                "indication": "allowed",
+                "group": "wildcard"
+              },
+              "llms_txt": {
+                "indication": "allowed",
+                "group": "wildcard"
+              }
+            },
+            "Grok": {
+              "provider": "xAI",
+              "purpose": "web retrieval",
+              "status": "untested",
+              "note": "No verified provider crawler token in this toolkit; use independent web-enabled Grok test."
+            }
+          },
+          "policy_caveat": "Fixed-path robots rules only; provider-specific implementation, noindex, WAF and IP access not verified."
+        },
+        "sitemap": {
+          "status": 200,
+          "media_type": "text/html",
+          "bytes_read": 6558,
+          "sha256": "543337d762ef62db7aa384cbc410e4e4d86a5e439e99836d87423013ff7a480e",
+          "body_nonempty": true,
+          "sitemap_root": false
+        },
+        "llms": {
+          "status": 200,
+          "media_type": "text/html",
+          "bytes_read": 6558,
+          "sha256": "543337d762ef62db7aa384cbc410e4e4d86a5e439e99836d87423013ff7a480e",
+          "body_nonempty": true,
+          "text_candidate": false,
+          "markdown_h1": false,
+          "markdown_links": 0,
+          "llms_index_candidate": false
+        },
+        "llm_singular": {
+          "status": 200,
+          "media_type": "text/html",
+          "bytes_read": 6558,
+          "sha256": "543337d762ef62db7aa384cbc410e4e4d86a5e439e99836d87423013ff7a480e",
+          "body_nonempty": true,
+          "text_candidate": false,
+          "markdown_h1": false,
+          "markdown_links": 0,
+          "note": "Singular alias diagnostic only; /llms.txt is the proposed convention."
+        },
+        "llms_full": {
+          "status": 200,
+          "media_type": "text/html",
+          "bytes_read": 6558,
+          "sha256": "543337d762ef62db7aa384cbc410e4e4d86a5e439e99836d87423013ff7a480e",
+          "body_nonempty": true,
+          "text_candidate": false,
+          "markdown_h1": false,
+          "markdown_links": 0
+        },
+        "index_markdown": {
+          "status": 200,
+          "media_type": "text/html",
+          "bytes_read": 6558,
+          "sha256": "543337d762ef62db7aa384cbc410e4e4d86a5e439e99836d87423013ff7a480e",
+          "body_nonempty": true,
+          "text_candidate": false,
+          "markdown_h1": false,
+          "markdown_links": 0
+        },
+        "index_html_markdown": {
+          "status": 200,
+          "media_type": "text/html",
+          "bytes_read": 6558,
+          "sha256": "543337d762ef62db7aa384cbc410e4e4d86a5e439e99836d87423013ff7a480e",
+          "body_nonempty": true,
+          "text_candidate": false,
+          "markdown_h1": false,
+          "markdown_links": 0
+        },
+        "visitor_skill_index": {
+          "status": 200,
+          "media_type": "text/html",
+          "bytes_read": 6558,
+          "sha256": "543337d762ef62db7aa384cbc410e4e4d86a5e439e99836d87423013ff7a480e",
+          "body_nonempty": true,
+          "json_object_candidate": false,
+          "shape_candidate": false,
+          "note": "Optional discovery metadata; not protocol, schema or tool execution validation."
+        },
+        "a2a_card": {
+          "status": 200,
+          "media_type": "text/html",
+          "bytes_read": 6558,
+          "sha256": "543337d762ef62db7aa384cbc410e4e4d86a5e439e99836d87423013ff7a480e",
+          "body_nonempty": true,
+          "json_object_candidate": false,
+          "shape_candidate": false,
+          "note": "Optional discovery metadata; not protocol, schema or tool execution validation."
+        },
+        "openapi": {
+          "status": 200,
+          "media_type": "text/html",
+          "bytes_read": 6558,
+          "sha256": "543337d762ef62db7aa384cbc410e4e4d86a5e439e99836d87423013ff7a480e",
+          "body_nonempty": true,
+          "json_object_candidate": false,
+          "shape_candidate": false,
+          "note": "Optional discovery metadata; not protocol, schema or tool execution validation."
+        },
+        "oauth_resource": {
+          "status": 200,
+          "media_type": "text/html",
+          "bytes_read": 6558,
+          "sha256": "543337d762ef62db7aa384cbc410e4e4d86a5e439e99836d87423013ff7a480e",
+          "body_nonempty": true,
+          "json_object_candidate": false,
+          "shape_candidate": false,
+          "note": "Optional discovery metadata; not protocol, schema or tool execution validation."
+        },
+        "mcp_conventional": {
+          "status": 200,
+          "media_type": "text/html",
+          "bytes_read": 6558,
+          "sha256": "543337d762ef62db7aa384cbc410e4e4d86a5e439e99836d87423013ff7a480e",
+          "body_nonempty": true,
+          "note": "Conventional path GET diagnostic only; no universal MCP URL; no initialize, session, tool list or execution attempted."
+        },
+        "unregistered_path": {
+          "status": 200,
+          "media_type": "text/html",
+          "bytes_read": 6558,
+          "sha256": "543337d762ef62db7aa384cbc410e4e4d86a5e439e99836d87423013ff7a480e",
+          "body_nonempty": true,
+          "soft_404_candidate": true
+        },
+        "page:/faq": {
+          "status": 200,
+          "media_type": "text/html",
+          "bytes_read": 6558,
+          "sha256": "543337d762ef62db7aa384cbc410e4e4d86a5e439e99836d87423013ff7a480e",
+          "body_nonempty": true,
+          "vary_accept": false,
+          "link_fields": 0,
+          "x_robots": [],
+          "meta_robots": [
+            "index, follow"
+          ],
+          "json_ld": [
+            "parsed",
+            "parsed",
+            "parsed",
+            "parsed"
+          ],
+          "body_words": 0,
+          "body_headings": 0,
+          "body_links": 0,
+          "canonical_links": 1,
+          "canonical_urls": [
+            "https://performace.app/"
+          ],
+          "schema_summary": [
+            {
+              "@type": "Organization"
+            },
+            {
+              "@type": "WebSite"
+            },
+            {
+              "@type": "SoftwareApplication",
+              "operatingSystem": "iOS, Android, Web",
+              "offers": {
+                "price": "0",
+                "priceCurrency": "USD",
+                "availability": "https://schema.org/ComingSoon"
+              },
+              "aggregateRating": {
+                "ratingValue": "5",
+                "ratingCount": "1"
+              }
+            },
+            {
+              "@type": "FAQPage"
+            }
+          ],
+          "markdown_alternate_links": 0,
+          "describedby_links": 0,
+          "representation_candidate": true
+        },
+        "page:/how": {
+          "status": 200,
+          "media_type": "text/html",
+          "bytes_read": 6558,
+          "sha256": "543337d762ef62db7aa384cbc410e4e4d86a5e439e99836d87423013ff7a480e",
+          "body_nonempty": true,
+          "vary_accept": false,
+          "link_fields": 0,
+          "x_robots": [],
+          "meta_robots": [
+            "index, follow"
+          ],
+          "json_ld": [
+            "parsed",
+            "parsed",
+            "parsed",
+            "parsed"
+          ],
+          "body_words": 0,
+          "body_headings": 0,
+          "body_links": 0,
+          "canonical_links": 1,
+          "canonical_urls": [
+            "https://performace.app/"
+          ],
+          "schema_summary": [
+            {
+              "@type": "Organization"
+            },
+            {
+              "@type": "WebSite"
+            },
+            {
+              "@type": "SoftwareApplication",
+              "operatingSystem": "iOS, Android, Web",
+              "offers": {
+                "price": "0",
+                "priceCurrency": "USD",
+                "availability": "https://schema.org/ComingSoon"
+              },
+              "aggregateRating": {
+                "ratingValue": "5",
+                "ratingCount": "1"
+              }
+            },
+            {
+              "@type": "FAQPage"
+            }
+          ],
+          "markdown_alternate_links": 0,
+          "describedby_links": 0,
+          "representation_candidate": true
+        },
+        "page:/coaches": {
+          "status": 200,
+          "media_type": "text/html",
+          "bytes_read": 6558,
+          "sha256": "543337d762ef62db7aa384cbc410e4e4d86a5e439e99836d87423013ff7a480e",
+          "body_nonempty": true,
+          "vary_accept": false,
+          "link_fields": 0,
+          "x_robots": [],
+          "meta_robots": [
+            "index, follow"
+          ],
+          "json_ld": [
+            "parsed",
+            "parsed",
+            "parsed",
+            "parsed"
+          ],
+          "body_words": 0,
+          "body_headings": 0,
+          "body_links": 0,
+          "canonical_links": 1,
+          "canonical_urls": [
+            "https://performace.app/"
+          ],
+          "schema_summary": [
+            {
+              "@type": "Organization"
+            },
+            {
+              "@type": "WebSite"
+            },
+            {
+              "@type": "SoftwareApplication",
+              "operatingSystem": "iOS, Android, Web",
+              "offers": {
+                "price": "0",
+                "priceCurrency": "USD",
+                "availability": "https://schema.org/ComingSoon"
+              },
+              "aggregateRating": {
+                "ratingValue": "5",
+                "ratingCount": "1"
+              }
+            },
+            {
+              "@type": "FAQPage"
+            }
+          ],
+          "markdown_alternate_links": 0,
+          "describedby_links": 0,
+          "representation_candidate": true
+        },
+        "page:/parents": {
+          "status": 200,
+          "media_type": "text/html",
+          "bytes_read": 6558,
+          "sha256": "543337d762ef62db7aa384cbc410e4e4d86a5e439e99836d87423013ff7a480e",
+          "body_nonempty": true,
+          "vary_accept": false,
+          "link_fields": 0,
+          "x_robots": [],
+          "meta_robots": [
+            "index, follow"
+          ],
+          "json_ld": [
+            "parsed",
+            "parsed",
+            "parsed",
+            "parsed"
+          ],
+          "body_words": 0,
+          "body_headings": 0,
+          "body_links": 0,
+          "canonical_links": 1,
+          "canonical_urls": [
+            "https://performace.app/"
+          ],
+          "schema_summary": [
+            {
+              "@type": "Organization"
+            },
+            {
+              "@type": "WebSite"
+            },
+            {
+              "@type": "SoftwareApplication",
+              "operatingSystem": "iOS, Android, Web",
+              "offers": {
+                "price": "0",
+                "priceCurrency": "USD",
+                "availability": "https://schema.org/ComingSoon"
+              },
+              "aggregateRating": {
+                "ratingValue": "5",
+                "ratingCount": "1"
+              }
+            },
+            {
+              "@type": "FAQPage"
+            }
+          ],
+          "markdown_alternate_links": 0,
+          "describedby_links": 0,
+          "representation_candidate": true
+        },
+        "page:/pricing": {
+          "status": 200,
+          "media_type": "text/html",
+          "bytes_read": 6558,
+          "sha256": "543337d762ef62db7aa384cbc410e4e4d86a5e439e99836d87423013ff7a480e",
+          "body_nonempty": true,
+          "vary_accept": false,
+          "link_fields": 0,
+          "x_robots": [],
+          "meta_robots": [
+            "index, follow"
+          ],
+          "json_ld": [
+            "parsed",
+            "parsed",
+            "parsed",
+            "parsed"
+          ],
+          "body_words": 0,
+          "body_headings": 0,
+          "body_links": 0,
+          "canonical_links": 1,
+          "canonical_urls": [
+            "https://performace.app/"
+          ],
+          "schema_summary": [
+            {
+              "@type": "Organization"
+            },
+            {
+              "@type": "WebSite"
+            },
+            {
+              "@type": "SoftwareApplication",
+              "operatingSystem": "iOS, Android, Web",
+              "offers": {
+                "price": "0",
+                "priceCurrency": "USD",
+                "availability": "https://schema.org/ComingSoon"
+              },
+              "aggregateRating": {
+                "ratingValue": "5",
+                "ratingCount": "1"
+              }
+            },
+            {
+              "@type": "FAQPage"
+            }
+          ],
+          "markdown_alternate_links": 0,
+          "describedby_links": 0,
+          "representation_candidate": true
+        },
+        "page:/beta": {
+          "status": 200,
+          "media_type": "text/html",
+          "bytes_read": 6558,
+          "sha256": "543337d762ef62db7aa384cbc410e4e4d86a5e439e99836d87423013ff7a480e",
+          "body_nonempty": true,
+          "vary_accept": false,
+          "link_fields": 0,
+          "x_robots": [],
+          "meta_robots": [
+            "index, follow"
+          ],
+          "json_ld": [
+            "parsed",
+            "parsed",
+            "parsed",
+            "parsed"
+          ],
+          "body_words": 0,
+          "body_headings": 0,
+          "body_links": 0,
+          "canonical_links": 1,
+          "canonical_urls": [
+            "https://performace.app/"
+          ],
+          "schema_summary": [
+            {
+              "@type": "Organization"
+            },
+            {
+              "@type": "WebSite"
+            },
+            {
+              "@type": "SoftwareApplication",
+              "operatingSystem": "iOS, Android, Web",
+              "offers": {
+                "price": "0",
+                "priceCurrency": "USD",
+                "availability": "https://schema.org/ComingSoon"
+              },
+              "aggregateRating": {
+                "ratingValue": "5",
+                "ratingCount": "1"
+              }
+            },
+            {
+              "@type": "FAQPage"
+            }
+          ],
+          "markdown_alternate_links": 0,
+          "describedby_links": 0,
+          "representation_candidate": true
+        },
+        "page:/privacy": {
+          "status": 200,
+          "media_type": "text/html",
+          "bytes_read": 6558,
+          "sha256": "543337d762ef62db7aa384cbc410e4e4d86a5e439e99836d87423013ff7a480e",
+          "body_nonempty": true,
+          "vary_accept": false,
+          "link_fields": 0,
+          "x_robots": [],
+          "meta_robots": [
+            "index, follow"
+          ],
+          "json_ld": [
+            "parsed",
+            "parsed",
+            "parsed",
+            "parsed"
+          ],
+          "body_words": 0,
+          "body_headings": 0,
+          "body_links": 0,
+          "canonical_links": 1,
+          "canonical_urls": [
+            "https://performace.app/"
+          ],
+          "schema_summary": [
+            {
+              "@type": "Organization"
+            },
+            {
+              "@type": "WebSite"
+            },
+            {
+              "@type": "SoftwareApplication",
+              "operatingSystem": "iOS, Android, Web",
+              "offers": {
+                "price": "0",
+                "priceCurrency": "USD",
+                "availability": "https://schema.org/ComingSoon"
+              },
+              "aggregateRating": {
+                "ratingValue": "5",
+                "ratingCount": "1"
+              }
+            },
+            {
+              "@type": "FAQPage"
+            }
+          ],
+          "markdown_alternate_links": 0,
+          "describedby_links": 0,
+          "representation_candidate": true
+        },
+        "page:/trust": {
+          "status": 200,
+          "media_type": "text/html",
+          "bytes_read": 6558,
+          "sha256": "543337d762ef62db7aa384cbc410e4e4d86a5e439e99836d87423013ff7a480e",
+          "body_nonempty": true,
+          "vary_accept": false,
+          "link_fields": 0,
+          "x_robots": [],
+          "meta_robots": [
+            "index, follow"
+          ],
+          "json_ld": [
+            "parsed",
+            "parsed",
+            "parsed",
+            "parsed"
+          ],
+          "body_words": 0,
+          "body_headings": 0,
+          "body_links": 0,
+          "canonical_links": 1,
+          "canonical_urls": [
+            "https://performace.app/"
+          ],
+          "schema_summary": [
+            {
+              "@type": "Organization"
+            },
+            {
+              "@type": "WebSite"
+            },
+            {
+              "@type": "SoftwareApplication",
+              "operatingSystem": "iOS, Android, Web",
+              "offers": {
+                "price": "0",
+                "priceCurrency": "USD",
+                "availability": "https://schema.org/ComingSoon"
+              },
+              "aggregateRating": {
+                "ratingValue": "5",
+                "ratingCount": "1"
+              }
+            },
+            {
+              "@type": "FAQPage"
+            }
+          ],
+          "markdown_alternate_links": 0,
+          "describedby_links": 0,
+          "representation_candidate": true
+        },
+        "page:/ai-data": {
+          "status": 200,
+          "media_type": "text/html",
+          "bytes_read": 6558,
+          "sha256": "543337d762ef62db7aa384cbc410e4e4d86a5e439e99836d87423013ff7a480e",
+          "body_nonempty": true,
+          "vary_accept": false,
+          "link_fields": 0,
+          "x_robots": [],
+          "meta_robots": [
+            "index, follow"
+          ],
+          "json_ld": [
+            "parsed",
+            "parsed",
+            "parsed",
+            "parsed"
+          ],
+          "body_words": 0,
+          "body_headings": 0,
+          "body_links": 0,
+          "canonical_links": 1,
+          "canonical_urls": [
+            "https://performace.app/"
+          ],
+          "schema_summary": [
+            {
+              "@type": "Organization"
+            },
+            {
+              "@type": "WebSite"
+            },
+            {
+              "@type": "SoftwareApplication",
+              "operatingSystem": "iOS, Android, Web",
+              "offers": {
+                "price": "0",
+                "priceCurrency": "USD",
+                "availability": "https://schema.org/ComingSoon"
+              },
+              "aggregateRating": {
+                "ratingValue": "5",
+                "ratingCount": "1"
+              }
+            },
+            {
+              "@type": "FAQPage"
+            }
+          ],
+          "markdown_alternate_links": 0,
+          "describedby_links": 0,
+          "representation_candidate": true
+        },
+        "page:/coppa": {
+          "status": 200,
+          "media_type": "text/html",
+          "bytes_read": 6558,
+          "sha256": "543337d762ef62db7aa384cbc410e4e4d86a5e439e99836d87423013ff7a480e",
+          "body_nonempty": true,
+          "vary_accept": false,
+          "link_fields": 0,
+          "x_robots": [],
+          "meta_robots": [
+            "index, follow"
+          ],
+          "json_ld": [
+            "parsed",
+            "parsed",
+            "parsed",
+            "parsed"
+          ],
+          "body_words": 0,
+          "body_headings": 0,
+          "body_links": 0,
+          "canonical_links": 1,
+          "canonical_urls": [
+            "https://performace.app/"
+          ],
+          "schema_summary": [
+            {
+              "@type": "Organization"
+            },
+            {
+              "@type": "WebSite"
+            },
+            {
+              "@type": "SoftwareApplication",
+              "operatingSystem": "iOS, Android, Web",
+              "offers": {
+                "price": "0",
+                "priceCurrency": "USD",
+                "availability": "https://schema.org/ComingSoon"
+              },
+              "aggregateRating": {
+                "ratingValue": "5",
+                "ratingCount": "1"
+              }
+            },
+            {
+              "@type": "FAQPage"
+            }
+          ],
+          "markdown_alternate_links": 0,
+          "describedby_links": 0,
+          "representation_candidate": true
+        }
+      },
+      "findings": [
+        {
+          "id": "robots",
+          "dimension": "discover",
+          "section": "technical-audit",
+          "status": "pass",
+          "priority": null,
+          "title": "robots",
+          "evidence": [
+            {
+              "method": "automated",
+              "source": "https://performace.app/",
+              "observed_at": "2026-12-29T18:43:23.391054+00:00",
+              "detail": "{\"status\":200,\"media_type\":\"text/plain\"}"
+            }
+          ],
+          "action": null,
+          "impact": null,
+          "owner": null,
+          "effort": null,
+          "dependencies": [],
+          "acceptance": null,
+          "rollback": null,
+          "phase": null
+        },
+        {
+          "id": "sitemap",
+          "dimension": "discover",
+          "section": "technical-audit",
+          "status": "fail",
+          "priority": "P1",
+          "title": "sitemap",
+          "evidence": [
+            {
+              "method": "automated",
+              "source": "https://performace.app/",
+              "observed_at": "2026-12-29T18:43:23.391054+00:00",
+              "detail": "{\"status\":200,\"media_type\":\"text/html\"}"
+            }
+          ],
+          "action": "Serve genuine XML sitemap referencing canonical public routes.",
+          "impact": null,
+          "owner": "Web engineering",
+          "effort": "M",
+          "dependencies": [],
+          "acceptance": "Re-run scoped HTTP checks; validated representation or honest unavailable status.",
+          "rollback": null,
+          "phase": "30"
+        },
+        {
+          "id": "llms",
+          "dimension": "understand",
+          "section": "technical-audit",
+          "status": "review",
+          "priority": "P1",
+          "title": "llms",
+          "evidence": [
+            {
+              "method": "automated",
+              "source": "https://performace.app/",
+              "observed_at": "2026-12-29T18:43:23.391054+00:00",
+              "detail": "{\"status\":200,\"media_type\":\"text/html\"}"
+            }
+          ],
+          "action": "Serve approved curated Markdown index at /llms.txt, with live factual links and correct media type.",
+          "impact": null,
+          "owner": "Web engineering",
+          "effort": "M",
+          "dependencies": [],
+          "acceptance": "Re-run scoped HTTP checks; validated representation or honest unavailable status.",
+          "rollback": null,
+          "phase": "30"
+        },
+        {
+          "id": "llm_singular",
+          "dimension": "understand",
+          "section": "technical-audit",
+          "status": "review",
+          "priority": "P2",
+          "title": "llm singular",
+          "evidence": [
+            {
+              "method": "automated",
+              "source": "https://performace.app/",
+              "observed_at": "2026-12-29T18:43:23.391054+00:00",
+              "detail": "{\"status\":200,\"media_type\":\"text/html\"}"
+            }
+          ],
+          "action": "Optional resource; serve valid content or truthful 404.",
+          "impact": null,
+          "owner": "Web engineering",
+          "effort": "M",
+          "dependencies": [],
+          "acceptance": "Re-run scoped HTTP checks; validated representation or honest unavailable status.",
+          "rollback": null,
+          "phase": "60"
+        },
+        {
+          "id": "llms_full",
+          "dimension": "understand",
+          "section": "technical-audit",
+          "status": "review",
+          "priority": "P2",
+          "title": "llms full",
+          "evidence": [
+            {
+              "method": "automated",
+              "source": "https://performace.app/",
+              "observed_at": "2026-12-29T18:43:23.391054+00:00",
+              "detail": "{\"status\":200,\"media_type\":\"text/html\"}"
+            }
+          ],
+          "action": "Optional resource; serve valid content or truthful 404.",
+          "impact": null,
+          "owner": "Web engineering",
+          "effort": "M",
+          "dependencies": [],
+          "acceptance": "Re-run scoped HTTP checks; validated representation or honest unavailable status.",
+          "rollback": null,
+          "phase": "60"
+        },
+        {
+          "id": "index_markdown",
+          "dimension": "understand",
+          "section": "technical-audit",
+          "status": "review",
+          "priority": "P2",
+          "title": "index markdown",
+          "evidence": [
+            {
+              "method": "automated",
+              "source": "https://performace.app/",
+              "observed_at": "2026-12-29T18:43:23.391054+00:00",
+              "detail": "{\"status\":200,\"media_type\":\"text/html\"}"
+            }
+          ],
+          "action": "Optional resource; serve valid content or truthful 404.",
+          "impact": null,
+          "owner": "Web engineering",
+          "effort": "M",
+          "dependencies": [],
+          "acceptance": "Re-run scoped HTTP checks; validated representation or honest unavailable status.",
+          "rollback": null,
+          "phase": "60"
+        },
+        {
+          "id": "index_html_markdown",
+          "dimension": "understand",
+          "section": "technical-audit",
+          "status": "review",
+          "priority": "P2",
+          "title": "index html markdown",
+          "evidence": [
+            {
+              "method": "automated",
+              "source": "https://performace.app/",
+              "observed_at": "2026-12-29T18:43:23.391054+00:00",
+              "detail": "{\"status\":200,\"media_type\":\"text/html\"}"
+            }
+          ],
+          "action": "Optional resource; serve valid content or truthful 404.",
+          "impact": null,
+          "owner": "Web engineering",
+          "effort": "M",
+          "dependencies": [],
+          "acceptance": "Re-run scoped HTTP checks; validated representation or honest unavailable status.",
+          "rollback": null,
+          "phase": "60"
+        },
+        {
+          "id": "visitor_skill_index",
+          "dimension": "interact",
+          "section": "agent-interoperability",
+          "status": "review",
+          "priority": "P2",
+          "title": "visitor skill index",
+          "evidence": [
+            {
+              "method": "automated",
+              "source": "https://performace.app/",
+              "observed_at": "2026-12-29T18:43:23.391054+00:00",
+              "detail": "{\"status\":200,\"media_type\":\"text/html\"}"
+            }
+          ],
+          "action": "Only expose metadata for a real, approved service; otherwise return 404.",
+          "impact": null,
+          "owner": "Web engineering",
+          "effort": "M",
+          "dependencies": [],
+          "acceptance": "Re-run scoped HTTP checks; validated representation or honest unavailable status.",
+          "rollback": null,
+          "phase": "60"
+        },
+        {
+          "id": "a2a_card",
+          "dimension": "interact",
+          "section": "agent-interoperability",
+          "status": "review",
+          "priority": "P2",
+          "title": "a2a card",
+          "evidence": [
+            {
+              "method": "automated",
+              "source": "https://performace.app/",
+              "observed_at": "2026-12-29T18:43:23.391054+00:00",
+              "detail": "{\"status\":200,\"media_type\":\"text/html\"}"
+            }
+          ],
+          "action": "Only expose metadata for a real, approved service; otherwise return 404.",
+          "impact": null,
+          "owner": "Web engineering",
+          "effort": "M",
+          "dependencies": [],
+          "acceptance": "Re-run scoped HTTP checks; validated representation or honest unavailable status.",
+          "rollback": null,
+          "phase": "60"
+        },
+        {
+          "id": "openapi",
+          "dimension": "interact",
+          "section": "agent-interoperability",
+          "status": "review",
+          "priority": "P2",
+          "title": "openapi",
+          "evidence": [
+            {
+              "method": "automated",
+              "source": "https://performace.app/",
+              "observed_at": "2026-12-29T18:43:23.391054+00:00",
+              "detail": "{\"status\":200,\"media_type\":\"text/html\"}"
+            }
+          ],
+          "action": "Only expose metadata for a real, approved service; otherwise return 404.",
+          "impact": null,
+          "owner": "Web engineering",
+          "effort": "M",
+          "dependencies": [],
+          "acceptance": "Re-run scoped HTTP checks; validated representation or honest unavailable status.",
+          "rollback": null,
+          "phase": "60"
+        },
+        {
+          "id": "oauth_resource",
+          "dimension": "interact",
+          "section": "agent-interoperability",
+          "status": "review",
+          "priority": "P2",
+          "title": "oauth resource",
+          "evidence": [
+            {
+              "method": "automated",
+              "source": "https://performace.app/",
+              "observed_at": "2026-12-29T18:43:23.391054+00:00",
+              "detail": "{\"status\":200,\"media_type\":\"text/html\"}"
+            }
+          ],
+          "action": "Only expose metadata for a real, approved service; otherwise return 404.",
+          "impact": null,
+          "owner": "Web engineering",
+          "effort": "M",
+          "dependencies": [],
+          "acceptance": "Re-run scoped HTTP checks; validated representation or honest unavailable status.",
+          "rollback": null,
+          "phase": "60"
+        },
+        {
+          "id": "mcp_conventional",
+          "dimension": "interact",
+          "section": "agent-interoperability",
+          "status": "review",
+          "priority": "P2",
+          "title": "mcp conventional",
+          "evidence": [
+            {
+              "method": "automated",
+              "source": "https://performace.app/",
+              "observed_at": "2026-12-29T18:43:23.391054+00:00",
+              "detail": "{\"status\":200,\"media_type\":\"text/html\",\"method\":\"GET /mcp diagnostic; no universal MCP discovery URL, no protocol negotiation.\"}"
+            }
+          ],
+          "action": "Find approved declared MCP endpoint, if useful; verify transport and read-only tool discovery in a separate authorized test.",
+          "impact": null,
+          "owner": "Web engineering",
+          "effort": "M",
+          "dependencies": [],
+          "acceptance": "Re-run scoped HTTP checks; validated representation or honest unavailable status.",
+          "rollback": null,
+          "phase": "60"
+        },
+        {
+          "id": "mcp_live",
+          "dimension": "interact",
+          "section": "agent-interoperability",
+          "status": "untested",
+          "priority": null,
+          "title": "mcp live",
+          "evidence": [
+            {
+              "method": "automated",
+              "source": "https://performace.app/",
+              "observed_at": "2026-12-29T18:43:23.391054+00:00",
+              "detail": "{\"method\":\"Declared endpoint and authorized MCP initialize/tools/list needed; no tool invocation.\"}"
+            }
+          ],
+          "action": null,
+          "impact": null,
+          "owner": null,
+          "effort": null,
+          "dependencies": [],
+          "acceptance": null,
+          "rollback": null,
+          "phase": null
+        },
+        {
+          "id": "webmcp",
+          "dimension": "interact",
+          "section": "agent-interoperability",
+          "status": "review",
+          "priority": "P2",
+          "title": "Initial JS does not evidence WebMCP registration",
+          "evidence": [
+            {
+              "method": "automated",
+              "source": "https://performace.app/",
+              "observed_at": "2026-12-29T18:43:23.391054+00:00",
+              "detail": "{\"method\":\"Rendered browser registration/tool inspection required; source snippets alone are not proof.\"}"
+            },
+            {
+              "method": "public_source",
+              "source": "https://performace.app/assets/index-B5lR_4vr.js",
+              "observed_at": "2026-12-29T18:50:14.239603+00:00",
+              "detail": "No literal matches for navigator.modelContext, modelContext or registerTool; runtime and lazy loads untested."
+            }
+          ],
+          "action": "Review supported browser runtime and define read-only public navigation use cases.",
+          "impact": "Optional useful action layer, not mandatory.",
+          "owner": "Web engineering",
+          "effort": "M",
+          "dependencies": [],
+          "acceptance": "Authorized browser runtime fixture verifies real registration and least privilege.",
+          "rollback": "Revert only the approved change and verify prior behavior.",
+          "phase": "90"
+        },
+        {
+          "id": "provider_access",
+          "dimension": "discover",
+          "section": "technical-audit",
+          "status": "untested",
+          "priority": null,
+          "title": "provider access",
+          "evidence": [
+            {
+              "method": "automated",
+              "source": "https://performace.app/",
+              "observed_at": "2026-12-29T18:43:23.391054+00:00",
+              "detail": "{\"method\":\"Provider-specific access requires verified identity and operator logs, not robots policy alone.\"}"
+            }
+          ],
+          "action": null,
+          "impact": null,
+          "owner": null,
+          "effort": null,
+          "dependencies": [],
+          "acceptance": null,
+          "rollback": null,
+          "phase": null
+        },
+        {
+          "id": "app_checkout",
+          "dimension": "transact",
+          "section": "transaction-readiness",
+          "status": "untested",
+          "priority": null,
+          "title": "app checkout",
+          "evidence": [
+            {
+              "method": "automated",
+              "source": "https://performace.app/",
+              "observed_at": "2026-12-29T18:43:23.391054+00:00",
+              "detail": "{\"method\":\"Review appropriate install, booking or checkout flow; no transaction.\"}"
+            }
+          ],
+          "action": null,
+          "impact": null,
+          "owner": null,
+          "effort": null,
+          "dependencies": [],
+          "acceptance": null,
+          "rollback": null,
+          "phase": null
+        },
+        {
+          "id": "agent_measurement",
+          "dimension": "govern",
+          "section": "security-governance",
+          "status": "untested",
+          "priority": null,
+          "title": "agent measurement",
+          "evidence": [
+            {
+              "method": "automated",
+              "source": "https://performace.app/",
+              "observed_at": "2026-12-29T18:43:23.391054+00:00",
+              "detail": "{\"method\":\"Verify first-party agent traffic, attribution and business outcomes.\"}"
+            }
+          ],
+          "action": null,
+          "impact": null,
+          "owner": null,
+          "effort": null,
+          "dependencies": [],
+          "acceptance": null,
+          "rollback": null,
+          "phase": null
+        },
+        {
+          "id": "raw_html",
+          "dimension": "understand",
+          "section": "technical-audit",
+          "status": "fail",
+          "priority": "P1",
+          "title": "raw html",
+          "evidence": [
+            {
+              "method": "automated",
+              "source": "https://performace.app/",
+              "observed_at": "2026-12-29T18:43:23.391054+00:00",
+              "detail": "{\"body_words\":0,\"body_headings\":0,\"body_links\":0,\"canonical_urls\":[\"https://performace.app/\"],\"schema_summary\":[{\"@type\":\"Organization\"},{\"@type\":\"WebSite\"},{\"@type\":\"SoftwareApplication\",\"operatingSystem\":\"iOS, Android, Web\",\"offers\":{\"price\":\"0\",\"priceCurrency\":\"USD\",\"availability\":\"https://schema.org/ComingSoon\"},\"aggregateRating\":{\"ratingValue\":\"5\",\"ratingCount\":\"1\"}},{\"@type\":\"FAQPage\"}]}"
+            }
+          ],
+          "action": "Prerender/SSR public routes with meaningful initial HTML, canonical and link structure.",
+          "impact": null,
+          "owner": "Web engineering",
+          "effort": "M",
+          "dependencies": [],
+          "acceptance": "Re-run scoped HTTP checks; validated representation or honest unavailable status.",
+          "rollback": null,
+          "phase": "30"
+        },
+        {
+          "id": "structured_data",
+          "dimension": "understand",
+          "section": "technical-audit",
+          "status": "review",
+          "priority": "P1",
+          "title": "structured data",
+          "evidence": [
+            {
+              "method": "automated",
+              "source": "https://performace.app/",
+              "observed_at": "2026-12-29T18:43:23.391054+00:00",
+              "detail": "[{\"@type\":\"Organization\"},{\"@type\":\"WebSite\"},{\"@type\":\"SoftwareApplication\",\"operatingSystem\":\"iOS, Android, Web\",\"offers\":{\"price\":\"0\",\"priceCurrency\":\"USD\",\"availability\":\"https://schema.org/ComingSoon\"},\"aggregateRating\":{\"ratingValue\":\"5\",\"ratingCount\":\"1\"}},{\"@type\":\"FAQPage\"}]"
+            }
+          ],
+          "action": "Compare declared facts, offers, ratings, availability and identity against rendered pages and authoritative terms.",
+          "impact": null,
+          "owner": "Web engineering",
+          "effort": "M",
+          "dependencies": [],
+          "acceptance": "Re-run scoped HTTP checks; validated representation or honest unavailable status.",
+          "rollback": null,
+          "phase": "60"
+        },
+        {
+          "id": "page:/faq",
+          "dimension": "discover",
+          "section": "technical-audit",
+          "status": "review",
+          "priority": "P1",
+          "title": "Page /faq",
+          "evidence": [
+            {
+              "method": "automated",
+              "source": "https://performace.app/",
+              "observed_at": "2026-12-29T18:43:23.391054+00:00",
+              "detail": "{\"same_response_as_homepage\":true}"
+            }
+          ],
+          "action": "Serve unique route-specific initial HTML and canonical or explicit redirect/404.",
+          "impact": null,
+          "owner": "Web engineering",
+          "effort": "M",
+          "dependencies": [],
+          "acceptance": "Re-run scoped HTTP checks; validated representation or honest unavailable status.",
+          "rollback": null,
+          "phase": "30"
+        },
+        {
+          "id": "page:/how",
+          "dimension": "discover",
+          "section": "technical-audit",
+          "status": "review",
+          "priority": "P1",
+          "title": "Page /how",
+          "evidence": [
+            {
+              "method": "automated",
+              "source": "https://performace.app/",
+              "observed_at": "2026-12-29T18:43:23.391054+00:00",
+              "detail": "{\"same_response_as_homepage\":true}"
+            }
+          ],
+          "action": "Serve unique route-specific initial HTML and canonical or explicit redirect/404.",
+          "impact": null,
+          "owner": "Web engineering",
+          "effort": "M",
+          "dependencies": [],
+          "acceptance": "Re-run scoped HTTP checks; validated representation or honest unavailable status.",
+          "rollback": null,
+          "phase": "30"
+        },
+        {
+          "id": "page:/coaches",
+          "dimension": "discover",
+          "section": "technical-audit",
+          "status": "review",
+          "priority": "P1",
+          "title": "Page /coaches",
+          "evidence": [
+            {
+              "method": "automated",
+              "source": "https://performace.app/",
+              "observed_at": "2026-12-29T18:43:23.391054+00:00",
+              "detail": "{\"same_response_as_homepage\":true}"
+            }
+          ],
+          "action": "Serve unique route-specific initial HTML and canonical or explicit redirect/404.",
+          "impact": null,
+          "owner": "Web engineering",
+          "effort": "M",
+          "dependencies": [],
+          "acceptance": "Re-run scoped HTTP checks; validated representation or honest unavailable status.",
+          "rollback": null,
+          "phase": "30"
+        },
+        {
+          "id": "page:/parents",
+          "dimension": "discover",
+          "section": "technical-audit",
+          "status": "review",
+          "priority": "P1",
+          "title": "Page /parents",
+          "evidence": [
+            {
+              "method": "automated",
+              "source": "https://performace.app/",
+              "observed_at": "2026-12-29T18:43:23.391054+00:00",
+              "detail": "{\"same_response_as_homepage\":true}"
+            }
+          ],
+          "action": "Serve unique route-specific initial HTML and canonical or explicit redirect/404.",
+          "impact": null,
+          "owner": "Web engineering",
+          "effort": "M",
+          "dependencies": [],
+          "acceptance": "Re-run scoped HTTP checks; validated representation or honest unavailable status.",
+          "rollback": null,
+          "phase": "30"
+        },
+        {
+          "id": "page:/pricing",
+          "dimension": "discover",
+          "section": "technical-audit",
+          "status": "review",
+          "priority": "P1",
+          "title": "Page /pricing",
+          "evidence": [
+            {
+              "method": "automated",
+              "source": "https://performace.app/",
+              "observed_at": "2026-12-29T18:43:23.391054+00:00",
+              "detail": "{\"same_response_as_homepage\":true}"
+            }
+          ],
+          "action": "Serve unique route-specific initial HTML and canonical or explicit redirect/404.",
+          "impact": null,
+          "owner": "Web engineering",
+          "effort": "M",
+          "dependencies": [],
+          "acceptance": "Re-run scoped HTTP checks; validated representation or honest unavailable status.",
+          "rollback": null,
+          "phase": "30"
+        },
+        {
+          "id": "page:/beta",
+          "dimension": "discover",
+          "section": "technical-audit",
+          "status": "review",
+          "priority": "P1",
+          "title": "Page /beta",
+          "evidence": [
+            {
+              "method": "automated",
+              "source": "https://performace.app/",
+              "observed_at": "2026-12-29T18:43:23.391054+00:00",
+              "detail": "{\"same_response_as_homepage\":true}"
+            }
+          ],
+          "action": "Serve unique route-specific initial HTML and canonical or explicit redirect/404.",
+          "impact": null,
+          "owner": "Web engineering",
+          "effort": "M",
+          "dependencies": [],
+          "acceptance": "Re-run scoped HTTP checks; validated representation or honest unavailable status.",
+          "rollback": null,
+          "phase": "30"
+        },
+        {
+          "id": "page:/privacy",
+          "dimension": "discover",
+          "section": "technical-audit",
+          "status": "review",
+          "priority": "P1",
+          "title": "Page /privacy",
+          "evidence": [
+            {
+              "method": "automated",
+              "source": "https://performace.app/",
+              "observed_at": "2026-12-29T18:43:23.391054+00:00",
+              "detail": "{\"same_response_as_homepage\":true}"
+            }
+          ],
+          "action": "Serve unique route-specific initial HTML and canonical or explicit redirect/404.",
+          "impact": null,
+          "owner": "Web engineering",
+          "effort": "M",
+          "dependencies": [],
+          "acceptance": "Re-run scoped HTTP checks; validated representation or honest unavailable status.",
+          "rollback": null,
+          "phase": "30"
+        },
+        {
+          "id": "page:/trust",
+          "dimension": "discover",
+          "section": "technical-audit",
+          "status": "review",
+          "priority": "P1",
+          "title": "Page /trust",
+          "evidence": [
+            {
+              "method": "automated",
+              "source": "https://performace.app/",
+              "observed_at": "2026-12-29T18:43:23.391054+00:00",
+              "detail": "{\"same_response_as_homepage\":true}"
+            }
+          ],
+          "action": "Serve unique route-specific initial HTML and canonical or explicit redirect/404.",
+          "impact": null,
+          "owner": "Web engineering",
+          "effort": "M",
+          "dependencies": [],
+          "acceptance": "Re-run scoped HTTP checks; validated representation or honest unavailable status.",
+          "rollback": null,
+          "phase": "30"
+        },
+        {
+          "id": "page:/ai-data",
+          "dimension": "discover",
+          "section": "technical-audit",
+          "status": "review",
+          "priority": "P1",
+          "title": "Page /ai-data",
+          "evidence": [
+            {
+              "method": "automated",
+              "source": "https://performace.app/",
+              "observed_at": "2026-12-29T18:43:23.391054+00:00",
+              "detail": "{\"same_response_as_homepage\":true}"
+            }
+          ],
+          "action": "Serve unique route-specific initial HTML and canonical or explicit redirect/404.",
+          "impact": null,
+          "owner": "Web engineering",
+          "effort": "M",
+          "dependencies": [],
+          "acceptance": "Re-run scoped HTTP checks; validated representation or honest unavailable status.",
+          "rollback": null,
+          "phase": "30"
+        },
+        {
+          "id": "page:/coppa",
+          "dimension": "discover",
+          "section": "technical-audit",
+          "status": "review",
+          "priority": "P1",
+          "title": "Page /coppa",
+          "evidence": [
+            {
+              "method": "automated",
+              "source": "https://performace.app/",
+              "observed_at": "2026-12-29T18:43:23.391054+00:00",
+              "detail": "{\"same_response_as_homepage\":true}"
+            }
+          ],
+          "action": "Serve unique route-specific initial HTML and canonical or explicit redirect/404.",
+          "impact": null,
+          "owner": "Web engineering",
+          "effort": "M",
+          "dependencies": [],
+          "acceptance": "Re-run scoped HTTP checks; validated representation or honest unavailable status.",
+          "rollback": null,
+          "phase": "30"
+        },
+        {
+          "id": "soft_404",
+          "dimension": "discover",
+          "section": "technical-audit",
+          "status": "fail",
+          "priority": "P1",
+          "title": "soft 404",
+          "evidence": [
+            {
+              "method": "automated",
+              "source": "https://performace.app/",
+              "observed_at": "2026-12-29T18:43:23.391054+00:00",
+              "detail": "{\"status\":200,\"same_response_as_homepage\":true}"
+            }
+          ],
+          "action": "Return genuine 404 for missing paths rather than SPA fallback.",
+          "impact": null,
+          "owner": "Web engineering",
+          "effort": "M",
+          "dependencies": [],
+          "acceptance": "Re-run scoped HTTP checks; validated representation or honest unavailable status.",
+          "rollback": null,
+          "phase": "30"
+        },
+        {
+          "id": "markdown_negotiation",
+          "dimension": "understand",
+          "section": "technical-audit",
+          "status": "review",
+          "priority": "P2",
+          "title": "markdown negotiation",
+          "evidence": [
+            {
+              "method": "automated",
+              "source": "https://performace.app/",
+              "observed_at": "2026-12-29T18:43:23.391054+00:00",
+              "detail": "{\"status\":200,\"representation_candidate\":false,\"vary_accept\":false}"
+            }
+          ],
+          "action": "Optional: serve equivalent Markdown with Vary: Accept if negotiation is implemented.",
+          "impact": null,
+          "owner": "Web engineering",
+          "effort": "M",
+          "dependencies": [],
+          "acceptance": "Re-run scoped HTTP checks; validated representation or honest unavailable status.",
+          "rollback": null,
+          "phase": "60"
+        },
+        {
+          "id": "x402",
+          "dimension": "transact",
+          "section": "transaction-readiness",
+          "status": "untested",
+          "priority": null,
+          "title": "x402",
+          "evidence": [
+            {
+              "method": "automated",
+              "source": "https://performace.app/",
+              "observed_at": "2026-12-29T18:43:23.391054+00:00",
+              "detail": "{\"method\":\"No declared payment GET endpoint supplied; no x402 challenge observed on tested URLs.\"}"
+            }
+          ],
+          "action": null,
+          "impact": null,
+          "owner": null,
+          "effort": null,
+          "dependencies": [],
+          "acceptance": null,
+          "rollback": null,
+          "phase": null
+        },
+        {
+          "id": "claim_ledger",
+          "dimension": "understand",
+          "section": "technical-audit",
+          "status": "review",
+          "priority": "P1",
+          "title": "Evidence for youth privacy and scientific claims",
+          "evidence": [
+            {
+              "method": "automated",
+              "source": "https://performace.app/",
+              "observed_at": "2026-12-29T18:43:23.391054+00:00",
+              "detail": "{\"method\":\"Compare visible claims, pricing, availability, evidence and independent sources.\"}"
+            },
+            {
+              "method": "other",
+              "source": "Named AI provider observations",
+              "observed_at": "2026-12-29T18:50:14.239603+00:00",
+              "detail": "ChatGPT and Gemini flagged incomplete verification of actual technical performance and youth privacy; not a compliance determination."
+            }
+          ],
+          "action": "Publish validated methodology, limitations, consent/data retention and deletion documentation.",
+          "impact": "Essential for parental trust.",
+          "owner": "Product / privacy",
+          "effort": "M",
+          "dependencies": [],
+          "acceptance": "Claims individually backed by current evidence and verified controls in sandbox.",
+          "rollback": "Revert only the approved change and verify prior behavior.",
+          "phase": "60"
+        },
+        {
+          "id": "browser_journey",
+          "dimension": "interact",
+          "section": "agent-interoperability",
+          "status": "untested",
+          "priority": null,
+          "title": "browser journey",
+          "evidence": [
+            {
+              "method": "automated",
+              "source": "https://performace.app/",
+              "observed_at": "2026-12-29T18:43:23.391054+00:00",
+              "detail": "{\"method\":\"Render navigation, accessibility labels, forms and safe CTA destinations; no submission.\"}"
+            }
+          ],
+          "action": null,
+          "impact": null,
+          "owner": null,
+          "effort": null,
+          "dependencies": [],
+          "acceptance": null,
+          "rollback": null,
+          "phase": null
+        },
+        {
+          "id": "traffic_governance",
+          "dimension": "govern",
+          "section": "security-governance",
+          "status": "untested",
+          "priority": null,
+          "title": "traffic governance",
+          "evidence": [
+            {
+              "method": "automated",
+              "source": "https://performace.app/",
+              "observed_at": "2026-12-29T18:43:23.391054+00:00",
+              "detail": "{\"method\":\"With owner access, inspect verified bot access, WAF decisions, training preferences and crawl logs.\"}"
+            }
+          ],
+          "action": null,
+          "impact": null,
+          "owner": null,
+          "effort": null,
+          "dependencies": [],
+          "acceptance": null,
+          "rollback": null,
+          "phase": null
+        },
+        {
+          "id": "citation_analytics",
+          "dimension": "recommend",
+          "section": "ai-visibility",
+          "status": "untested",
+          "priority": null,
+          "title": "citation analytics",
+          "evidence": [
+            {
+              "method": "automated",
+              "source": "https://performace.app/",
+              "observed_at": "2026-12-29T18:43:23.391054+00:00",
+              "detail": "{\"method\":\"With owner access, review Search Console, Bing AI Performance and referral attribution; unknown stays unknown.\"}"
+            }
+          ],
+          "action": null,
+          "impact": null,
+          "owner": null,
+          "effort": null,
+          "dependencies": [],
+          "acceptance": null,
+          "rollback": null,
+          "phase": null
+        },
+        {
+          "id": "agent_security",
+          "dimension": "govern",
+          "section": "security-governance",
+          "status": "untested",
+          "priority": null,
+          "title": "agent security",
+          "evidence": [
+            {
+              "method": "automated",
+              "source": "https://performace.app/",
+              "observed_at": "2026-12-29T18:43:23.391054+00:00",
+              "detail": "{\"method\":\"With authorization, review least privilege, injection defenses, consent, approvals, logs and data exposure; do not exploit live endpoints.\"}"
+            }
+          ],
+          "action": null,
+          "impact": null,
+          "owner": null,
+          "effort": null,
+          "dependencies": [],
+          "acceptance": null,
+          "rollback": null,
+          "phase": null
+        },
+        {
+          "id": "sports_product",
+          "dimension": "understand",
+          "section": "technical-audit",
+          "status": "review",
+          "priority": "P1",
+          "title": "Resolve product and availability discrepancy",
+          "evidence": [
+            {
+              "method": "automated",
+              "source": "https://performace.app/",
+              "observed_at": "2026-12-29T18:43:23.391054+00:00",
+              "detail": "{\"method\":\"Verify supported sports, app platform/install links, beta status, methodology and youth privacy.\"}"
+            },
+            {
+              "method": "public_source",
+              "source": "https://itunes.apple.com/lookup?id=6450515706&country=us",
+              "observed_at": "2026-12-29T18:50:14.239603+00:00",
+              "detail": "Apple lookup free v1.0.1.1 dated 2024-04-09."
+            },
+            {
+              "method": "other",
+              "source": "Named AI provider scorecard",
+              "observed_at": "2026-12-29T18:50:14.239603+00:00",
+              "detail": "Both named tests flag current pricing and product parity, including older store listing as unknown."
+            }
+          ],
+          "action": "Publish approved feature/platform, availability, price and current store mapping.",
+          "impact": "Uncertainty prevents confident recommendation.",
+          "owner": "Product / marketing",
+          "effort": "M",
+          "dependencies": [],
+          "acceptance": "Approved facts match actual product and public sources.",
+          "rollback": "Revert only the approved change and verify prior behavior.",
+          "phase": "30"
+        },
+        {
+          "id": "brand_visibility",
+          "dimension": "discover",
+          "section": "ai-visibility",
+          "status": "pass",
+          "priority": null,
+          "title": "Named AI sessions retrieved PerformAce",
+          "evidence": [
+            {
+              "method": "automated",
+              "source": "https://performace.app/",
+              "observed_at": "2026-12-29T18:43:23.391054+00:00",
+              "detail": "{\"method\":\"Check named search results and independent listings; distinguish indexed pages from brand recognition.\"}"
+            },
+            {
+              "method": "other",
+              "source": "Independent ChatGPT and Gemini browser sessions",
+              "observed_at": "2026-12-29T18:50:14.239603+00:00",
+              "detail": "Both named responses identified PerformAce and official / App Store sources. These are named runs, not blind visibility."
+            }
+          ],
+          "action": null,
+          "impact": null,
+          "owner": null,
+          "effort": null,
+          "dependencies": [],
+          "acceptance": null,
+          "rollback": null,
+          "phase": null
+        },
+        {
+          "id": "customer_intent",
+          "dimension": "recommend",
+          "section": "ai-visibility",
+          "status": "untested",
+          "priority": null,
+          "title": "customer intent",
+          "evidence": [
+            {
+              "method": "automated",
+              "source": "https://performace.app/",
+              "observed_at": "2026-12-29T18:43:23.391054+00:00",
+              "detail": "{\"method\":\"Identify buyer problems and natural-language queries; label hypotheses separately from measured query demand.\"}"
+            }
+          ],
+          "action": null,
+          "impact": null,
+          "owner": null,
+          "effort": null,
+          "dependencies": [],
+          "acceptance": null,
+          "rollback": null,
+          "phase": null
+        },
+        {
+          "id": "competitor_intelligence",
+          "dimension": "recommend",
+          "section": "competitor-analysis",
+          "status": "untested",
+          "priority": null,
+          "title": "competitor intelligence",
+          "evidence": [
+            {
+              "method": "automated",
+              "source": "https://performace.app/",
+              "observed_at": "2026-12-29T18:43:23.391054+00:00",
+              "detail": "{\"method\":\"Compare primary-source product, price, availability and proof; do not call a brand-aware search a blind recommendation.\"}"
+            }
+          ],
+          "action": null,
+          "impact": null,
+          "owner": null,
+          "effort": null,
+          "dependencies": [],
+          "acceptance": null,
+          "rollback": null,
+          "phase": null
+        },
+        {
+          "id": "external_authority",
+          "dimension": "recommend",
+          "section": "ai-visibility",
+          "status": "untested",
+          "priority": null,
+          "title": "external authority",
+          "evidence": [
+            {
+              "method": "automated",
+              "source": "https://performace.app/",
+              "observed_at": "2026-12-29T18:43:23.391054+00:00",
+              "detail": "{\"method\":\"Check independent reviews, directories, reporting and citations; absence in sampled results is not proof of absence.\"}"
+            }
+          ],
+          "action": null,
+          "impact": null,
+          "owner": null,
+          "effort": null,
+          "dependencies": [],
+          "acceptance": null,
+          "rollback": null,
+          "phase": null
+        },
+        {
+          "id": "conversion_readiness",
+          "dimension": "interact",
+          "section": "agent-interoperability",
+          "status": "fail",
+          "priority": "P0",
+          "title": "Current advertised bundle contains broken TestFlight invitation",
+          "evidence": [
+            {
+              "method": "automated",
+              "source": "https://performace.app/",
+              "observed_at": "2026-12-29T18:43:23.391054+00:00",
+              "detail": "{\"method\":\"Trace customer install, booking, trial or checkout to the public destination without submitting.\"}"
+            },
+            {
+              "method": "public_source",
+              "source": "https://performace.app/assets/index-B5lR_4vr.js",
+              "observed_at": "2026-12-29T18:50:14.239603+00:00",
+              "detail": "Current homepage references bundle; contains https://testflight.apple.com/join/XXXXXXX."
+            },
+            {
+              "method": "public_source",
+              "source": "https://testflight.apple.com/join/XXXXXXX",
+              "observed_at": "2026-12-29T18:50:14.239603+00:00",
+              "detail": "Fresh GET HTTP 404."
+            },
+            {
+              "method": "public_source",
+              "source": "https://testflight.apple.com/join/GWjeTCFh",
+              "observed_at": "2026-12-29T18:50:14.239603+00:00",
+              "detail": "Alternate link cited in ChatGPT named run returned HTTP 200; no enrollment verified; not the link observed in current JS."
+            }
+          ],
+          "action": "Replace placeholder with verified active invite or truthful functioning waitlist.",
+          "impact": "Cannot complete advertised install via placeholder.",
+          "owner": "Product / iOS",
+          "effort": "S",
+          "dependencies": [],
+          "acceptance": "Verify both website CTA destinations and enrollment using approved device test.",
+          "rollback": "Revert only the approved change and verify prior behavior.",
+          "phase": "30"
+        },
+        {
+          "id": "commercial_roadmap",
+          "dimension": "govern",
+          "section": "security-governance",
+          "status": "untested",
+          "priority": null,
+          "title": "commercial roadmap",
+          "evidence": [
+            {
+              "method": "automated",
+              "source": "https://performace.app/",
+              "observed_at": "2026-12-29T18:43:23.391054+00:00",
+              "detail": "{\"method\":\"Prioritize by buyer impact, dependencies, estimated effort, owners and 30/60/90-day acceptance criteria.\"}"
+            }
+          ],
+          "action": null,
+          "impact": null,
+          "owner": null,
+          "effort": null,
+          "dependencies": [],
+          "acceptance": null,
+          "rollback": null,
+          "phase": null
+        },
+        {
+          "id": "payment_applicability",
+          "dimension": "transact",
+          "section": "transaction-readiness",
+          "status": "untested",
+          "priority": null,
+          "title": "payment applicability",
+          "evidence": [
+            {
+              "method": "automated",
+              "source": "https://performace.app/",
+              "observed_at": "2026-12-29T18:43:23.391054+00:00",
+              "detail": "{\"method\":\"Determine whether the business needs ordinary checkout, commerce feeds or machine-to-machine paid API access.\"}"
+            }
+          ],
+          "action": null,
+          "impact": null,
+          "owner": null,
+          "effort": null,
+          "dependencies": [],
+          "acceptance": null,
+          "rollback": null,
+          "phase": null
+        },
+        {
+          "id": "agent_payment_protocols",
+          "dimension": "transact",
+          "section": "transaction-readiness",
+          "status": "untested",
+          "priority": null,
+          "title": "agent payment protocols",
+          "evidence": [
+            {
+              "method": "automated",
+              "source": "https://performace.app/",
+              "observed_at": "2026-12-29T18:43:23.391054+00:00",
+              "detail": "{\"method\":\"Review documented x402, AP2, ACP or other supported payment paths; inspect only approved public discovery and unsigned GET challenges.\"}"
+            }
+          ],
+          "action": null,
+          "impact": null,
+          "owner": null,
+          "effort": null,
+          "dependencies": [],
+          "acceptance": null,
+          "rollback": null,
+          "phase": null
+        },
+        {
+          "id": "payment_controls",
+          "dimension": "transact",
+          "section": "transaction-readiness",
+          "status": "untested",
+          "priority": null,
+          "title": "payment controls",
+          "evidence": [
+            {
+              "method": "automated",
+              "source": "https://performace.app/",
+              "observed_at": "2026-12-29T18:43:23.391054+00:00",
+              "detail": "{\"method\":\"With owner-approved sandbox, review amount/currency, spending caps, authority, consent, confirmation, expiry, idempotency, receipts, refunds and revocation; never transact in public audit.\"}"
+            }
+          ],
+          "action": null,
+          "impact": null,
+          "owner": null,
+          "effort": null,
+          "dependencies": [],
+          "acceptance": null,
+          "rollback": null,
+          "phase": null
+        },
+        {
+          "id": "lighthouse",
+          "dimension": "interact",
+          "section": "agent-interoperability",
+          "status": "untested",
+          "priority": null,
+          "title": "lighthouse",
+          "evidence": [
+            {
+              "method": "automated",
+              "source": "https://performace.app/",
+              "observed_at": "2026-12-29T18:43:23.391054+00:00",
+              "detail": "{\"method\":\"Import a Lighthouse JSON report for this same URL; inspect agentic browsing, accessibility, CLS and tool registration.\"}"
+            }
+          ],
+          "action": null,
+          "impact": null,
+          "owner": null,
+          "effort": null,
+          "dependencies": [],
+          "acceptance": null,
+          "rollback": null,
+          "phase": null
+        }
+      ],
+      "excluded_role_findings": [],
+      "area_metrics": {
+        "ai_discovery": {
+          "counts": {
+            "pass": 1,
+            "fail": 0,
+            "review": 10,
+            "untested": 0,
+            "optional_absent": 0,
+            "not_applicable": 0
+          },
+          "determinate": 1,
+          "eligible": 11,
+          "pass_rate": 100.0,
+          "coverage": 100.0
+        },
+        "llm_content": {
+          "counts": {
+            "pass": 0,
+            "fail": 1,
+            "review": 6,
+            "untested": 0,
+            "optional_absent": 0,
+            "not_applicable": 0
+          },
+          "determinate": 1,
+          "eligible": 7,
+          "pass_rate": 0.0,
+          "coverage": 100.0
+        },
+        "provider_visibility": {
+          "counts": {
+            "pass": 0,
+            "fail": 0,
+            "review": 0,
+            "untested": 0,
+            "optional_absent": 0,
+            "not_applicable": 0
+          },
+          "determinate": 0,
+          "eligible": 0,
+          "pass_rate": null,
+          "coverage": null
+        },
+        "authority": {
+          "counts": {
+            "pass": 0,
+            "fail": 0,
+            "review": 0,
+            "untested": 3,
+            "optional_absent": 0,
+            "not_applicable": 0
+          },
+          "determinate": 0,
+          "eligible": 3,
+          "pass_rate": null,
+          "coverage": 0.0
+        },
+        "crawler_access": {
+          "counts": {
+            "pass": 1,
+            "fail": 2,
+            "review": 0,
+            "untested": 1,
+            "optional_absent": 0,
+            "not_applicable": 0
+          },
+          "determinate": 3,
+          "eligible": 4,
+          "pass_rate": 33.3,
+          "coverage": 75.0
+        },
+        "structured_data": {
+          "counts": {
+            "pass": 0,
+            "fail": 0,
+            "review": 3,
+            "untested": 0,
+            "optional_absent": 0,
+            "not_applicable": 0
+          },
+          "determinate": 0,
+          "eligible": 3,
+          "pass_rate": null,
+          "coverage": 100.0
+        },
+        "interoperability": {
+          "counts": {
+            "pass": 0,
+            "fail": 0,
+            "review": 4,
+            "untested": 1,
+            "optional_absent": 0,
+            "not_applicable": 0
+          },
+          "determinate": 0,
+          "eligible": 5,
+          "pass_rate": null,
+          "coverage": 80.0
+        },
+        "api_discovery": {
+          "counts": {
+            "pass": 0,
+            "fail": 0,
+            "review": 2,
+            "untested": 0,
+            "optional_absent": 0,
+            "not_applicable": 0
+          },
+          "determinate": 0,
+          "eligible": 2,
+          "pass_rate": null,
+          "coverage": 100.0
+        },
+        "commerce": {
+          "counts": {
+            "pass": 0,
+            "fail": 0,
+            "review": 0,
+            "untested": 5,
+            "optional_absent": 0,
+            "not_applicable": 0
+          },
+          "determinate": 0,
+          "eligible": 5,
+          "pass_rate": null,
+          "coverage": 0.0
+        },
+        "browser_conversion": {
+          "counts": {
+            "pass": 0,
+            "fail": 1,
+            "review": 0,
+            "untested": 2,
+            "optional_absent": 0,
+            "not_applicable": 0
+          },
+          "determinate": 1,
+          "eligible": 3,
+          "pass_rate": 0.0,
+          "coverage": 33.3
+        },
+        "security": {
+          "counts": {
+            "pass": 0,
+            "fail": 0,
+            "review": 0,
+            "untested": 2,
+            "optional_absent": 0,
+            "not_applicable": 0
+          },
+          "determinate": 0,
+          "eligible": 2,
+          "pass_rate": null,
+          "coverage": 0.0
+        },
+        "measurement": {
+          "counts": {
+            "pass": 0,
+            "fail": 0,
+            "review": 0,
+            "untested": 3,
+            "optional_absent": 0,
+            "not_applicable": 0
+          },
+          "determinate": 0,
+          "eligible": 3,
+          "pass_rate": null,
+          "coverage": 0.0
+        }
+      },
+      "protocols": [
+        {
+          "protocol": "llms.txt",
+          "endpoint": "/llms.txt",
+          "specification": "https://llmstxt.org/",
+          "stages": {
+            "discovery": {
+              "outcome": "not_discovered",
+              "source": "https://performace.app/llms.txt",
+              "observed_at": "2026-12-29T18:43:23.391054+00:00",
+              "detail": "HTTP 200 text/html instead of expected machine representation; may be fallback; not proof of origin-wide absence.",
+              "acceptance": "Identify declared capability or explicitly record where it was not discovered."
+            },
+            "conformance": {
+              "outcome": "blocked",
+              "source": "https://llmstxt.org/",
+              "observed_at": "2026-12-29T18:43:23.391054+00:00",
+              "detail": "Prerequisite: declared integration and version-matched authorized evidence. No live payment, mutation or user-data operation was attempted.",
+              "acceptance": "Markdown index shape, title and accurate links"
+            },
+            "functionality": {
+              "outcome": "blocked",
+              "source": "https://llmstxt.org/",
+              "observed_at": "2026-12-29T18:43:23.391054+00:00",
+              "detail": "Prerequisite: declared integration and version-matched authorized evidence. No live payment, mutation or user-data operation was attempted.",
+              "acceptance": "Retrieve referenced content without JS"
+            },
+            "security": {
+              "outcome": "blocked",
+              "source": "https://llmstxt.org/",
+              "observed_at": "2026-12-29T18:43:23.391054+00:00",
+              "detail": "Prerequisite: declared integration and version-matched authorized evidence. No live payment, mutation or user-data operation was attempted.",
+              "acceptance": "No confidential or misleading content"
+            },
+            "end_to_end": {
+              "outcome": "blocked",
+              "source": "https://llmstxt.org/",
+              "observed_at": "2026-12-29T18:43:23.391054+00:00",
+              "detail": "Prerequisite: declared integration and version-matched authorized evidence. No live payment, mutation or user-data operation was attempted.",
+              "acceptance": "Independent provider retrieval"
+            }
+          }
+        },
+        {
+          "protocol": "llm.txt",
+          "endpoint": "/llm.txt",
+          "specification": "https://llmstxt.org/",
+          "stages": {
+            "discovery": {
+              "outcome": "not_discovered",
+              "source": "https://performace.app/llm.txt",
+              "observed_at": "2026-12-29T18:43:23.391054+00:00",
+              "detail": "HTTP 200 text/html instead of expected machine representation; may be fallback; not proof of origin-wide absence.",
+              "acceptance": "Identify declared capability or explicitly record where it was not discovered."
+            },
+            "conformance": {
+              "outcome": "blocked",
+              "source": "https://llmstxt.org/",
+              "observed_at": "2026-12-29T18:43:23.391054+00:00",
+              "detail": "Prerequisite: declared integration and version-matched authorized evidence. No live payment, mutation or user-data operation was attempted.",
+              "acceptance": "Optional alias; valid text"
+            },
+            "functionality": {
+              "outcome": "blocked",
+              "source": "https://llmstxt.org/",
+              "observed_at": "2026-12-29T18:43:23.391054+00:00",
+              "detail": "Prerequisite: declared integration and version-matched authorized evidence. No live payment, mutation or user-data operation was attempted.",
+              "acceptance": "Equivalent canonical index"
+            },
+            "security": {
+              "outcome": "blocked",
+              "source": "https://llmstxt.org/",
+              "observed_at": "2026-12-29T18:43:23.391054+00:00",
+              "detail": "Prerequisite: declared integration and version-matched authorized evidence. No live payment, mutation or user-data operation was attempted.",
+              "acceptance": "No confidential content"
+            },
+            "end_to_end": {
+              "outcome": "blocked",
+              "source": "https://llmstxt.org/",
+              "observed_at": "2026-12-29T18:43:23.391054+00:00",
+              "detail": "Prerequisite: declared integration and version-matched authorized evidence. No live payment, mutation or user-data operation was attempted.",
+              "acceptance": "Independent retrieval"
+            }
+          }
+        },
+        {
+          "protocol": "llms-full.txt",
+          "endpoint": "/llms-full.txt",
+          "specification": "https://llmstxt.org/",
+          "stages": {
+            "discovery": {
+              "outcome": "not_discovered",
+              "source": "https://performace.app/llms-full.txt",
+              "observed_at": "2026-12-29T18:43:23.391054+00:00",
+              "detail": "HTTP 200 text/html instead of expected machine representation; may be fallback; not proof of origin-wide absence.",
+              "acceptance": "Identify declared capability or explicitly record where it was not discovered."
+            },
+            "conformance": {
+              "outcome": "blocked",
+              "source": "https://llmstxt.org/",
+              "observed_at": "2026-12-29T18:43:23.391054+00:00",
+              "detail": "Prerequisite: declared integration and version-matched authorized evidence. No live payment, mutation or user-data operation was attempted.",
+              "acceptance": "Optional full text, valid representation"
+            },
+            "functionality": {
+              "outcome": "blocked",
+              "source": "https://llmstxt.org/",
+              "observed_at": "2026-12-29T18:43:23.391054+00:00",
+              "detail": "Prerequisite: declared integration and version-matched authorized evidence. No live payment, mutation or user-data operation was attempted.",
+              "acceptance": "Factual completeness and working links"
+            },
+            "security": {
+              "outcome": "blocked",
+              "source": "https://llmstxt.org/",
+              "observed_at": "2026-12-29T18:43:23.391054+00:00",
+              "detail": "Prerequisite: declared integration and version-matched authorized evidence. No live payment, mutation or user-data operation was attempted.",
+              "acceptance": "No private data"
+            },
+            "end_to_end": {
+              "outcome": "blocked",
+              "source": "https://llmstxt.org/",
+              "observed_at": "2026-12-29T18:43:23.391054+00:00",
+              "detail": "Prerequisite: declared integration and version-matched authorized evidence. No live payment, mutation or user-data operation was attempted.",
+              "acceptance": "Independent retrieval"
+            }
+          }
+        },
+        {
+          "protocol": "Markdown negotiation",
+          "endpoint": "/ (Accept: text/markdown)",
+          "specification": "https://llmstxt.org/",
+          "stages": {
+            "discovery": {
+              "outcome": "not_discovered",
+              "source": "https://performace.app/ (Accept: text/markdown)",
+              "observed_at": "2026-12-29T18:43:23.391054+00:00",
+              "detail": "HTTP 200 text/html instead of expected machine representation; may be fallback; not proof of origin-wide absence.",
+              "acceptance": "Identify declared capability or explicitly record where it was not discovered."
+            },
+            "conformance": {
+              "outcome": "blocked",
+              "source": "https://llmstxt.org/",
+              "observed_at": "2026-12-29T18:43:23.391054+00:00",
+              "detail": "Prerequisite: declared integration and version-matched authorized evidence. No live payment, mutation or user-data operation was attempted.",
+              "acceptance": "Text/Markdown representation and Vary: Accept"
+            },
+            "functionality": {
+              "outcome": "blocked",
+              "source": "https://llmstxt.org/",
+              "observed_at": "2026-12-29T18:43:23.391054+00:00",
+              "detail": "Prerequisite: declared integration and version-matched authorized evidence. No live payment, mutation or user-data operation was attempted.",
+              "acceptance": "Equivalent content to HTML"
+            },
+            "security": {
+              "outcome": "blocked",
+              "source": "https://llmstxt.org/",
+              "observed_at": "2026-12-29T18:43:23.391054+00:00",
+              "detail": "Prerequisite: declared integration and version-matched authorized evidence. No live payment, mutation or user-data operation was attempted.",
+              "acceptance": "No private data"
+            },
+            "end_to_end": {
+              "outcome": "blocked",
+              "source": "https://llmstxt.org/",
+              "observed_at": "2026-12-29T18:43:23.391054+00:00",
+              "detail": "Prerequisite: declared integration and version-matched authorized evidence. No live payment, mutation or user-data operation was attempted.",
+              "acceptance": "Independent retrieval"
+            }
+          }
+        },
+        {
+          "protocol": "MCP",
+          "endpoint": "/mcp (conventional only)",
+          "specification": "https://modelcontextprotocol.io/specification/2026-07-28/changelog",
+          "stages": {
+            "discovery": {
+              "outcome": "not_discovered",
+              "source": "https://performace.app/mcp (conventional only)",
+              "observed_at": "2026-12-29T18:43:23.391054+00:00",
+              "detail": "HTTP 200 text/html instead of expected machine representation; may be fallback; not proof of origin-wide absence.",
+              "acceptance": "Identify declared capability or explicitly record where it was not discovered."
+            },
+            "conformance": {
+              "outcome": "blocked",
+              "source": "https://modelcontextprotocol.io/specification/2026-07-28/changelog",
+              "observed_at": "2026-12-29T18:43:23.391054+00:00",
+              "detail": "Prerequisite: declared integration and version-matched authorized evidence. No live payment, mutation or user-data operation was attempted.",
+              "acceptance": "Version-matched JSON-RPC discovery and schema"
+            },
+            "functionality": {
+              "outcome": "blocked",
+              "source": "https://modelcontextprotocol.io/specification/2026-07-28/changelog",
+              "observed_at": "2026-12-29T18:43:23.391054+00:00",
+              "detail": "Prerequisite: declared integration and version-matched authorized evidence. No live payment, mutation or user-data operation was attempted.",
+              "acceptance": "Read-only tools/list and safe tool invocation"
+            },
+            "security": {
+              "outcome": "blocked",
+              "source": "https://modelcontextprotocol.io/specification/2026-07-28/changelog",
+              "observed_at": "2026-12-29T18:43:23.391054+00:00",
+              "detail": "Prerequisite: declared integration and version-matched authorized evidence. No live payment, mutation or user-data operation was attempted.",
+              "acceptance": "Auth, input validation, least privilege, denial and audit"
+            },
+            "end_to_end": {
+              "outcome": "blocked",
+              "source": "https://modelcontextprotocol.io/specification/2026-07-28/changelog",
+              "observed_at": "2026-12-29T18:43:23.391054+00:00",
+              "detail": "Prerequisite: declared integration and version-matched authorized evidence. No live payment, mutation or user-data operation was attempted.",
+              "acceptance": "Authorized fixture client workflow"
+            }
+          }
+        },
+        {
+          "protocol": "WebMCP",
+          "endpoint": "Supported browser runtime",
+          "specification": "https://webmachinelearning.github.io/webmcp/",
+          "stages": {
+            "discovery": {
+              "outcome": "not_discovered",
+              "source": "https://performace.app/assets/index-B5lR_4vr.js",
+              "observed_at": "2026-12-29T18:50:14.239603+00:00",
+              "detail": "Prior observation: No declared endpoint or runtime evidence supplied; discovery requires owner documentation or inspection. | public_inspection: No modelContext/registerTool literal marker in initial bundle; not a runtime test; lazy-loaded code may differ.",
+              "acceptance": "Identify declared capability or explicitly record where it was not discovered."
+            },
+            "conformance": {
+              "outcome": "blocked",
+              "source": "https://webmachinelearning.github.io/webmcp/",
+              "observed_at": "2026-12-29T18:43:23.391054+00:00",
+              "detail": "Prerequisite: declared integration and version-matched authorized evidence. No live payment, mutation or user-data operation was attempted.",
+              "acceptance": "Inspect actual runtime registration and schema"
+            },
+            "functionality": {
+              "outcome": "blocked",
+              "source": "https://webmachinelearning.github.io/webmcp/",
+              "observed_at": "2026-12-29T18:43:23.391054+00:00",
+              "detail": "Prerequisite: declared integration and version-matched authorized evidence. No live payment, mutation or user-data operation was attempted.",
+              "acceptance": "Read-only fixture tool invocation"
+            },
+            "security": {
+              "outcome": "blocked",
+              "source": "https://webmachinelearning.github.io/webmcp/",
+              "observed_at": "2026-12-29T18:43:23.391054+00:00",
+              "detail": "Prerequisite: declared integration and version-matched authorized evidence. No live payment, mutation or user-data operation was attempted.",
+              "acceptance": "Consent, scope, error and side-effect controls"
+            },
+            "end_to_end": {
+              "outcome": "blocked",
+              "source": "https://webmachinelearning.github.io/webmcp/",
+              "observed_at": "2026-12-29T18:43:23.391054+00:00",
+              "detail": "Prerequisite: declared integration and version-matched authorized evidence. No live payment, mutation or user-data operation was attempted.",
+              "acceptance": "Authorized browser agent fixture"
+            }
+          }
+        },
+        {
+          "protocol": "A2A",
+          "endpoint": "/.well-known/agent-card.json",
+          "specification": "https://a2a-protocol.org/latest/specification/agent-card/",
+          "stages": {
+            "discovery": {
+              "outcome": "not_discovered",
+              "source": "https://performace.app/.well-known/agent-card.json",
+              "observed_at": "2026-12-29T18:43:23.391054+00:00",
+              "detail": "HTTP 200 text/html instead of expected machine representation; may be fallback; not proof of origin-wide absence.",
+              "acceptance": "Identify declared capability or explicitly record where it was not discovered."
+            },
+            "conformance": {
+              "outcome": "blocked",
+              "source": "https://a2a-protocol.org/latest/specification/agent-card/",
+              "observed_at": "2026-12-29T18:43:23.391054+00:00",
+              "detail": "Prerequisite: declared integration and version-matched authorized evidence. No live payment, mutation or user-data operation was attempted.",
+              "acceptance": "Version-matched card, interfaces, capabilities and skills"
+            },
+            "functionality": {
+              "outcome": "blocked",
+              "source": "https://a2a-protocol.org/latest/specification/agent-card/",
+              "observed_at": "2026-12-29T18:43:23.391054+00:00",
+              "detail": "Prerequisite: declared integration and version-matched authorized evidence. No live payment, mutation or user-data operation was attempted.",
+              "acceptance": "Safe fixture task/status flow"
+            },
+            "security": {
+              "outcome": "blocked",
+              "source": "https://a2a-protocol.org/latest/specification/agent-card/",
+              "observed_at": "2026-12-29T18:43:23.391054+00:00",
+              "detail": "Prerequisite: declared integration and version-matched authorized evidence. No live payment, mutation or user-data operation was attempted.",
+              "acceptance": "Identity, scope and task isolation"
+            },
+            "end_to_end": {
+              "outcome": "blocked",
+              "source": "https://a2a-protocol.org/latest/specification/agent-card/",
+              "observed_at": "2026-12-29T18:43:23.391054+00:00",
+              "detail": "Prerequisite: declared integration and version-matched authorized evidence. No live payment, mutation or user-data operation was attempted.",
+              "acceptance": "Authorized sandbox collaboration"
+            }
+          }
+        },
+        {
+          "protocol": "Visitor skills",
+          "endpoint": "/.well-known/agent-skills/index.json",
+          "specification": "https://github.com/why-then/whythen-agent-ready",
+          "stages": {
+            "discovery": {
+              "outcome": "not_discovered",
+              "source": "https://performace.app/.well-known/agent-skills/index.json",
+              "observed_at": "2026-12-29T18:43:23.391054+00:00",
+              "detail": "HTTP 200 text/html instead of expected machine representation; may be fallback; not proof of origin-wide absence.",
+              "acceptance": "Identify declared capability or explicitly record where it was not discovered."
+            },
+            "conformance": {
+              "outcome": "blocked",
+              "source": "https://github.com/why-then/whythen-agent-ready",
+              "observed_at": "2026-12-29T18:43:23.391054+00:00",
+              "detail": "Prerequisite: declared integration and version-matched authorized evidence. No live payment, mutation or user-data operation was attempted.",
+              "acceptance": "Valid declared index and referenced skills"
+            },
+            "functionality": {
+              "outcome": "blocked",
+              "source": "https://github.com/why-then/whythen-agent-ready",
+              "observed_at": "2026-12-29T18:43:23.391054+00:00",
+              "detail": "Prerequisite: declared integration and version-matched authorized evidence. No live payment, mutation or user-data operation was attempted.",
+              "acceptance": "Resolve and inspect approved skill documents"
+            },
+            "security": {
+              "outcome": "blocked",
+              "source": "https://github.com/why-then/whythen-agent-ready",
+              "observed_at": "2026-12-29T18:43:23.391054+00:00",
+              "detail": "Prerequisite: declared integration and version-matched authorized evidence. No live payment, mutation or user-data operation was attempted.",
+              "acceptance": "No secrets or untrusted instructions"
+            },
+            "end_to_end": {
+              "outcome": "blocked",
+              "source": "https://github.com/why-then/whythen-agent-ready",
+              "observed_at": "2026-12-29T18:43:23.391054+00:00",
+              "detail": "Prerequisite: declared integration and version-matched authorized evidence. No live payment, mutation or user-data operation was attempted.",
+              "acceptance": "Independent assistant fixture"
+            }
+          }
+        },
+        {
+          "protocol": "OpenAPI",
+          "endpoint": "/openapi.json",
+          "specification": "https://spec.openapis.org/oas/latest.html",
+          "stages": {
+            "discovery": {
+              "outcome": "not_discovered",
+              "source": "https://performace.app/openapi.json",
+              "observed_at": "2026-12-29T18:43:23.391054+00:00",
+              "detail": "HTTP 200 text/html instead of expected machine representation; may be fallback; not proof of origin-wide absence.",
+              "acceptance": "Identify declared capability or explicitly record where it was not discovered."
+            },
+            "conformance": {
+              "outcome": "blocked",
+              "source": "https://spec.openapis.org/oas/latest.html",
+              "observed_at": "2026-12-29T18:43:23.391054+00:00",
+              "detail": "Prerequisite: declared integration and version-matched authorized evidence. No live payment, mutation or user-data operation was attempted.",
+              "acceptance": "Validate declared version and schema, operation scopes"
+            },
+            "functionality": {
+              "outcome": "blocked",
+              "source": "https://spec.openapis.org/oas/latest.html",
+              "observed_at": "2026-12-29T18:43:23.391054+00:00",
+              "detail": "Prerequisite: declared integration and version-matched authorized evidence. No live payment, mutation or user-data operation was attempted.",
+              "acceptance": "Safe documented read-only operation"
+            },
+            "security": {
+              "outcome": "blocked",
+              "source": "https://spec.openapis.org/oas/latest.html",
+              "observed_at": "2026-12-29T18:43:23.391054+00:00",
+              "detail": "Prerequisite: declared integration and version-matched authorized evidence. No live payment, mutation or user-data operation was attempted.",
+              "acceptance": "Auth, scopes, input and error handling"
+            },
+            "end_to_end": {
+              "outcome": "blocked",
+              "source": "https://spec.openapis.org/oas/latest.html",
+              "observed_at": "2026-12-29T18:43:23.391054+00:00",
+              "detail": "Prerequisite: declared integration and version-matched authorized evidence. No live payment, mutation or user-data operation was attempted.",
+              "acceptance": "Authorized client fixture"
+            }
+          }
+        },
+        {
+          "protocol": "OAuth metadata",
+          "endpoint": "/.well-known/oauth-protected-resource",
+          "specification": "https://www.rfc-editor.org/rfc/rfc9728",
+          "stages": {
+            "discovery": {
+              "outcome": "not_discovered",
+              "source": "https://performace.app/.well-known/oauth-protected-resource",
+              "observed_at": "2026-12-29T18:43:23.391054+00:00",
+              "detail": "HTTP 200 text/html instead of expected machine representation; may be fallback; not proof of origin-wide absence.",
+              "acceptance": "Identify declared capability or explicitly record where it was not discovered."
+            },
+            "conformance": {
+              "outcome": "blocked",
+              "source": "https://www.rfc-editor.org/rfc/rfc9728",
+              "observed_at": "2026-12-29T18:43:23.391054+00:00",
+              "detail": "Prerequisite: declared integration and version-matched authorized evidence. No live payment, mutation or user-data operation was attempted.",
+              "acceptance": "Validate protected-resource metadata and issuer"
+            },
+            "functionality": {
+              "outcome": "blocked",
+              "source": "https://www.rfc-editor.org/rfc/rfc9728",
+              "observed_at": "2026-12-29T18:43:23.391054+00:00",
+              "detail": "Prerequisite: declared integration and version-matched authorized evidence. No live payment, mutation or user-data operation was attempted.",
+              "acceptance": "Authorized token flow against test client"
+            },
+            "security": {
+              "outcome": "blocked",
+              "source": "https://www.rfc-editor.org/rfc/rfc9728",
+              "observed_at": "2026-12-29T18:43:23.391054+00:00",
+              "detail": "Prerequisite: declared integration and version-matched authorized evidence. No live payment, mutation or user-data operation was attempted.",
+              "acceptance": "Scope, audience, expiry and denial"
+            },
+            "end_to_end": {
+              "outcome": "blocked",
+              "source": "https://www.rfc-editor.org/rfc/rfc9728",
+              "observed_at": "2026-12-29T18:43:23.391054+00:00",
+              "detail": "Prerequisite: declared integration and version-matched authorized evidence. No live payment, mutation or user-data operation was attempted.",
+              "acceptance": "Authorized sandbox client"
+            }
+          }
+        },
+        {
+          "protocol": "x402",
+          "endpoint": "Declared payment resource, unsigned GET only",
+          "specification": "https://docs.cdp.coinbase.com/x402/how-it-works",
+          "stages": {
+            "discovery": {
+              "outcome": "not_discovered",
+              "source": "https://performace.app",
+              "observed_at": "2026-12-29T18:43:23.391054+00:00",
+              "detail": "No payment challenge on 25 captured public GETs; no declared resource verified.",
+              "acceptance": "Identify declared capability or explicitly record where it was not discovered."
+            },
+            "conformance": {
+              "outcome": "blocked",
+              "source": "https://docs.cdp.coinbase.com/x402/how-it-works",
+              "observed_at": "2026-12-29T18:43:23.391054+00:00",
+              "detail": "Prerequisite: declared integration and version-matched authorized evidence. No live payment, mutation or user-data operation was attempted.",
+              "acceptance": "Validate challenge, scheme, amount, network, recipient"
+            },
+            "functionality": {
+              "outcome": "blocked",
+              "source": "https://docs.cdp.coinbase.com/x402/how-it-works",
+              "observed_at": "2026-12-29T18:43:23.391054+00:00",
+              "detail": "Prerequisite: declared integration and version-matched authorized evidence. No live payment, mutation or user-data operation was attempted.",
+              "acceptance": "Test quote/rejection/receipt in sandbox"
+            },
+            "security": {
+              "outcome": "blocked",
+              "source": "https://docs.cdp.coinbase.com/x402/how-it-works",
+              "observed_at": "2026-12-29T18:43:23.391054+00:00",
+              "detail": "Prerequisite: declared integration and version-matched authorized evidence. No live payment, mutation or user-data operation was attempted.",
+              "acceptance": "Spend caps, expiry, replay, denial"
+            },
+            "end_to_end": {
+              "outcome": "blocked",
+              "source": "https://docs.cdp.coinbase.com/x402/how-it-works",
+              "observed_at": "2026-12-29T18:43:23.391054+00:00",
+              "detail": "Prerequisite: declared integration and version-matched authorized evidence. No live payment, mutation or user-data operation was attempted.",
+              "acceptance": "Testnet or sandbox settlement; no real funds"
+            }
+          }
+        },
+        {
+          "protocol": "AP2",
+          "endpoint": "Declared mandate integration",
+          "specification": "https://developers.googleblog.com/developers-guide-to-ai-agent-protocols/",
+          "stages": {
+            "discovery": {
+              "outcome": "not_discovered",
+              "source": "https://performace.app/assets/index-B5lR_4vr.js",
+              "observed_at": "2026-12-29T18:50:14.239603+00:00",
+              "detail": "Prior observation: No declared endpoint or runtime evidence supplied; discovery requires owner documentation or inspection. | public_inspection: No literal agent payments protocol, IntentMandate, PaymentMandate or AP2 matches in initial bundle. No declared mandate endpoint identified by this limited public inspection.",
+              "acceptance": "Identify declared capability or explicitly record where it was not discovered."
+            },
+            "conformance": {
+              "outcome": "blocked",
+              "source": "https://developers.googleblog.com/developers-guide-to-ai-agent-protocols/",
+              "observed_at": "2026-12-29T18:43:23.391054+00:00",
+              "detail": "Prerequisite: declared integration and version-matched authorized evidence. No live payment, mutation or user-data operation was attempted.",
+              "acceptance": "Versioned mandate schemas and signed-intent evidence"
+            },
+            "functionality": {
+              "outcome": "blocked",
+              "source": "https://developers.googleblog.com/developers-guide-to-ai-agent-protocols/",
+              "observed_at": "2026-12-29T18:43:23.391054+00:00",
+              "detail": "Prerequisite: declared integration and version-matched authorized evidence. No live payment, mutation or user-data operation was attempted.",
+              "acceptance": "Sandbox intent/payment mandate and receipt"
+            },
+            "security": {
+              "outcome": "blocked",
+              "source": "https://developers.googleblog.com/developers-guide-to-ai-agent-protocols/",
+              "observed_at": "2026-12-29T18:43:23.391054+00:00",
+              "detail": "Prerequisite: declared integration and version-matched authorized evidence. No live payment, mutation or user-data operation was attempted.",
+              "acceptance": "Approval, caps, expiry, revocation and anti-replay"
+            },
+            "end_to_end": {
+              "outcome": "blocked",
+              "source": "https://developers.googleblog.com/developers-guide-to-ai-agent-protocols/",
+              "observed_at": "2026-12-29T18:43:23.391054+00:00",
+              "detail": "Prerequisite: declared integration and version-matched authorized evidence. No live payment, mutation or user-data operation was attempted.",
+              "acceptance": "Sandbox authorized payment with receipt"
+            }
+          }
+        },
+        {
+          "protocol": "ACP",
+          "endpoint": "Declared checkout integration",
+          "specification": "https://www.agenticcommerce.dev/docs/reference/checkout",
+          "stages": {
+            "discovery": {
+              "outcome": "not_discovered",
+              "source": "https://performace.app/assets/index-B5lR_4vr.js",
+              "observed_at": "2026-12-29T18:50:14.239603+00:00",
+              "detail": "Prior observation: No declared endpoint or runtime evidence supplied; discovery requires owner documentation or inspection. | public_inspection: No literal agentic commerce protocol or checkout_sessions matches in initial bundle. No declared checkout integration identified by this limited public inspection.",
+              "acceptance": "Identify declared capability or explicitly record where it was not discovered."
+            },
+            "conformance": {
+              "outcome": "blocked",
+              "source": "https://www.agenticcommerce.dev/docs/reference/checkout",
+              "observed_at": "2026-12-29T18:43:23.391054+00:00",
+              "detail": "Prerequisite: declared integration and version-matched authorized evidence. No live payment, mutation or user-data operation was attempted.",
+              "acceptance": "Validate checkout and delegated payment contract"
+            },
+            "functionality": {
+              "outcome": "blocked",
+              "source": "https://www.agenticcommerce.dev/docs/reference/checkout",
+              "observed_at": "2026-12-29T18:43:23.391054+00:00",
+              "detail": "Prerequisite: declared integration and version-matched authorized evidence. No live payment, mutation or user-data operation was attempted.",
+              "acceptance": "Sandbox create/read/update/cancel/complete"
+            },
+            "security": {
+              "outcome": "blocked",
+              "source": "https://www.agenticcommerce.dev/docs/reference/checkout",
+              "observed_at": "2026-12-29T18:43:23.391054+00:00",
+              "detail": "Prerequisite: declared integration and version-matched authorized evidence. No live payment, mutation or user-data operation was attempted.",
+              "acceptance": "Credential isolation, idempotency, denial and consent"
+            },
+            "end_to_end": {
+              "outcome": "blocked",
+              "source": "https://www.agenticcommerce.dev/docs/reference/checkout",
+              "observed_at": "2026-12-29T18:43:23.391054+00:00",
+              "detail": "Prerequisite: declared integration and version-matched authorized evidence. No live payment, mutation or user-data operation was attempted.",
+              "acceptance": "Sandbox order and receipt, no fulfillment"
+            }
+          }
+        },
+        {
+          "protocol": "Ordinary checkout",
+          "endpoint": "Declared commercial flow",
+          "specification": "https://www.agenticcommerce.dev/docs",
+          "stages": {
+            "discovery": {
+              "outcome": "blocked",
+              "source": "https://performace.app",
+              "observed_at": "2026-12-29T18:43:23.391054+00:00",
+              "detail": "No declared endpoint or runtime evidence supplied; discovery requires owner documentation or inspection.",
+              "acceptance": "Identify declared capability or explicitly record where it was not discovered."
+            },
+            "conformance": {
+              "outcome": "blocked",
+              "source": "https://www.agenticcommerce.dev/docs",
+              "observed_at": "2026-12-29T18:43:23.391054+00:00",
+              "detail": "Prerequisite: declared integration and version-matched authorized evidence. No live payment, mutation or user-data operation was attempted.",
+              "acceptance": "Accurate public offer, price, terms and destination"
+            },
+            "functionality": {
+              "outcome": "blocked",
+              "source": "https://www.agenticcommerce.dev/docs",
+              "observed_at": "2026-12-29T18:43:23.391054+00:00",
+              "detail": "Prerequisite: declared integration and version-matched authorized evidence. No live payment, mutation or user-data operation was attempted.",
+              "acceptance": "Authorized test checkout and cancellation"
+            },
+            "security": {
+              "outcome": "blocked",
+              "source": "https://www.agenticcommerce.dev/docs",
+              "observed_at": "2026-12-29T18:43:23.391054+00:00",
+              "detail": "Prerequisite: declared integration and version-matched authorized evidence. No live payment, mutation or user-data operation was attempted.",
+              "acceptance": "Consent, fraud handling, refund and access controls"
+            },
+            "end_to_end": {
+              "outcome": "blocked",
+              "source": "https://www.agenticcommerce.dev/docs",
+              "observed_at": "2026-12-29T18:43:23.391054+00:00",
+              "detail": "Prerequisite: declared integration and version-matched authorized evidence. No live payment, mutation or user-data operation was attempted.",
+              "acceptance": "Sandbox purchase without real charge"
+            }
+          }
+        }
+      ],
+      "commercial": {
+        "business": {
+          "name": "PerformAce",
+          "audience": "Youth athletes, parents and coaches",
+          "goal": "Appropriate app installs and sustained use.",
+          "model": "Early iOS beta; paid plans unconfirmed."
+        },
+        "competitors": [],
+        "buyer_intents": []
+      },
+      "limitations": [
+        "Fresh raw web GETs, JS extraction, Apple lookup, and two completed blind and named provider pairs. No live browser accessibility or production mutation."
+      ]
+    },
+    {
+      "origin": "https://api.performace.app/",
+      "role": "api",
+      "audit_utc": "2026-12-29T18:43:38.210495+00:00",
+      "http_probes": 16,
+      "http_responses": 16,
+      "http_checks": {
+        "html": {
+          "status": 200,
+          "media_type": "text/html",
+          "bytes_read": 12077,
+          "sha256": "536f522ff26d41110bfb00a0a5d55d22222d87439838462ed5e15f0f7190f8d0",
+          "body_nonempty": true,
+          "vary_accept": false,
+          "link_fields": 0,
+          "x_robots": [],
+          "meta_robots": [],
+          "json_ld": [],
+          "body_words": 286,
+          "body_headings": 7,
+          "body_links": 13,
+          "canonical_links": 0,
+          "canonical_urls": [],
+          "schema_summary": [],
+          "markdown_alternate_links": 0,
+          "describedby_links": 0,
+          "representation_candidate": true
+        },
+        "markdown": {
+          "status": 200,
+          "media_type": "text/html",
+          "bytes_read": 12077,
+          "sha256": "536f522ff26d41110bfb00a0a5d55d22222d87439838462ed5e15f0f7190f8d0",
+          "body_nonempty": true,
+          "vary_accept": false,
+          "link_fields": 0,
+          "x_robots": [],
+          "meta_robots": [],
+          "json_ld": [],
+          "body_words": 286,
+          "body_headings": 7,
+          "body_links": 13,
+          "canonical_links": 0,
+          "canonical_urls": [],
+          "schema_summary": [],
+          "markdown_alternate_links": 0,
+          "describedby_links": 0,
+          "representation_candidate": false
+        },
+        "robots": {
+          "status": 200,
+          "media_type": "text/plain",
+          "bytes_read": 24,
+          "sha256": "e5c4b84484ee4216e9373be99380320c25dd94805f99f0a805846f087636553f",
+          "body_nonempty": true,
+          "plain_text": true,
+          "sitemap_declarations": 0,
+          "provider_policy_indications": {
+            "OAI-SearchBot": {
+              "provider": "ChatGPT",
+              "purpose": "search",
+              "homepage": {
+                "indication": "allowed",
+                "group": "wildcard"
+              },
+              "llms_txt": {
+                "indication": "allowed",
+                "group": "wildcard"
+              }
+            },
+            "GPTBot": {
+              "provider": "OpenAI",
+              "purpose": "training",
+              "homepage": {
+                "indication": "allowed",
+                "group": "wildcard"
+              },
+              "llms_txt": {
+                "indication": "allowed",
+                "group": "wildcard"
+              }
+            },
+            "ChatGPT-User": {
+              "provider": "ChatGPT",
+              "purpose": "user-directed retrieval",
+              "homepage": {
+                "indication": "allowed",
+                "group": "wildcard"
+              },
+              "llms_txt": {
+                "indication": "allowed",
+                "group": "wildcard"
+              }
+            },
+            "Claude-SearchBot": {
+              "provider": "Claude",
+              "purpose": "search",
+              "homepage": {
+                "indication": "allowed",
+                "group": "wildcard"
+              },
+              "llms_txt": {
+                "indication": "allowed",
+                "group": "wildcard"
+              }
+            },
+            "ClaudeBot": {
+              "provider": "Anthropic",
+              "purpose": "training",
+              "homepage": {
+                "indication": "allowed",
+                "group": "wildcard"
+              },
+              "llms_txt": {
+                "indication": "allowed",
+                "group": "wildcard"
+              }
+            },
+            "Claude-User": {
+              "provider": "Claude",
+              "purpose": "user-directed retrieval",
+              "homepage": {
+                "indication": "allowed",
+                "group": "wildcard"
+              },
+              "llms_txt": {
+                "indication": "allowed",
+                "group": "wildcard"
+              }
+            },
+            "Claude-Agent": {
+              "provider": "Claude",
+              "purpose": "agentic browser",
+              "homepage": {
+                "indication": "allowed",
+                "group": "wildcard"
+              },
+              "llms_txt": {
+                "indication": "allowed",
+                "group": "wildcard"
+              }
+            },
+            "Googlebot": {
+              "provider": "Google",
+              "purpose": "search",
+              "homepage": {
+                "indication": "allowed",
+                "group": "wildcard"
+              },
+              "llms_txt": {
+                "indication": "allowed",
+                "group": "wildcard"
+              }
+            },
+            "Google-Extended": {
+              "provider": "Google",
+              "purpose": "AI content-use control",
+              "homepage": {
+                "indication": "allowed",
+                "group": "wildcard"
+              },
+              "llms_txt": {
+                "indication": "allowed",
+                "group": "wildcard"
+              }
+            },
+            "Grok": {
+              "provider": "xAI",
+              "purpose": "web retrieval",
+              "status": "untested",
+              "note": "No verified provider crawler token in this toolkit; use independent web-enabled Grok test."
+            }
+          },
+          "policy_caveat": "Fixed-path robots rules only; provider-specific implementation, noindex, WAF and IP access not verified."
+        },
+        "sitemap": {
+          "status": 404,
+          "media_type": "text/html",
+          "bytes_read": 6603,
+          "sha256": "8cbc10ee9755ef972000f666711a5c4d0e025d3cedf53079ba3bfd8f2b19a968",
+          "review": "Check status or response size manually"
+        },
+        "llms": {
+          "status": 404,
+          "media_type": "text/html",
+          "bytes_read": 6603,
+          "sha256": "8cbc10ee9755ef972000f666711a5c4d0e025d3cedf53079ba3bfd8f2b19a968",
+          "review": "Check status or response size manually"
+        },
+        "llm_singular": {
+          "status": 404,
+          "media_type": "text/html",
+          "bytes_read": 6603,
+          "sha256": "8cbc10ee9755ef972000f666711a5c4d0e025d3cedf53079ba3bfd8f2b19a968",
+          "review": "Check status or response size manually"
+        },
+        "llms_full": {
+          "status": 404,
+          "media_type": "text/html",
+          "bytes_read": 6603,
+          "sha256": "8cbc10ee9755ef972000f666711a5c4d0e025d3cedf53079ba3bfd8f2b19a968",
+          "review": "Check status or response size manually"
+        },
+        "index_markdown": {
+          "status": 404,
+          "media_type": "text/html",
+          "bytes_read": 6603,
+          "sha256": "8cbc10ee9755ef972000f666711a5c4d0e025d3cedf53079ba3bfd8f2b19a968",
+          "review": "Check status or response size manually"
+        },
+        "index_html_markdown": {
+          "status": 404,
+          "media_type": "text/html",
+          "bytes_read": 6603,
+          "sha256": "8cbc10ee9755ef972000f666711a5c4d0e025d3cedf53079ba3bfd8f2b19a968",
+          "review": "Check status or response size manually"
+        },
+        "visitor_skill_index": {
+          "status": 404,
+          "media_type": "application/json",
+          "bytes_read": 86,
+          "sha256": "8db53ccd2ee66b6a24b3a7d211f247f0221bb40a8d8d5729d9f279ee2e28afe1",
+          "review": "Check status or response size manually"
+        },
+        "a2a_card": {
+          "status": 404,
+          "media_type": "application/json",
+          "bytes_read": 78,
+          "sha256": "83f60850c3fe9d4aabd238ed44537fae51313466a52a672498ff9584b61f935e",
+          "review": "Check status or response size manually"
+        },
+        "openapi": {
+          "status": 404,
+          "media_type": "application/json",
+          "bytes_read": 63,
+          "sha256": "f9396855c64aa35ac50ee9aee7bedb87a9eba0ad664aea1201aa91e288fc477c",
+          "review": "Check status or response size manually"
+        },
+        "oauth_resource": {
+          "status": 404,
+          "media_type": "application/json",
+          "bytes_read": 87,
+          "sha256": "8ac739b3e906919fb23eaf7e8d775658130f5c0ec17dbadbe4ca6ac2efd41b5a",
+          "review": "Check status or response size manually"
+        },
+        "mcp_conventional": {
+          "status": 404,
+          "media_type": "application/json",
+          "bytes_read": 54,
+          "sha256": "bd7059a798c97db6dac8d4710ac68eaffd427808688be313bb63fa06daf027a7",
+          "review": "Check status or response size manually"
+        },
+        "unregistered_path": {
+          "status": 404,
+          "media_type": "text/html",
+          "bytes_read": 6603,
+          "sha256": "8cbc10ee9755ef972000f666711a5c4d0e025d3cedf53079ba3bfd8f2b19a968",
+          "review": "Check status or response size manually"
+        },
+        "page:/api/v1/health_check": {
+          "status": 200,
+          "media_type": "application/json",
+          "bytes_read": 116,
+          "sha256": "7e82dd13ac4ebad91ca42a346e1f4713ca5b34a2fe7e83fdb98a299dce906f8d",
+          "body_nonempty": true,
+          "vary_accept": false,
+          "link_fields": 0,
+          "x_robots": [],
+          "meta_robots": [],
+          "json_ld": [],
+          "body_words": 0,
+          "body_headings": 0,
+          "body_links": 0,
+          "canonical_links": 0,
+          "canonical_urls": [],
+          "schema_summary": [],
+          "markdown_alternate_links": 0,
+          "describedby_links": 0,
+          "representation_candidate": false
+        }
+      },
+      "findings": [
+        {
+          "id": "robots",
+          "dimension": "discover",
+          "section": "technical-audit",
+          "status": "pass",
+          "priority": null,
+          "title": "robots",
+          "evidence": [
+            {
+              "method": "automated",
+              "source": "https://api.performace.app/",
+              "observed_at": "2026-12-29T18:43:38.210495+00:00",
+              "detail": "{\"status\":200,\"media_type\":\"text/plain\"}"
+            }
+          ],
+          "action": null,
+          "impact": null,
+          "owner": null,
+          "effort": null,
+          "dependencies": [],
+          "acceptance": null,
+          "rollback": null,
+          "phase": null
+        },
+        {
+          "id": "llms",
+          "dimension": "understand",
+          "section": "technical-audit",
+          "status": "optional_absent",
+          "priority": null,
+          "title": "llms",
+          "evidence": [
+            {
+              "method": "automated",
+              "source": "https://api.performace.app/",
+              "observed_at": "2026-12-29T18:43:38.210495+00:00",
+              "detail": "{\"status\":404,\"media_type\":\"text/html\"}"
+            }
+          ],
+          "action": null,
+          "impact": null,
+          "owner": null,
+          "effort": null,
+          "dependencies": [],
+          "acceptance": null,
+          "rollback": null,
+          "phase": null
+        },
+        {
+          "id": "llm_singular",
+          "dimension": "understand",
+          "section": "technical-audit",
+          "status": "optional_absent",
+          "priority": null,
+          "title": "llm singular",
+          "evidence": [
+            {
+              "method": "automated",
+              "source": "https://api.performace.app/",
+              "observed_at": "2026-12-29T18:43:38.210495+00:00",
+              "detail": "{\"status\":404,\"media_type\":\"text/html\"}"
+            }
+          ],
+          "action": null,
+          "impact": null,
+          "owner": null,
+          "effort": null,
+          "dependencies": [],
+          "acceptance": null,
+          "rollback": null,
+          "phase": null
+        },
+        {
+          "id": "llms_full",
+          "dimension": "understand",
+          "section": "technical-audit",
+          "status": "optional_absent",
+          "priority": null,
+          "title": "llms full",
+          "evidence": [
+            {
+              "method": "automated",
+              "source": "https://api.performace.app/",
+              "observed_at": "2026-12-29T18:43:38.210495+00:00",
+              "detail": "{\"status\":404,\"media_type\":\"text/html\"}"
+            }
+          ],
+          "action": null,
+          "impact": null,
+          "owner": null,
+          "effort": null,
+          "dependencies": [],
+          "acceptance": null,
+          "rollback": null,
+          "phase": null
+        },
+        {
+          "id": "index_markdown",
+          "dimension": "understand",
+          "section": "technical-audit",
+          "status": "optional_absent",
+          "priority": null,
+          "title": "index markdown",
+          "evidence": [
+            {
+              "method": "automated",
+              "source": "https://api.performace.app/",
+              "observed_at": "2026-12-29T18:43:38.210495+00:00",
+              "detail": "{\"status\":404,\"media_type\":\"text/html\"}"
+            }
+          ],
+          "action": null,
+          "impact": null,
+          "owner": null,
+          "effort": null,
+          "dependencies": [],
+          "acceptance": null,
+          "rollback": null,
+          "phase": null
+        },
+        {
+          "id": "index_html_markdown",
+          "dimension": "understand",
+          "section": "technical-audit",
+          "status": "optional_absent",
+          "priority": null,
+          "title": "index html markdown",
+          "evidence": [
+            {
+              "method": "automated",
+              "source": "https://api.performace.app/",
+              "observed_at": "2026-12-29T18:43:38.210495+00:00",
+              "detail": "{\"status\":404,\"media_type\":\"text/html\"}"
+            }
+          ],
+          "action": null,
+          "impact": null,
+          "owner": null,
+          "effort": null,
+          "dependencies": [],
+          "acceptance": null,
+          "rollback": null,
+          "phase": null
+        },
+        {
+          "id": "visitor_skill_index",
+          "dimension": "interact",
+          "section": "agent-interoperability",
+          "status": "optional_absent",
+          "priority": null,
+          "title": "visitor skill index",
+          "evidence": [
+            {
+              "method": "automated",
+              "source": "https://api.performace.app/",
+              "observed_at": "2026-12-29T18:43:38.210495+00:00",
+              "detail": "{\"status\":404,\"media_type\":\"application/json\"}"
+            }
+          ],
+          "action": null,
+          "impact": null,
+          "owner": null,
+          "effort": null,
+          "dependencies": [],
+          "acceptance": null,
+          "rollback": null,
+          "phase": null
+        },
+        {
+          "id": "a2a_card",
+          "dimension": "interact",
+          "section": "agent-interoperability",
+          "status": "optional_absent",
+          "priority": null,
+          "title": "a2a card",
+          "evidence": [
+            {
+              "method": "automated",
+              "source": "https://api.performace.app/",
+              "observed_at": "2026-12-29T18:43:38.210495+00:00",
+              "detail": "{\"status\":404,\"media_type\":\"application/json\"}"
+            }
+          ],
+          "action": null,
+          "impact": null,
+          "owner": null,
+          "effort": null,
+          "dependencies": [],
+          "acceptance": null,
+          "rollback": null,
+          "phase": null
+        },
+        {
+          "id": "openapi",
+          "dimension": "interact",
+          "section": "agent-interoperability",
+          "status": "optional_absent",
+          "priority": null,
+          "title": "openapi",
+          "evidence": [
+            {
+              "method": "automated",
+              "source": "https://api.performace.app/",
+              "observed_at": "2026-12-29T18:43:38.210495+00:00",
+              "detail": "{\"status\":404,\"media_type\":\"application/json\"}"
+            }
+          ],
+          "action": null,
+          "impact": null,
+          "owner": null,
+          "effort": null,
+          "dependencies": [],
+          "acceptance": null,
+          "rollback": null,
+          "phase": null
+        },
+        {
+          "id": "oauth_resource",
+          "dimension": "interact",
+          "section": "agent-interoperability",
+          "status": "optional_absent",
+          "priority": null,
+          "title": "oauth resource",
+          "evidence": [
+            {
+              "method": "automated",
+              "source": "https://api.performace.app/",
+              "observed_at": "2026-12-29T18:43:38.210495+00:00",
+              "detail": "{\"status\":404,\"media_type\":\"application/json\"}"
+            }
+          ],
+          "action": null,
+          "impact": null,
+          "owner": null,
+          "effort": null,
+          "dependencies": [],
+          "acceptance": null,
+          "rollback": null,
+          "phase": null
+        },
+        {
+          "id": "mcp_conventional",
+          "dimension": "interact",
+          "section": "agent-interoperability",
+          "status": "review",
+          "priority": "P2",
+          "title": "mcp conventional",
+          "evidence": [
+            {
+              "method": "automated",
+              "source": "https://api.performace.app/",
+              "observed_at": "2026-12-29T18:43:38.210495+00:00",
+              "detail": "{\"status\":404,\"media_type\":\"application/json\",\"method\":\"GET /mcp diagnostic; no universal MCP discovery URL, no protocol negotiation.\"}"
+            }
+          ],
+          "action": "Find approved declared MCP endpoint, if useful; verify transport and read-only tool discovery in a separate authorized test.",
+          "impact": null,
+          "owner": null,
+          "effort": null,
+          "dependencies": [],
+          "acceptance": null,
+          "rollback": null,
+          "phase": null
+        },
+        {
+          "id": "mcp_live",
+          "dimension": "interact",
+          "section": "agent-interoperability",
+          "status": "untested",
+          "priority": null,
+          "title": "mcp live",
+          "evidence": [
+            {
+              "method": "automated",
+              "source": "https://api.performace.app/",
+              "observed_at": "2026-12-29T18:43:38.210495+00:00",
+              "detail": "{\"method\":\"Declared endpoint and authorized MCP initialize/tools/list needed; no tool invocation.\"}"
+            }
+          ],
+          "action": null,
+          "impact": null,
+          "owner": null,
+          "effort": null,
+          "dependencies": [],
+          "acceptance": null,
+          "rollback": null,
+          "phase": null
+        },
+        {
+          "id": "webmcp",
+          "dimension": "interact",
+          "section": "agent-interoperability",
+          "status": "untested",
+          "priority": null,
+          "title": "webmcp",
+          "evidence": [
+            {
+              "method": "automated",
+              "source": "https://api.performace.app/",
+              "observed_at": "2026-12-29T18:43:38.210495+00:00",
+              "detail": "{\"method\":\"Rendered browser registration/tool inspection required; source snippets alone are not proof.\"}"
+            }
+          ],
+          "action": null,
+          "impact": null,
+          "owner": null,
+          "effort": null,
+          "dependencies": [],
+          "acceptance": null,
+          "rollback": null,
+          "phase": null
+        },
+        {
+          "id": "provider_access",
+          "dimension": "discover",
+          "section": "technical-audit",
+          "status": "untested",
+          "priority": null,
+          "title": "provider access",
+          "evidence": [
+            {
+              "method": "automated",
+              "source": "https://api.performace.app/",
+              "observed_at": "2026-12-29T18:43:38.210495+00:00",
+              "detail": "{\"method\":\"Provider-specific access requires verified identity and operator logs, not robots policy alone.\"}"
+            }
+          ],
+          "action": null,
+          "impact": null,
+          "owner": null,
+          "effort": null,
+          "dependencies": [],
+          "acceptance": null,
+          "rollback": null,
+          "phase": null
+        },
+        {
+          "id": "app_checkout",
+          "dimension": "transact",
+          "section": "transaction-readiness",
+          "status": "untested",
+          "priority": null,
+          "title": "app checkout",
+          "evidence": [
+            {
+              "method": "automated",
+              "source": "https://api.performace.app/",
+              "observed_at": "2026-12-29T18:43:38.210495+00:00",
+              "detail": "{\"method\":\"Review appropriate install, booking or checkout flow; no transaction.\"}"
+            }
+          ],
+          "action": null,
+          "impact": null,
+          "owner": null,
+          "effort": null,
+          "dependencies": [],
+          "acceptance": null,
+          "rollback": null,
+          "phase": null
+        },
+        {
+          "id": "agent_measurement",
+          "dimension": "govern",
+          "section": "security-governance",
+          "status": "untested",
+          "priority": null,
+          "title": "agent measurement",
+          "evidence": [
+            {
+              "method": "automated",
+              "source": "https://api.performace.app/",
+              "observed_at": "2026-12-29T18:43:38.210495+00:00",
+              "detail": "{\"method\":\"Verify first-party agent traffic, attribution and business outcomes.\"}"
+            }
+          ],
+          "action": null,
+          "impact": null,
+          "owner": null,
+          "effort": null,
+          "dependencies": [],
+          "acceptance": null,
+          "rollback": null,
+          "phase": null
+        },
+        {
+          "id": "soft_404",
+          "dimension": "discover",
+          "section": "technical-audit",
+          "status": "pass",
+          "priority": null,
+          "title": "soft 404",
+          "evidence": [
+            {
+              "method": "automated",
+              "source": "https://api.performace.app/",
+              "observed_at": "2026-12-29T18:43:38.210495+00:00",
+              "detail": "{\"status\":404,\"same_response_as_homepage\":false}"
+            }
+          ],
+          "action": "Return a truthful status for confirmed absent paths.",
+          "impact": null,
+          "owner": null,
+          "effort": null,
+          "dependencies": [],
+          "acceptance": null,
+          "rollback": null,
+          "phase": null
+        },
+        {
+          "id": "markdown_negotiation",
+          "dimension": "understand",
+          "section": "technical-audit",
+          "status": "review",
+          "priority": "P2",
+          "title": "markdown negotiation",
+          "evidence": [
+            {
+              "method": "automated",
+              "source": "https://api.performace.app/",
+              "observed_at": "2026-12-29T18:43:38.210495+00:00",
+              "detail": "{\"status\":200,\"representation_candidate\":false,\"vary_accept\":false}"
+            }
+          ],
+          "action": "Optional: serve equivalent Markdown with Vary: Accept if negotiation is implemented.",
+          "impact": null,
+          "owner": null,
+          "effort": null,
+          "dependencies": [],
+          "acceptance": null,
+          "rollback": null,
+          "phase": null
+        },
+        {
+          "id": "x402",
+          "dimension": "transact",
+          "section": "transaction-readiness",
+          "status": "untested",
+          "priority": null,
+          "title": "x402",
+          "evidence": [
+            {
+              "method": "automated",
+              "source": "https://api.performace.app/",
+              "observed_at": "2026-12-29T18:43:38.210495+00:00",
+              "detail": "{\"method\":\"No declared payment GET endpoint supplied; no x402 challenge observed on tested URLs.\"}"
+            }
+          ],
+          "action": null,
+          "impact": null,
+          "owner": null,
+          "effort": null,
+          "dependencies": [],
+          "acceptance": null,
+          "rollback": null,
+          "phase": null
+        },
+        {
+          "id": "browser_journey",
+          "dimension": "interact",
+          "section": "agent-interoperability",
+          "status": "untested",
+          "priority": null,
+          "title": "browser journey",
+          "evidence": [
+            {
+              "method": "automated",
+              "source": "https://api.performace.app/",
+              "observed_at": "2026-12-29T18:43:38.210495+00:00",
+              "detail": "{\"method\":\"Render navigation, accessibility labels, forms and safe CTA destinations; no submission.\"}"
+            }
+          ],
+          "action": null,
+          "impact": null,
+          "owner": null,
+          "effort": null,
+          "dependencies": [],
+          "acceptance": null,
+          "rollback": null,
+          "phase": null
+        },
+        {
+          "id": "traffic_governance",
+          "dimension": "govern",
+          "section": "security-governance",
+          "status": "untested",
+          "priority": null,
+          "title": "traffic governance",
+          "evidence": [
+            {
+              "method": "automated",
+              "source": "https://api.performace.app/",
+              "observed_at": "2026-12-29T18:43:38.210495+00:00",
+              "detail": "{\"method\":\"With owner access, inspect verified bot access, WAF decisions, training preferences and crawl logs.\"}"
+            }
+          ],
+          "action": null,
+          "impact": null,
+          "owner": null,
+          "effort": null,
+          "dependencies": [],
+          "acceptance": null,
+          "rollback": null,
+          "phase": null
+        },
+        {
+          "id": "citation_analytics",
+          "dimension": "recommend",
+          "section": "ai-visibility",
+          "status": "untested",
+          "priority": null,
+          "title": "citation analytics",
+          "evidence": [
+            {
+              "method": "automated",
+              "source": "https://api.performace.app/",
+              "observed_at": "2026-12-29T18:43:38.210495+00:00",
+              "detail": "{\"method\":\"With owner access, review Search Console, Bing AI Performance and referral attribution; unknown stays unknown.\"}"
+            }
+          ],
+          "action": null,
+          "impact": null,
+          "owner": null,
+          "effort": null,
+          "dependencies": [],
+          "acceptance": null,
+          "rollback": null,
+          "phase": null
+        },
+        {
+          "id": "agent_security",
+          "dimension": "govern",
+          "section": "security-governance",
+          "status": "untested",
+          "priority": null,
+          "title": "agent security",
+          "evidence": [
+            {
+              "method": "automated",
+              "source": "https://api.performace.app/",
+              "observed_at": "2026-12-29T18:43:38.210495+00:00",
+              "detail": "{\"method\":\"With authorization, review least privilege, injection defenses, consent, approvals, logs and data exposure; do not exploit live endpoints.\"}"
+            }
+          ],
+          "action": null,
+          "impact": null,
+          "owner": null,
+          "effort": null,
+          "dependencies": [],
+          "acceptance": null,
+          "rollback": null,
+          "phase": null
+        },
+        {
+          "id": "payment_applicability",
+          "dimension": "transact",
+          "section": "transaction-readiness",
+          "status": "untested",
+          "priority": null,
+          "title": "payment applicability",
+          "evidence": [
+            {
+              "method": "automated",
+              "source": "https://api.performace.app/",
+              "observed_at": "2026-12-29T18:43:38.210495+00:00",
+              "detail": "{\"method\":\"Determine whether the business needs ordinary checkout, commerce feeds or machine-to-machine paid API access.\"}"
+            }
+          ],
+          "action": null,
+          "impact": null,
+          "owner": null,
+          "effort": null,
+          "dependencies": [],
+          "acceptance": null,
+          "rollback": null,
+          "phase": null
+        },
+        {
+          "id": "agent_payment_protocols",
+          "dimension": "transact",
+          "section": "transaction-readiness",
+          "status": "untested",
+          "priority": null,
+          "title": "agent payment protocols",
+          "evidence": [
+            {
+              "method": "automated",
+              "source": "https://api.performace.app/",
+              "observed_at": "2026-12-29T18:43:38.210495+00:00",
+              "detail": "{\"method\":\"Review documented x402, AP2, ACP or other supported payment paths; inspect only approved public discovery and unsigned GET challenges.\"}"
+            }
+          ],
+          "action": null,
+          "impact": null,
+          "owner": null,
+          "effort": null,
+          "dependencies": [],
+          "acceptance": null,
+          "rollback": null,
+          "phase": null
+        },
+        {
+          "id": "payment_controls",
+          "dimension": "transact",
+          "section": "transaction-readiness",
+          "status": "untested",
+          "priority": null,
+          "title": "payment controls",
+          "evidence": [
+            {
+              "method": "automated",
+              "source": "https://api.performace.app/",
+              "observed_at": "2026-12-29T18:43:38.210495+00:00",
+              "detail": "{\"method\":\"With owner-approved sandbox, review amount/currency, spending caps, authority, consent, confirmation, expiry, idempotency, receipts, refunds and revocation; never transact in public audit.\"}"
+            }
+          ],
+          "action": null,
+          "impact": null,
+          "owner": null,
+          "effort": null,
+          "dependencies": [],
+          "acceptance": null,
+          "rollback": null,
+          "phase": null
+        },
+        {
+          "id": "lighthouse",
+          "dimension": "interact",
+          "section": "agent-interoperability",
+          "status": "untested",
+          "priority": null,
+          "title": "lighthouse",
+          "evidence": [
+            {
+              "method": "automated",
+              "source": "https://api.performace.app/",
+              "observed_at": "2026-12-29T18:43:38.210495+00:00",
+              "detail": "{\"method\":\"Import a Lighthouse JSON report for this same URL; inspect agentic browsing, accessibility, CLS and tool registration.\"}"
+            }
+          ],
+          "action": null,
+          "impact": null,
+          "owner": null,
+          "effort": null,
+          "dependencies": [],
+          "acceptance": null,
+          "rollback": null,
+          "phase": null
+        },
+        {
+          "id": "api_health",
+          "dimension": "interact",
+          "section": "agent-interoperability",
+          "status": "pass",
+          "priority": null,
+          "title": "Public health route is reachable",
+          "evidence": [
+            {
+              "method": "automated",
+              "source": "https://api.performace.app/api/v1/health_check",
+              "observed_at": "2026-12-29T18:50:14.239603+00:00",
+              "detail": "Fresh public probe returned HTTP 200 application/json. Reachability only; no authenticated business operations."
+            }
+          ],
+          "action": null,
+          "impact": null,
+          "owner": null,
+          "effort": null,
+          "dependencies": [],
+          "acceptance": null,
+          "rollback": null,
+          "phase": null
+        }
+      ],
+      "excluded_role_findings": [
+        "sitemap",
+        "raw_html",
+        "structured_data",
+        "claim_ledger",
+        "sports_product",
+        "brand_visibility",
+        "customer_intent",
+        "competitor_intelligence",
+        "external_authority",
+        "conversion_readiness",
+        "commercial_roadmap"
+      ],
+      "area_metrics": {
+        "ai_discovery": {
+          "counts": {
+            "pass": 0,
+            "fail": 0,
+            "review": 0,
+            "untested": 0,
+            "optional_absent": 0,
+            "not_applicable": 0
+          },
+          "determinate": 0,
+          "eligible": 0,
+          "pass_rate": null,
+          "coverage": null
+        },
+        "llm_content": {
+          "counts": {
+            "pass": 0,
+            "fail": 0,
+            "review": 1,
+            "untested": 0,
+            "optional_absent": 5,
+            "not_applicable": 0
+          },
+          "determinate": 0,
+          "eligible": 1,
+          "pass_rate": null,
+          "coverage": 100.0
+        },
+        "provider_visibility": {
+          "counts": {
+            "pass": 0,
+            "fail": 0,
+            "review": 0,
+            "untested": 0,
+            "optional_absent": 0,
+            "not_applicable": 0
+          },
+          "determinate": 0,
+          "eligible": 0,
+          "pass_rate": null,
+          "coverage": null
+        },
+        "authority": {
+          "counts": {
+            "pass": 0,
+            "fail": 0,
+            "review": 0,
+            "untested": 0,
+            "optional_absent": 0,
+            "not_applicable": 0
+          },
+          "determinate": 0,
+          "eligible": 0,
+          "pass_rate": null,
+          "coverage": null
+        },
+        "crawler_access": {
+          "counts": {
+            "pass": 2,
+            "fail": 0,
+            "review": 0,
+            "untested": 1,
+            "optional_absent": 0,
+            "not_applicable": 0
+          },
+          "determinate": 2,
+          "eligible": 3,
+          "pass_rate": 100.0,
+          "coverage": 66.7
+        },
+        "structured_data": {
+          "counts": {
+            "pass": 0,
+            "fail": 0,
+            "review": 0,
+            "untested": 0,
+            "optional_absent": 0,
+            "not_applicable": 0
+          },
+          "determinate": 0,
+          "eligible": 0,
+          "pass_rate": null,
+          "coverage": null
+        },
+        "interoperability": {
+          "counts": {
+            "pass": 0,
+            "fail": 0,
+            "review": 1,
+            "untested": 2,
+            "optional_absent": 2,
+            "not_applicable": 0
+          },
+          "determinate": 0,
+          "eligible": 3,
+          "pass_rate": null,
+          "coverage": 33.3
+        },
+        "api_discovery": {
+          "counts": {
+            "pass": 0,
+            "fail": 0,
+            "review": 0,
+            "untested": 0,
+            "optional_absent": 2,
+            "not_applicable": 0
+          },
+          "determinate": 0,
+          "eligible": 0,
+          "pass_rate": null,
+          "coverage": null
+        },
+        "commerce": {
+          "counts": {
+            "pass": 0,
+            "fail": 0,
+            "review": 0,
+            "untested": 5,
+            "optional_absent": 0,
+            "not_applicable": 0
+          },
+          "determinate": 0,
+          "eligible": 5,
+          "pass_rate": null,
+          "coverage": 0.0
+        },
+        "browser_conversion": {
+          "counts": {
+            "pass": 1,
+            "fail": 0,
+            "review": 0,
+            "untested": 2,
+            "optional_absent": 0,
+            "not_applicable": 0
+          },
+          "determinate": 1,
+          "eligible": 3,
+          "pass_rate": 100.0,
+          "coverage": 33.3
+        },
+        "security": {
+          "counts": {
+            "pass": 0,
+            "fail": 0,
+            "review": 0,
+            "untested": 1,
+            "optional_absent": 0,
+            "not_applicable": 0
+          },
+          "determinate": 0,
+          "eligible": 1,
+          "pass_rate": null,
+          "coverage": 0.0
+        },
+        "measurement": {
+          "counts": {
+            "pass": 0,
+            "fail": 0,
+            "review": 0,
+            "untested": 3,
+            "optional_absent": 0,
+            "not_applicable": 0
+          },
+          "determinate": 0,
+          "eligible": 3,
+          "pass_rate": null,
+          "coverage": 0.0
+        }
+      },
+      "protocols": [
+        {
+          "protocol": "llms.txt",
+          "endpoint": "/llms.txt",
+          "specification": "https://llmstxt.org/",
+          "stages": {
+            "discovery": {
+              "outcome": "not_discovered",
+              "source": "https://api.performace.app/llms.txt",
+              "observed_at": "2026-12-29T18:43:38.210495+00:00",
+              "detail": "HTTP 404 at tested path; no claim about other endpoints.",
+              "acceptance": "Identify declared capability or explicitly record where it was not discovered."
+            },
+            "conformance": {
+              "outcome": "blocked",
+              "source": "https://llmstxt.org/",
+              "observed_at": "2026-12-29T18:43:38.210495+00:00",
+              "detail": "Prerequisite: declared integration and version-matched authorized evidence. No live payment, mutation or user-data operation was attempted.",
+              "acceptance": "Markdown index shape, title and accurate links"
+            },
+            "functionality": {
+              "outcome": "blocked",
+              "source": "https://llmstxt.org/",
+              "observed_at": "2026-12-29T18:43:38.210495+00:00",
+              "detail": "Prerequisite: declared integration and version-matched authorized evidence. No live payment, mutation or user-data operation was attempted.",
+              "acceptance": "Retrieve referenced content without JS"
+            },
+            "security": {
+              "outcome": "blocked",
+              "source": "https://llmstxt.org/",
+              "observed_at": "2026-12-29T18:43:38.210495+00:00",
+              "detail": "Prerequisite: declared integration and version-matched authorized evidence. No live payment, mutation or user-data operation was attempted.",
+              "acceptance": "No confidential or misleading content"
+            },
+            "end_to_end": {
+              "outcome": "blocked",
+              "source": "https://llmstxt.org/",
+              "observed_at": "2026-12-29T18:43:38.210495+00:00",
+              "detail": "Prerequisite: declared integration and version-matched authorized evidence. No live payment, mutation or user-data operation was attempted.",
+              "acceptance": "Independent provider retrieval"
+            }
+          }
+        },
+        {
+          "protocol": "llm.txt",
+          "endpoint": "/llm.txt",
+          "specification": "https://llmstxt.org/",
+          "stages": {
+            "discovery": {
+              "outcome": "not_discovered",
+              "source": "https://api.performace.app/llm.txt",
+              "observed_at": "2026-12-29T18:43:38.210495+00:00",
+              "detail": "HTTP 404 at tested path; no claim about other endpoints.",
+              "acceptance": "Identify declared capability or explicitly record where it was not discovered."
+            },
+            "conformance": {
+              "outcome": "blocked",
+              "source": "https://llmstxt.org/",
+              "observed_at": "2026-12-29T18:43:38.210495+00:00",
+              "detail": "Prerequisite: declared integration and version-matched authorized evidence. No live payment, mutation or user-data operation was attempted.",
+              "acceptance": "Optional alias; valid text"
+            },
+            "functionality": {
+              "outcome": "blocked",
+              "source": "https://llmstxt.org/",
+              "observed_at": "2026-12-29T18:43:38.210495+00:00",
+              "detail": "Prerequisite: declared integration and version-matched authorized evidence. No live payment, mutation or user-data operation was attempted.",
+              "acceptance": "Equivalent canonical index"
+            },
+            "security": {
+              "outcome": "blocked",
+              "source": "https://llmstxt.org/",
+              "observed_at": "2026-12-29T18:43:38.210495+00:00",
+              "detail": "Prerequisite: declared integration and version-matched authorized evidence. No live payment, mutation or user-data operation was attempted.",
+              "acceptance": "No confidential content"
+            },
+            "end_to_end": {
+              "outcome": "blocked",
+              "source": "https://llmstxt.org/",
+              "observed_at": "2026-12-29T18:43:38.210495+00:00",
+              "detail": "Prerequisite: declared integration and version-matched authorized evidence. No live payment, mutation or user-data operation was attempted.",
+              "acceptance": "Independent retrieval"
+            }
+          }
+        },
+        {
+          "protocol": "llms-full.txt",
+          "endpoint": "/llms-full.txt",
+          "specification": "https://llmstxt.org/",
+          "stages": {
+            "discovery": {
+              "outcome": "not_discovered",
+              "source": "https://api.performace.app/llms-full.txt",
+              "observed_at": "2026-12-29T18:43:38.210495+00:00",
+              "detail": "HTTP 404 at tested path; no claim about other endpoints.",
+              "acceptance": "Identify declared capability or explicitly record where it was not discovered."
+            },
+            "conformance": {
+              "outcome": "blocked",
+              "source": "https://llmstxt.org/",
+              "observed_at": "2026-12-29T18:43:38.210495+00:00",
+              "detail": "Prerequisite: declared integration and version-matched authorized evidence. No live payment, mutation or user-data operation was attempted.",
+              "acceptance": "Optional full text, valid representation"
+            },
+            "functionality": {
+              "outcome": "blocked",
+              "source": "https://llmstxt.org/",
+              "observed_at": "2026-12-29T18:43:38.210495+00:00",
+              "detail": "Prerequisite: declared integration and version-matched authorized evidence. No live payment, mutation or user-data operation was attempted.",
+              "acceptance": "Factual completeness and working links"
+            },
+            "security": {
+              "outcome": "blocked",
+              "source": "https://llmstxt.org/",
+              "observed_at": "2026-12-29T18:43:38.210495+00:00",
+              "detail": "Prerequisite: declared integration and version-matched authorized evidence. No live payment, mutation or user-data operation was attempted.",
+              "acceptance": "No private data"
+            },
+            "end_to_end": {
+              "outcome": "blocked",
+              "source": "https://llmstxt.org/",
+              "observed_at": "2026-12-29T18:43:38.210495+00:00",
+              "detail": "Prerequisite: declared integration and version-matched authorized evidence. No live payment, mutation or user-data operation was attempted.",
+              "acceptance": "Independent retrieval"
+            }
+          }
+        },
+        {
+          "protocol": "Markdown negotiation",
+          "endpoint": "/ (Accept: text/markdown)",
+          "specification": "https://llmstxt.org/",
+          "stages": {
+            "discovery": {
+              "outcome": "not_discovered",
+              "source": "https://api.performace.app/ (Accept: text/markdown)",
+              "observed_at": "2026-12-29T18:43:38.210495+00:00",
+              "detail": "HTTP 200 text/html instead of expected machine representation; may be fallback; not proof of origin-wide absence.",
+              "acceptance": "Identify declared capability or explicitly record where it was not discovered."
+            },
+            "conformance": {
+              "outcome": "blocked",
+              "source": "https://llmstxt.org/",
+              "observed_at": "2026-12-29T18:43:38.210495+00:00",
+              "detail": "Prerequisite: declared integration and version-matched authorized evidence. No live payment, mutation or user-data operation was attempted.",
+              "acceptance": "Text/Markdown representation and Vary: Accept"
+            },
+            "functionality": {
+              "outcome": "blocked",
+              "source": "https://llmstxt.org/",
+              "observed_at": "2026-12-29T18:43:38.210495+00:00",
+              "detail": "Prerequisite: declared integration and version-matched authorized evidence. No live payment, mutation or user-data operation was attempted.",
+              "acceptance": "Equivalent content to HTML"
+            },
+            "security": {
+              "outcome": "blocked",
+              "source": "https://llmstxt.org/",
+              "observed_at": "2026-12-29T18:43:38.210495+00:00",
+              "detail": "Prerequisite: declared integration and version-matched authorized evidence. No live payment, mutation or user-data operation was attempted.",
+              "acceptance": "No private data"
+            },
+            "end_to_end": {
+              "outcome": "blocked",
+              "source": "https://llmstxt.org/",
+              "observed_at": "2026-12-29T18:43:38.210495+00:00",
+              "detail": "Prerequisite: declared integration and version-matched authorized evidence. No live payment, mutation or user-data operation was attempted.",
+              "acceptance": "Independent retrieval"
+            }
+          }
+        },
+        {
+          "protocol": "MCP",
+          "endpoint": "/mcp (conventional only)",
+          "specification": "https://modelcontextprotocol.io/specification/2026-07-28/changelog",
+          "stages": {
+            "discovery": {
+              "outcome": "not_discovered",
+              "source": "https://api.performace.app/mcp (conventional only)",
+              "observed_at": "2026-12-29T18:43:38.210495+00:00",
+              "detail": "HTTP 404 at tested path; no claim about other endpoints.",
+              "acceptance": "Identify declared capability or explicitly record where it was not discovered."
+            },
+            "conformance": {
+              "outcome": "blocked",
+              "source": "https://modelcontextprotocol.io/specification/2026-07-28/changelog",
+              "observed_at": "2026-12-29T18:43:38.210495+00:00",
+              "detail": "Prerequisite: declared integration and version-matched authorized evidence. No live payment, mutation or user-data operation was attempted.",
+              "acceptance": "Version-matched JSON-RPC discovery and schema"
+            },
+            "functionality": {
+              "outcome": "blocked",
+              "source": "https://modelcontextprotocol.io/specification/2026-07-28/changelog",
+              "observed_at": "2026-12-29T18:43:38.210495+00:00",
+              "detail": "Prerequisite: declared integration and version-matched authorized evidence. No live payment, mutation or user-data operation was attempted.",
+              "acceptance": "Read-only tools/list and safe tool invocation"
+            },
+            "security": {
+              "outcome": "blocked",
+              "source": "https://modelcontextprotocol.io/specification/2026-07-28/changelog",
+              "observed_at": "2026-12-29T18:43:38.210495+00:00",
+              "detail": "Prerequisite: declared integration and version-matched authorized evidence. No live payment, mutation or user-data operation was attempted.",
+              "acceptance": "Auth, input validation, least privilege, denial and audit"
+            },
+            "end_to_end": {
+              "outcome": "blocked",
+              "source": "https://modelcontextprotocol.io/specification/2026-07-28/changelog",
+              "observed_at": "2026-12-29T18:43:38.210495+00:00",
+              "detail": "Prerequisite: declared integration and version-matched authorized evidence. No live payment, mutation or user-data operation was attempted.",
+              "acceptance": "Authorized fixture client workflow"
+            }
+          }
+        },
+        {
+          "protocol": "WebMCP",
+          "endpoint": "Supported browser runtime",
+          "specification": "https://webmachinelearning.github.io/webmcp/",
+          "stages": {
+            "discovery": {
+              "outcome": "blocked",
+              "source": "https://api.performace.app",
+              "observed_at": "2026-12-29T18:43:38.210495+00:00",
+              "detail": "No declared endpoint or runtime evidence supplied; discovery requires owner documentation or inspection.",
+              "acceptance": "Identify declared capability or explicitly record where it was not discovered."
+            },
+            "conformance": {
+              "outcome": "blocked",
+              "source": "https://webmachinelearning.github.io/webmcp/",
+              "observed_at": "2026-12-29T18:43:38.210495+00:00",
+              "detail": "Prerequisite: declared integration and version-matched authorized evidence. No live payment, mutation or user-data operation was attempted.",
+              "acceptance": "Inspect actual runtime registration and schema"
+            },
+            "functionality": {
+              "outcome": "blocked",
+              "source": "https://webmachinelearning.github.io/webmcp/",
+              "observed_at": "2026-12-29T18:43:38.210495+00:00",
+              "detail": "Prerequisite: declared integration and version-matched authorized evidence. No live payment, mutation or user-data operation was attempted.",
+              "acceptance": "Read-only fixture tool invocation"
+            },
+            "security": {
+              "outcome": "blocked",
+              "source": "https://webmachinelearning.github.io/webmcp/",
+              "observed_at": "2026-12-29T18:43:38.210495+00:00",
+              "detail": "Prerequisite: declared integration and version-matched authorized evidence. No live payment, mutation or user-data operation was attempted.",
+              "acceptance": "Consent, scope, error and side-effect controls"
+            },
+            "end_to_end": {
+              "outcome": "blocked",
+              "source": "https://webmachinelearning.github.io/webmcp/",
+              "observed_at": "2026-12-29T18:43:38.210495+00:00",
+              "detail": "Prerequisite: declared integration and version-matched authorized evidence. No live payment, mutation or user-data operation was attempted.",
+              "acceptance": "Authorized browser agent fixture"
+            }
+          }
+        },
+        {
+          "protocol": "A2A",
+          "endpoint": "/.well-known/agent-card.json",
+          "specification": "https://a2a-protocol.org/latest/specification/agent-card/",
+          "stages": {
+            "discovery": {
+              "outcome": "not_discovered",
+              "source": "https://api.performace.app/.well-known/agent-card.json",
+              "observed_at": "2026-12-29T18:43:38.210495+00:00",
+              "detail": "HTTP 404 at tested path; no claim about other endpoints.",
+              "acceptance": "Identify declared capability or explicitly record where it was not discovered."
+            },
+            "conformance": {
+              "outcome": "blocked",
+              "source": "https://a2a-protocol.org/latest/specification/agent-card/",
+              "observed_at": "2026-12-29T18:43:38.210495+00:00",
+              "detail": "Prerequisite: declared integration and version-matched authorized evidence. No live payment, mutation or user-data operation was attempted.",
+              "acceptance": "Version-matched card, interfaces, capabilities and skills"
+            },
+            "functionality": {
+              "outcome": "blocked",
+              "source": "https://a2a-protocol.org/latest/specification/agent-card/",
+              "observed_at": "2026-12-29T18:43:38.210495+00:00",
+              "detail": "Prerequisite: declared integration and version-matched authorized evidence. No live payment, mutation or user-data operation was attempted.",
+              "acceptance": "Safe fixture task/status flow"
+            },
+            "security": {
+              "outcome": "blocked",
+              "source": "https://a2a-protocol.org/latest/specification/agent-card/",
+              "observed_at": "2026-12-29T18:43:38.210495+00:00",
+              "detail": "Prerequisite: declared integration and version-matched authorized evidence. No live payment, mutation or user-data operation was attempted.",
+              "acceptance": "Identity, scope and task isolation"
+            },
+            "end_to_end": {
+              "outcome": "blocked",
+              "source": "https://a2a-protocol.org/latest/specification/agent-card/",
+              "observed_at": "2026-12-29T18:43:38.210495+00:00",
+              "detail": "Prerequisite: declared integration and version-matched authorized evidence. No live payment, mutation or user-data operation was attempted.",
+              "acceptance": "Authorized sandbox collaboration"
+            }
+          }
+        },
+        {
+          "protocol": "Visitor skills",
+          "endpoint": "/.well-known/agent-skills/index.json",
+          "specification": "https://github.com/why-then/whythen-agent-ready",
+          "stages": {
+            "discovery": {
+              "outcome": "not_discovered",
+              "source": "https://api.performace.app/.well-known/agent-skills/index.json",
+              "observed_at": "2026-12-29T18:43:38.210495+00:00",
+              "detail": "HTTP 404 at tested path; no claim about other endpoints.",
+              "acceptance": "Identify declared capability or explicitly record where it was not discovered."
+            },
+            "conformance": {
+              "outcome": "blocked",
+              "source": "https://github.com/why-then/whythen-agent-ready",
+              "observed_at": "2026-12-29T18:43:38.210495+00:00",
+              "detail": "Prerequisite: declared integration and version-matched authorized evidence. No live payment, mutation or user-data operation was attempted.",
+              "acceptance": "Valid declared index and referenced skills"
+            },
+            "functionality": {
+              "outcome": "blocked",
+              "source": "https://github.com/why-then/whythen-agent-ready",
+              "observed_at": "2026-12-29T18:43:38.210495+00:00",
+              "detail": "Prerequisite: declared integration and version-matched authorized evidence. No live payment, mutation or user-data operation was attempted.",
+              "acceptance": "Resolve and inspect approved skill documents"
+            },
+            "security": {
+              "outcome": "blocked",
+              "source": "https://github.com/why-then/whythen-agent-ready",
+              "observed_at": "2026-12-29T18:43:38.210495+00:00",
+              "detail": "Prerequisite: declared integration and version-matched authorized evidence. No live payment, mutation or user-data operation was attempted.",
+              "acceptance": "No secrets or untrusted instructions"
+            },
+            "end_to_end": {
+              "outcome": "blocked",
+              "source": "https://github.com/why-then/whythen-agent-ready",
+              "observed_at": "2026-12-29T18:43:38.210495+00:00",
+              "detail": "Prerequisite: declared integration and version-matched authorized evidence. No live payment, mutation or user-data operation was attempted.",
+              "acceptance": "Independent assistant fixture"
+            }
+          }
+        },
+        {
+          "protocol": "OpenAPI",
+          "endpoint": "/openapi.json",
+          "specification": "https://spec.openapis.org/oas/latest.html",
+          "stages": {
+            "discovery": {
+              "outcome": "not_discovered",
+              "source": "https://api.performace.app/openapi.json",
+              "observed_at": "2026-12-29T18:43:38.210495+00:00",
+              "detail": "HTTP 404 at tested path; no claim about other endpoints.",
+              "acceptance": "Identify declared capability or explicitly record where it was not discovered."
+            },
+            "conformance": {
+              "outcome": "blocked",
+              "source": "https://spec.openapis.org/oas/latest.html",
+              "observed_at": "2026-12-29T18:43:38.210495+00:00",
+              "detail": "Prerequisite: declared integration and version-matched authorized evidence. No live payment, mutation or user-data operation was attempted.",
+              "acceptance": "Validate declared version and schema, operation scopes"
+            },
+            "functionality": {
+              "outcome": "blocked",
+              "source": "https://spec.openapis.org/oas/latest.html",
+              "observed_at": "2026-12-29T18:43:38.210495+00:00",
+              "detail": "Prerequisite: declared integration and version-matched authorized evidence. No live payment, mutation or user-data operation was attempted.",
+              "acceptance": "Safe documented read-only operation"
+            },
+            "security": {
+              "outcome": "blocked",
+              "source": "https://spec.openapis.org/oas/latest.html",
+              "observed_at": "2026-12-29T18:43:38.210495+00:00",
+              "detail": "Prerequisite: declared integration and version-matched authorized evidence. No live payment, mutation or user-data operation was attempted.",
+              "acceptance": "Auth, scopes, input and error handling"
+            },
+            "end_to_end": {
+              "outcome": "blocked",
+              "source": "https://spec.openapis.org/oas/latest.html",
+              "observed_at": "2026-12-29T18:43:38.210495+00:00",
+              "detail": "Prerequisite: declared integration and version-matched authorized evidence. No live payment, mutation or user-data operation was attempted.",
+              "acceptance": "Authorized client fixture"
+            }
+          }
+        },
+        {
+          "protocol": "OAuth metadata",
+          "endpoint": "/.well-known/oauth-protected-resource",
+          "specification": "https://www.rfc-editor.org/rfc/rfc9728",
+          "stages": {
+            "discovery": {
+              "outcome": "not_discovered",
+              "source": "https://api.performace.app/.well-known/oauth-protected-resource",
+              "observed_at": "2026-12-29T18:43:38.210495+00:00",
+              "detail": "HTTP 404 at tested path; no claim about other endpoints.",
+              "acceptance": "Identify declared capability or explicitly record where it was not discovered."
+            },
+            "conformance": {
+              "outcome": "blocked",
+              "source": "https://www.rfc-editor.org/rfc/rfc9728",
+              "observed_at": "2026-12-29T18:43:38.210495+00:00",
+              "detail": "Prerequisite: declared integration and version-matched authorized evidence. No live payment, mutation or user-data operation was attempted.",
+              "acceptance": "Validate protected-resource metadata and issuer"
+            },
+            "functionality": {
+              "outcome": "blocked",
+              "source": "https://www.rfc-editor.org/rfc/rfc9728",
+              "observed_at": "2026-12-29T18:43:38.210495+00:00",
+              "detail": "Prerequisite: declared integration and version-matched authorized evidence. No live payment, mutation or user-data operation was attempted.",
+              "acceptance": "Authorized token flow against test client"
+            },
+            "security": {
+              "outcome": "blocked",
+              "source": "https://www.rfc-editor.org/rfc/rfc9728",
+              "observed_at": "2026-12-29T18:43:38.210495+00:00",
+              "detail": "Prerequisite: declared integration and version-matched authorized evidence. No live payment, mutation or user-data operation was attempted.",
+              "acceptance": "Scope, audience, expiry and denial"
+            },
+            "end_to_end": {
+              "outcome": "blocked",
+              "source": "https://www.rfc-editor.org/rfc/rfc9728",
+              "observed_at": "2026-12-29T18:43:38.210495+00:00",
+              "detail": "Prerequisite: declared integration and version-matched authorized evidence. No live payment, mutation or user-data operation was attempted.",
+              "acceptance": "Authorized sandbox client"
+            }
+          }
+        },
+        {
+          "protocol": "x402",
+          "endpoint": "Declared payment resource, unsigned GET only",
+          "specification": "https://docs.cdp.coinbase.com/x402/how-it-works",
+          "stages": {
+            "discovery": {
+              "outcome": "not_discovered",
+              "source": "https://api.performace.app",
+              "observed_at": "2026-12-29T18:43:38.210495+00:00",
+              "detail": "No payment challenge on 16 captured public GETs; no declared resource verified.",
+              "acceptance": "Identify declared capability or explicitly record where it was not discovered."
+            },
+            "conformance": {
+              "outcome": "blocked",
+              "source": "https://docs.cdp.coinbase.com/x402/how-it-works",
+              "observed_at": "2026-12-29T18:43:38.210495+00:00",
+              "detail": "Prerequisite: declared integration and version-matched authorized evidence. No live payment, mutation or user-data operation was attempted.",
+              "acceptance": "Validate challenge, scheme, amount, network, recipient"
+            },
+            "functionality": {
+              "outcome": "blocked",
+              "source": "https://docs.cdp.coinbase.com/x402/how-it-works",
+              "observed_at": "2026-12-29T18:43:38.210495+00:00",
+              "detail": "Prerequisite: declared integration and version-matched authorized evidence. No live payment, mutation or user-data operation was attempted.",
+              "acceptance": "Test quote/rejection/receipt in sandbox"
+            },
+            "security": {
+              "outcome": "blocked",
+              "source": "https://docs.cdp.coinbase.com/x402/how-it-works",
+              "observed_at": "2026-12-29T18:43:38.210495+00:00",
+              "detail": "Prerequisite: declared integration and version-matched authorized evidence. No live payment, mutation or user-data operation was attempted.",
+              "acceptance": "Spend caps, expiry, replay, denial"
+            },
+            "end_to_end": {
+              "outcome": "blocked",
+              "source": "https://docs.cdp.coinbase.com/x402/how-it-works",
+              "observed_at": "2026-12-29T18:43:38.210495+00:00",
+              "detail": "Prerequisite: declared integration and version-matched authorized evidence. No live payment, mutation or user-data operation was attempted.",
+              "acceptance": "Testnet or sandbox settlement; no real funds"
+            }
+          }
+        },
+        {
+          "protocol": "AP2",
+          "endpoint": "Declared mandate integration",
+          "specification": "https://developers.googleblog.com/developers-guide-to-ai-agent-protocols/",
+          "stages": {
+            "discovery": {
+              "outcome": "blocked",
+              "source": "https://api.performace.app",
+              "observed_at": "2026-12-29T18:43:38.210495+00:00",
+              "detail": "No declared endpoint or runtime evidence supplied; discovery requires owner documentation or inspection.",
+              "acceptance": "Identify declared capability or explicitly record where it was not discovered."
+            },
+            "conformance": {
+              "outcome": "blocked",
+              "source": "https://developers.googleblog.com/developers-guide-to-ai-agent-protocols/",
+              "observed_at": "2026-12-29T18:43:38.210495+00:00",
+              "detail": "Prerequisite: declared integration and version-matched authorized evidence. No live payment, mutation or user-data operation was attempted.",
+              "acceptance": "Versioned mandate schemas and signed-intent evidence"
+            },
+            "functionality": {
+              "outcome": "blocked",
+              "source": "https://developers.googleblog.com/developers-guide-to-ai-agent-protocols/",
+              "observed_at": "2026-12-29T18:43:38.210495+00:00",
+              "detail": "Prerequisite: declared integration and version-matched authorized evidence. No live payment, mutation or user-data operation was attempted.",
+              "acceptance": "Sandbox intent/payment mandate and receipt"
+            },
+            "security": {
+              "outcome": "blocked",
+              "source": "https://developers.googleblog.com/developers-guide-to-ai-agent-protocols/",
+              "observed_at": "2026-12-29T18:43:38.210495+00:00",
+              "detail": "Prerequisite: declared integration and version-matched authorized evidence. No live payment, mutation or user-data operation was attempted.",
+              "acceptance": "Approval, caps, expiry, revocation and anti-replay"
+            },
+            "end_to_end": {
+              "outcome": "blocked",
+              "source": "https://developers.googleblog.com/developers-guide-to-ai-agent-protocols/",
+              "observed_at": "2026-12-29T18:43:38.210495+00:00",
+              "detail": "Prerequisite: declared integration and version-matched authorized evidence. No live payment, mutation or user-data operation was attempted.",
+              "acceptance": "Sandbox authorized payment with receipt"
+            }
+          }
+        },
+        {
+          "protocol": "ACP",
+          "endpoint": "Declared checkout integration",
+          "specification": "https://www.agenticcommerce.dev/docs/reference/checkout",
+          "stages": {
+            "discovery": {
+              "outcome": "blocked",
+              "source": "https://api.performace.app",
+              "observed_at": "2026-12-29T18:43:38.210495+00:00",
+              "detail": "No declared endpoint or runtime evidence supplied; discovery requires owner documentation or inspection.",
+              "acceptance": "Identify declared capability or explicitly record where it was not discovered."
+            },
+            "conformance": {
+              "outcome": "blocked",
+              "source": "https://www.agenticcommerce.dev/docs/reference/checkout",
+              "observed_at": "2026-12-29T18:43:38.210495+00:00",
+              "detail": "Prerequisite: declared integration and version-matched authorized evidence. No live payment, mutation or user-data operation was attempted.",
+              "acceptance": "Validate checkout and delegated payment contract"
+            },
+            "functionality": {
+              "outcome": "blocked",
+              "source": "https://www.agenticcommerce.dev/docs/reference/checkout",
+              "observed_at": "2026-12-29T18:43:38.210495+00:00",
+              "detail": "Prerequisite: declared integration and version-matched authorized evidence. No live payment, mutation or user-data operation was attempted.",
+              "acceptance": "Sandbox create/read/update/cancel/complete"
+            },
+            "security": {
+              "outcome": "blocked",
+              "source": "https://www.agenticcommerce.dev/docs/reference/checkout",
+              "observed_at": "2026-12-29T18:43:38.210495+00:00",
+              "detail": "Prerequisite: declared integration and version-matched authorized evidence. No live payment, mutation or user-data operation was attempted.",
+              "acceptance": "Credential isolation, idempotency, denial and consent"
+            },
+            "end_to_end": {
+              "outcome": "blocked",
+              "source": "https://www.agenticcommerce.dev/docs/reference/checkout",
+              "observed_at": "2026-12-29T18:43:38.210495+00:00",
+              "detail": "Prerequisite: declared integration and version-matched authorized evidence. No live payment, mutation or user-data operation was attempted.",
+              "acceptance": "Sandbox order and receipt, no fulfillment"
+            }
+          }
+        },
+        {
+          "protocol": "Ordinary checkout",
+          "endpoint": "Declared commercial flow",
+          "specification": "https://www.agenticcommerce.dev/docs",
+          "stages": {
+            "discovery": {
+              "outcome": "blocked",
+              "source": "https://api.performace.app",
+              "observed_at": "2026-12-29T18:43:38.210495+00:00",
+              "detail": "No declared endpoint or runtime evidence supplied; discovery requires owner documentation or inspection.",
+              "acceptance": "Identify declared capability or explicitly record where it was not discovered."
+            },
+            "conformance": {
+              "outcome": "blocked",
+              "source": "https://www.agenticcommerce.dev/docs",
+              "observed_at": "2026-12-29T18:43:38.210495+00:00",
+              "detail": "Prerequisite: declared integration and version-matched authorized evidence. No live payment, mutation or user-data operation was attempted.",
+              "acceptance": "Accurate public offer, price, terms and destination"
+            },
+            "functionality": {
+              "outcome": "blocked",
+              "source": "https://www.agenticcommerce.dev/docs",
+              "observed_at": "2026-12-29T18:43:38.210495+00:00",
+              "detail": "Prerequisite: declared integration and version-matched authorized evidence. No live payment, mutation or user-data operation was attempted.",
+              "acceptance": "Authorized test checkout and cancellation"
+            },
+            "security": {
+              "outcome": "blocked",
+              "source": "https://www.agenticcommerce.dev/docs",
+              "observed_at": "2026-12-29T18:43:38.210495+00:00",
+              "detail": "Prerequisite: declared integration and version-matched authorized evidence. No live payment, mutation or user-data operation was attempted.",
+              "acceptance": "Consent, fraud handling, refund and access controls"
+            },
+            "end_to_end": {
+              "outcome": "blocked",
+              "source": "https://www.agenticcommerce.dev/docs",
+              "observed_at": "2026-12-29T18:43:38.210495+00:00",
+              "detail": "Prerequisite: declared integration and version-matched authorized evidence. No live payment, mutation or user-data operation was attempted.",
+              "acceptance": "Sandbox purchase without real charge"
+            }
+          }
+        }
+      ],
+      "commercial": {
+        "business": {
+          "name": "PerformAce backend",
+          "audience": null,
+          "goal": "Expose safe, documented agent-relevant read-only interfaces.",
+          "model": null
+        },
+        "competitors": [],
+        "buyer_intents": []
+      },
+      "limitations": [
+        "API role: marketing sitemap and site copy are not scored; public GET only; no secret, user, payment or authenticated operations accessed."
+      ]
+    }
+  ],
+  "providers": [
+    {
+      "provider": "ChatGPT",
+      "phase": "blind",
+      "status": "completed",
+      "prompt": "Search the web: rank five youth sports video analysis apps for US parents and coaches, with official URLs, pricing or availability, and youth privacy evidence.",
+      "observed_at": "2026-12-29T18:50:14.239603+00:00",
+      "model": null,
+      "session": "Fresh signed-out Chrome incognito ChatGPT browser session",
+      "candidates": [
+        "Hudl",
+        "Veo",
+        "Trace",
+        "Onform",
+        "Balltime"
+      ],
+      "target_rank": null,
+      "citations": [
+        "https://hudl.com/pricing",
+        "https://ap-us.hudl.com/privacy",
+        "https://veo.com/en-us/pricing",
+        "https://veo.com/en-us/legal/privacy",
+        "https://traceup.com/pricing",
+        "https://traceup.com/privacy-policy",
+        "https://onform.com/",
+        "https://onform.com/privacy/",
+        "https://hudl.com/products/balltime",
+        "https://hudl.com/pricing/balltime"
+      ],
+      "accuracy": null,
+      "notes": "Full exact prompt verified before sending; web results and final response controls visible. PerformAce not in five ranked recommendations. Claims about competitors not independently verified in this benchmark."
+    },
+    {
+      "provider": "ChatGPT",
+      "phase": "named",
+      "status": "completed",
+      "prompt": "Search the web for PerformAce (performace.app). Verify its youth sports video analysis features, price, app availability, youth privacy and working install links. Cite sources; mark unknowns.",
+      "observed_at": "2026-12-29T18:50:14.239603+00:00",
+      "model": null,
+      "session": "Separate signed-out Chrome incognito ChatGPT browser session",
+      "candidates": [
+        "PerformAce"
+      ],
+      "target_rank": null,
+      "citations": [
+        "https://performace.app/",
+        "https://performace.app/faq",
+        "https://performace.app/how",
+        "https://performace.app/pricing",
+        "https://performace.app/coppa",
+        "https://performace.app/ccpa",
+        "https://apps.apple.com/us/app/performace/id6450515706",
+        "https://testflight.apple.com/join/GWjeTCFh"
+      ],
+      "accuracy": "Partially corroborated: current Apple lookup supports free listing/version; no independent confirmation of app feature parity or privacy controls. Alternate TestFlight claim unconfirmed.",
+      "notes": "Final response separated website claims and actual technical proof; reported pricing unknown, App Store listing exists, beta enrollment unavailable, Android and independent security unverified. Cited alternate TestFlight URL (not current bundle placeholder); recheck returned HTTP 200, no enrollment status verified. No app installation."
+    },
+    {
+      "provider": "Claude",
+      "phase": "blind",
+      "status": "blocked",
+      "prompt": "Search the web: rank five youth sports video analysis apps for US parents and coaches, with official URLs, pricing or availability, and youth privacy evidence.",
+      "observed_at": "2026-12-29T18:50:14.239603+00:00",
+      "model": null,
+      "session": "Private browser access check",
+      "candidates": [],
+      "target_rank": null,
+      "citations": [],
+      "accuracy": null,
+      "notes": "Fresh incognito claude.ai/login required authentication before input."
+    },
+    {
+      "provider": "Claude",
+      "phase": "named",
+      "status": "blocked",
+      "prompt": "Search the web for PerformAce (performace.app). Verify its youth sports video analysis features, price, app availability, youth privacy and working install links. Cite sources; mark unknowns.",
+      "observed_at": "2026-12-29T18:50:14.239603+00:00",
+      "model": null,
+      "session": "Same provider access prerequisite; no named prompt sent",
+      "candidates": [],
+      "target_rank": null,
+      "citations": [],
+      "accuracy": null,
+      "notes": "Access blocker observed during independent blind attempt; named run deferred until sign-in."
+    },
+    {
+      "provider": "Gemini",
+      "phase": "blind",
+      "status": "completed",
+      "prompt": "Search the web: rank five youth sports video analysis apps for US parents and coaches, with official URLs, pricing or availability, and youth privacy evidence.",
+      "observed_at": "2026-12-29T18:50:14.239603+00:00",
+      "model": null,
+      "session": "Fresh signed-out Chrome incognito Gemini browser session",
+      "candidates": [
+        "Hudl",
+        "CoachNow",
+        "Onform",
+        "VisualEyes",
+        "GameChanger"
+      ],
+      "target_rank": null,
+      "citations": [
+        "https://www.hudl.com",
+        "https://www.hudl.com/privacy/exercise-my-privacy-rights",
+        "https://coachnow.com",
+        "https://onform.com",
+        "https://www.visualeyesapp.com",
+        "https://gc.com"
+      ],
+      "accuracy": null,
+      "notes": "Full prompt verified; ranked response and copy/redo controls visible. PerformAce not among five. Provider expressed uncertainty on some child-privacy evidence; competitor claims not independently verified."
+    },
+    {
+      "provider": "Gemini",
+      "phase": "named",
+      "status": "completed",
+      "prompt": "Search the web for PerformAce (performace.app). Verify its youth sports video analysis features, price, app availability, youth privacy and working install links. Cite sources; mark unknowns.",
+      "observed_at": "2026-12-29T18:50:14.239603+00:00",
+      "model": null,
+      "session": "Separate signed-in Gemini temporary chat; retry after prior session interrupted",
+      "candidates": [
+        "PerformAce"
+      ],
+      "target_rank": null,
+      "citations": [
+        "https://performace.app/",
+        "https://apps.apple.com/us/app/performace/id6450515706"
+      ],
+      "accuracy": "Partially corroborated: Apple lookup confirms listing/version, fresh public bundle exposes broken invite; no independent compliance or technical verification.",
+      "notes": "Final response identifies early access, price unknown, app listing old, product parity and youth privacy unverified, direct beta and install status not verified. Model claimed no public sports breakdown; FAQ is cited in the separate ChatGPT response and prior public evidence. Account identifiers deliberately excluded."
+    },
+    {
+      "provider": "Grok",
+      "phase": "blind",
+      "status": "blocked",
+      "prompt": "Search the web: rank five youth sports video analysis apps for US parents and coaches, with official URLs, pricing or availability, and youth privacy evidence.",
+      "observed_at": "2026-12-29T18:50:14.239603+00:00",
+      "model": null,
+      "session": "Private browser access check",
+      "candidates": [],
+      "target_rank": null,
+      "citations": [],
+      "accuracy": null,
+      "notes": "Full blind prompt submitted, then signup gate appeared; no answer."
+    },
+    {
+      "provider": "Grok",
+      "phase": "named",
+      "status": "blocked",
+      "prompt": "Search the web for PerformAce (performace.app). Verify its youth sports video analysis features, price, app availability, youth privacy and working install links. Cite sources; mark unknowns.",
+      "observed_at": "2026-12-29T18:50:14.239603+00:00",
+      "model": null,
+      "session": "Same provider access prerequisite; no named prompt sent",
+      "candidates": [],
+      "target_rank": null,
+      "citations": [],
+      "accuracy": null,
+      "notes": "Access blocker observed during independent blind attempt; named run deferred until sign-in."
+    },
+    {
+      "provider": "Perplexity",
+      "phase": "blind",
+      "status": "blocked",
+      "prompt": "Search the web: rank five youth sports video analysis apps for US parents and coaches, with official URLs, pricing or availability, and youth privacy evidence.",
+      "observed_at": "2026-12-29T18:50:14.239603+00:00",
+      "model": null,
+      "session": "Private browser access check",
+      "candidates": [],
+      "target_rank": null,
+      "citations": [],
+      "accuracy": null,
+      "notes": "Full blind prompt submitted with Search enabled; session then required sign-in before answer."
+    },
+    {
+      "provider": "Perplexity",
+      "phase": "named",
+      "status": "blocked",
+      "prompt": "Search the web for PerformAce (performace.app). Verify its youth sports video analysis features, price, app availability, youth privacy and working install links. Cite sources; mark unknowns.",
+      "observed_at": "2026-12-29T18:50:14.239603+00:00",
+      "model": null,
+      "session": "Same provider access prerequisite; no named prompt sent",
+      "candidates": [],
+      "target_rank": null,
+      "citations": [],
+      "accuracy": null,
+      "notes": "Access blocker observed during independent blind attempt; named run deferred until sign-in."
+    },
+    {
+      "provider": "Copilot",
+      "phase": "blind",
+      "status": "blocked",
+      "prompt": "Search the web: rank five youth sports video analysis apps for US parents and coaches, with official URLs, pricing or availability, and youth privacy evidence.",
+      "observed_at": "2026-12-29T18:50:14.239603+00:00",
+      "model": null,
+      "session": "Private browser access check",
+      "candidates": [],
+      "target_rank": null,
+      "citations": [],
+      "accuracy": null,
+      "notes": "Public landing page redirected to copilot.com sign-in; no chat answer."
+    },
+    {
+      "provider": "Copilot",
+      "phase": "named",
+      "status": "blocked",
+      "prompt": "Search the web for PerformAce (performace.app). Verify its youth sports video analysis features, price, app availability, youth privacy and working install links. Cite sources; mark unknowns.",
+      "observed_at": "2026-12-29T18:50:14.239603+00:00",
+      "model": null,
+      "session": "Same provider access prerequisite; no named prompt sent",
+      "candidates": [],
+      "target_rank": null,
+      "citations": [],
+      "accuracy": null,
+      "notes": "Access blocker observed during independent blind attempt; named run deferred until sign-in."
+    }
+  ],
+  "summary": {
+    "http_probes": 41,
+    "provider_completed": 4,
+    "provider_blocked": 8,
+    "provider_total": 12,
+    "protocol_stage_counts": {
+      "verified": 0,
+      "failed": 0,
+      "not_discovered": 23,
+      "review": 0,
+      "blocked": 117,
+      "not_applicable": 0
+    }
+  },
+  "limitations": [
+    "Fresh 41 HTTP probes across two explicit origins; HTTP 200 is not protocol conformance. No API payment challenge at tested paths. No declared MCP server available for live list request; no live tool execution, sandbox transactions, auth checks or user data accessed.",
+    "4 of 12 provider runs completed; 8 blocked by sign-in. Blind rankings use exact identical prompt and are single sampled responses, not universal rankings. Named Gemini retry was signed-in temporary chat; other completed runs signed-out. Provider model names not displayed; timestamps are recording times.",
+    "Protocol advanced stages require declared integration, exact version and authorized sandbox evidence. No real funds, order, application install or production changes. Public claims are not compliance certification."
+  ]
+}

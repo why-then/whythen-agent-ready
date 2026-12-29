@@ -1,0 +1,726 @@
+{
+  "origin": "https://api.performace.app/",
+  "utc": "2026-12-29T18:43:38.210495+00:00",
+  "schema_version": 5,
+  "checks": {
+    "html": {
+      "status": 200,
+      "media_type": "text/html",
+      "bytes_read": 12077,
+      "sha256": "536f522ff26d41110bfb00a0a5d55d22222d87439838462ed5e15f0f7190f8d0",
+      "body_nonempty": true,
+      "vary_accept": false,
+      "link_fields": 0,
+      "x_robots": [],
+      "meta_robots": [],
+      "json_ld": [],
+      "body_words": 286,
+      "body_headings": 7,
+      "body_links": 13,
+      "canonical_links": 0,
+      "canonical_urls": [],
+      "schema_summary": [],
+      "markdown_alternate_links": 0,
+      "describedby_links": 0,
+      "representation_candidate": true
+    },
+    "markdown": {
+      "status": 200,
+      "media_type": "text/html",
+      "bytes_read": 12077,
+      "sha256": "536f522ff26d41110bfb00a0a5d55d22222d87439838462ed5e15f0f7190f8d0",
+      "body_nonempty": true,
+      "vary_accept": false,
+      "link_fields": 0,
+      "x_robots": [],
+      "meta_robots": [],
+      "json_ld": [],
+      "body_words": 286,
+      "body_headings": 7,
+      "body_links": 13,
+      "canonical_links": 0,
+      "canonical_urls": [],
+      "schema_summary": [],
+      "markdown_alternate_links": 0,
+      "describedby_links": 0,
+      "representation_candidate": false
+    },
+    "robots": {
+      "status": 200,
+      "media_type": "text/plain",
+      "bytes_read": 24,
+      "sha256": "e5c4b84484ee4216e9373be99380320c25dd94805f99f0a805846f087636553f",
+      "body_nonempty": true,
+      "plain_text": true,
+      "sitemap_declarations": 0,
+      "provider_policy_indications": {
+        "OAI-SearchBot": {
+          "provider": "ChatGPT",
+          "purpose": "search",
+          "homepage": {
+            "indication": "allowed",
+            "group": "wildcard"
+          },
+          "llms_txt": {
+            "indication": "allowed",
+            "group": "wildcard"
+          }
+        },
+        "GPTBot": {
+          "provider": "OpenAI",
+          "purpose": "training",
+          "homepage": {
+            "indication": "allowed",
+            "group": "wildcard"
+          },
+          "llms_txt": {
+            "indication": "allowed",
+            "group": "wildcard"
+          }
+        },
+        "ChatGPT-User": {
+          "provider": "ChatGPT",
+          "purpose": "user-directed retrieval",
+          "homepage": {
+            "indication": "allowed",
+            "group": "wildcard"
+          },
+          "llms_txt": {
+            "indication": "allowed",
+            "group": "wildcard"
+          }
+        },
+        "Claude-SearchBot": {
+          "provider": "Claude",
+          "purpose": "search",
+          "homepage": {
+            "indication": "allowed",
+            "group": "wildcard"
+          },
+          "llms_txt": {
+            "indication": "allowed",
+            "group": "wildcard"
+          }
+        },
+        "ClaudeBot": {
+          "provider": "Anthropic",
+          "purpose": "training",
+          "homepage": {
+            "indication": "allowed",
+            "group": "wildcard"
+          },
+          "llms_txt": {
+            "indication": "allowed",
+            "group": "wildcard"
+          }
+        },
+        "Claude-User": {
+          "provider": "Claude",
+          "purpose": "user-directed retrieval",
+          "homepage": {
+            "indication": "allowed",
+            "group": "wildcard"
+          },
+          "llms_txt": {
+            "indication": "allowed",
+            "group": "wildcard"
+          }
+        },
+        "Claude-Agent": {
+          "provider": "Claude",
+          "purpose": "agentic browser",
+          "homepage": {
+            "indication": "allowed",
+            "group": "wildcard"
+          },
+          "llms_txt": {
+            "indication": "allowed",
+            "group": "wildcard"
+          }
+        },
+        "Googlebot": {
+          "provider": "Google",
+          "purpose": "search",
+          "homepage": {
+            "indication": "allowed",
+            "group": "wildcard"
+          },
+          "llms_txt": {
+            "indication": "allowed",
+            "group": "wildcard"
+          }
+        },
+        "Google-Extended": {
+          "provider": "Google",
+          "purpose": "AI content-use control",
+          "homepage": {
+            "indication": "allowed",
+            "group": "wildcard"
+          },
+          "llms_txt": {
+            "indication": "allowed",
+            "group": "wildcard"
+          }
+        },
+        "Grok": {
+          "provider": "xAI",
+          "purpose": "web retrieval",
+          "status": "untested",
+          "note": "No verified provider crawler token in this toolkit; use independent web-enabled Grok test."
+        }
+      },
+      "policy_caveat": "Fixed-path robots rules only; provider-specific implementation, noindex, WAF and IP access not verified."
+    },
+    "sitemap": {
+      "status": 404,
+      "media_type": "text/html",
+      "bytes_read": 6603,
+      "sha256": "8cbc10ee9755ef972000f666711a5c4d0e025d3cedf53079ba3bfd8f2b19a968",
+      "review": "Check status or response size manually"
+    },
+    "llms": {
+      "status": 404,
+      "media_type": "text/html",
+      "bytes_read": 6603,
+      "sha256": "8cbc10ee9755ef972000f666711a5c4d0e025d3cedf53079ba3bfd8f2b19a968",
+      "review": "Check status or response size manually"
+    },
+    "llm_singular": {
+      "status": 404,
+      "media_type": "text/html",
+      "bytes_read": 6603,
+      "sha256": "8cbc10ee9755ef972000f666711a5c4d0e025d3cedf53079ba3bfd8f2b19a968",
+      "review": "Check status or response size manually"
+    },
+    "llms_full": {
+      "status": 404,
+      "media_type": "text/html",
+      "bytes_read": 6603,
+      "sha256": "8cbc10ee9755ef972000f666711a5c4d0e025d3cedf53079ba3bfd8f2b19a968",
+      "review": "Check status or response size manually"
+    },
+    "index_markdown": {
+      "status": 404,
+      "media_type": "text/html",
+      "bytes_read": 6603,
+      "sha256": "8cbc10ee9755ef972000f666711a5c4d0e025d3cedf53079ba3bfd8f2b19a968",
+      "review": "Check status or response size manually"
+    },
+    "index_html_markdown": {
+      "status": 404,
+      "media_type": "text/html",
+      "bytes_read": 6603,
+      "sha256": "8cbc10ee9755ef972000f666711a5c4d0e025d3cedf53079ba3bfd8f2b19a968",
+      "review": "Check status or response size manually"
+    },
+    "visitor_skill_index": {
+      "status": 404,
+      "media_type": "application/json",
+      "bytes_read": 86,
+      "sha256": "8db53ccd2ee66b6a24b3a7d211f247f0221bb40a8d8d5729d9f279ee2e28afe1",
+      "review": "Check status or response size manually"
+    },
+    "a2a_card": {
+      "status": 404,
+      "media_type": "application/json",
+      "bytes_read": 78,
+      "sha256": "83f60850c3fe9d4aabd238ed44537fae51313466a52a672498ff9584b61f935e",
+      "review": "Check status or response size manually"
+    },
+    "openapi": {
+      "status": 404,
+      "media_type": "application/json",
+      "bytes_read": 63,
+      "sha256": "f9396855c64aa35ac50ee9aee7bedb87a9eba0ad664aea1201aa91e288fc477c",
+      "review": "Check status or response size manually"
+    },
+    "oauth_resource": {
+      "status": 404,
+      "media_type": "application/json",
+      "bytes_read": 87,
+      "sha256": "8ac739b3e906919fb23eaf7e8d775658130f5c0ec17dbadbe4ca6ac2efd41b5a",
+      "review": "Check status or response size manually"
+    },
+    "mcp_conventional": {
+      "status": 404,
+      "media_type": "application/json",
+      "bytes_read": 54,
+      "sha256": "bd7059a798c97db6dac8d4710ac68eaffd427808688be313bb63fa06daf027a7",
+      "review": "Check status or response size manually"
+    },
+    "unregistered_path": {
+      "status": 404,
+      "media_type": "text/html",
+      "bytes_read": 6603,
+      "sha256": "8cbc10ee9755ef972000f666711a5c4d0e025d3cedf53079ba3bfd8f2b19a968",
+      "review": "Check status or response size manually"
+    },
+    "page:/api/v1/health_check": {
+      "status": 200,
+      "media_type": "application/json",
+      "bytes_read": 116,
+      "sha256": "7e82dd13ac4ebad91ca42a346e1f4713ca5b34a2fe7e83fdb98a299dce906f8d",
+      "body_nonempty": true,
+      "vary_accept": false,
+      "link_fields": 0,
+      "x_robots": [],
+      "meta_robots": [],
+      "json_ld": [],
+      "body_words": 0,
+      "body_headings": 0,
+      "body_links": 0,
+      "canonical_links": 0,
+      "canonical_urls": [],
+      "schema_summary": [],
+      "markdown_alternate_links": 0,
+      "describedby_links": 0,
+      "representation_candidate": false
+    }
+  },
+  "framework": {
+    "profile": "sports-technology",
+    "findings": [
+      {
+        "id": "robots",
+        "dimension": "discover",
+        "state": "observed",
+        "evidence": {
+          "status": 200,
+          "media_type": "text/plain"
+        },
+        "priority": null,
+        "action": null
+      },
+      {
+        "id": "sitemap",
+        "dimension": "discover",
+        "state": "finding",
+        "evidence": {
+          "status": 404,
+          "media_type": "text/html"
+        },
+        "priority": "P1",
+        "action": "Serve real XML with canonical public URLs."
+      },
+      {
+        "id": "llms",
+        "dimension": "understand",
+        "state": "optional_absent",
+        "evidence": {
+          "status": 404,
+          "media_type": "text/html"
+        },
+        "priority": null,
+        "action": null
+      },
+      {
+        "id": "llm_singular",
+        "dimension": "understand",
+        "state": "optional_absent",
+        "evidence": {
+          "status": 404,
+          "media_type": "text/html"
+        },
+        "priority": null,
+        "action": null
+      },
+      {
+        "id": "llms_full",
+        "dimension": "understand",
+        "state": "optional_absent",
+        "evidence": {
+          "status": 404,
+          "media_type": "text/html"
+        },
+        "priority": null,
+        "action": null
+      },
+      {
+        "id": "index_markdown",
+        "dimension": "understand",
+        "state": "optional_absent",
+        "evidence": {
+          "status": 404,
+          "media_type": "text/html"
+        },
+        "priority": null,
+        "action": null
+      },
+      {
+        "id": "index_html_markdown",
+        "dimension": "understand",
+        "state": "optional_absent",
+        "evidence": {
+          "status": 404,
+          "media_type": "text/html"
+        },
+        "priority": null,
+        "action": null
+      },
+      {
+        "id": "visitor_skill_index",
+        "dimension": "interact",
+        "state": "optional_absent",
+        "evidence": {
+          "status": 404,
+          "media_type": "application/json"
+        },
+        "priority": null,
+        "action": null
+      },
+      {
+        "id": "a2a_card",
+        "dimension": "interact",
+        "state": "optional_absent",
+        "evidence": {
+          "status": 404,
+          "media_type": "application/json"
+        },
+        "priority": null,
+        "action": null
+      },
+      {
+        "id": "openapi",
+        "dimension": "interact",
+        "state": "optional_absent",
+        "evidence": {
+          "status": 404,
+          "media_type": "application/json"
+        },
+        "priority": null,
+        "action": null
+      },
+      {
+        "id": "oauth_resource",
+        "dimension": "interact",
+        "state": "optional_absent",
+        "evidence": {
+          "status": 404,
+          "media_type": "application/json"
+        },
+        "priority": null,
+        "action": null
+      },
+      {
+        "id": "mcp_conventional",
+        "dimension": "interact",
+        "state": "review",
+        "evidence": {
+          "status": 404,
+          "media_type": "application/json",
+          "method": "GET /mcp diagnostic; no universal MCP discovery URL, no protocol negotiation."
+        },
+        "priority": "P2",
+        "action": "Find approved declared MCP endpoint, if useful; verify transport and read-only tool discovery in a separate authorized test."
+      },
+      {
+        "id": "mcp_live",
+        "dimension": "interact",
+        "state": "untested",
+        "evidence": {
+          "method": "Declared endpoint and authorized MCP initialize/tools/list needed; no tool invocation."
+        },
+        "priority": null,
+        "action": null
+      },
+      {
+        "id": "webmcp",
+        "dimension": "interact",
+        "state": "untested",
+        "evidence": {
+          "method": "Rendered browser registration/tool inspection required; source snippets alone are not proof."
+        },
+        "priority": null,
+        "action": null
+      },
+      {
+        "id": "provider_access",
+        "dimension": "discover",
+        "state": "untested",
+        "evidence": {
+          "method": "Provider-specific access requires verified identity and operator logs, not robots policy alone."
+        },
+        "priority": null,
+        "action": null
+      },
+      {
+        "id": "app_checkout",
+        "dimension": "transact",
+        "state": "untested",
+        "evidence": {
+          "method": "Review appropriate install, booking or checkout flow; no transaction."
+        },
+        "priority": null,
+        "action": null
+      },
+      {
+        "id": "agent_measurement",
+        "dimension": "govern",
+        "state": "untested",
+        "evidence": {
+          "method": "Verify first-party agent traffic, attribution and business outcomes."
+        },
+        "priority": null,
+        "action": null
+      },
+      {
+        "id": "raw_html",
+        "dimension": "understand",
+        "state": "observed",
+        "evidence": {
+          "body_words": 286,
+          "body_headings": 7,
+          "body_links": 13,
+          "canonical_urls": [],
+          "schema_summary": []
+        },
+        "priority": null,
+        "action": null
+      },
+      {
+        "id": "structured_data",
+        "dimension": "understand",
+        "state": "untested",
+        "evidence": [],
+        "priority": "P1",
+        "action": "Compare declared facts, offers, ratings, availability and identity against rendered pages and authoritative terms."
+      },
+      {
+        "id": "soft_404",
+        "dimension": "discover",
+        "state": "observed",
+        "evidence": {
+          "status": 404,
+          "same_response_as_homepage": false
+        },
+        "priority": null,
+        "action": "Return a truthful status for confirmed absent paths."
+      },
+      {
+        "id": "markdown_negotiation",
+        "dimension": "understand",
+        "state": "review",
+        "evidence": {
+          "status": 200,
+          "representation_candidate": false,
+          "vary_accept": false
+        },
+        "priority": "P2",
+        "action": "Optional: serve equivalent Markdown with Vary: Accept if negotiation is implemented."
+      },
+      {
+        "id": "x402",
+        "dimension": "transact",
+        "state": "untested",
+        "evidence": {
+          "method": "No declared payment GET endpoint supplied; no x402 challenge observed on tested URLs."
+        },
+        "priority": null,
+        "action": null
+      },
+      {
+        "id": "blind_recommendations",
+        "dimension": "recommend",
+        "state": "untested",
+        "evidence": {
+          "method": "Fresh unbranded searches in ChatGPT, Claude, Grok; capture citations, ordering and dates."
+        },
+        "priority": null,
+        "action": null
+      },
+      {
+        "id": "claim_ledger",
+        "dimension": "understand",
+        "state": "untested",
+        "evidence": {
+          "method": "Compare visible claims, pricing, availability, evidence and independent sources."
+        },
+        "priority": null,
+        "action": null
+      },
+      {
+        "id": "browser_journey",
+        "dimension": "interact",
+        "state": "untested",
+        "evidence": {
+          "method": "Render navigation, accessibility labels, forms and safe CTA destinations; no submission."
+        },
+        "priority": null,
+        "action": null
+      },
+      {
+        "id": "traffic_governance",
+        "dimension": "govern",
+        "state": "untested",
+        "evidence": {
+          "method": "With owner access, inspect verified bot access, WAF decisions, training preferences and crawl logs."
+        },
+        "priority": null,
+        "action": null
+      },
+      {
+        "id": "citation_analytics",
+        "dimension": "recommend",
+        "state": "untested",
+        "evidence": {
+          "method": "With owner access, review Search Console, Bing AI Performance and referral attribution; unknown stays unknown."
+        },
+        "priority": null,
+        "action": null
+      },
+      {
+        "id": "agent_security",
+        "dimension": "govern",
+        "state": "untested",
+        "evidence": {
+          "method": "With authorization, review least privilege, injection defenses, consent, approvals, logs and data exposure; do not exploit live endpoints."
+        },
+        "priority": null,
+        "action": null
+      },
+      {
+        "id": "sports_product",
+        "dimension": "understand",
+        "state": "untested",
+        "evidence": {
+          "method": "Verify supported sports, app platform/install links, beta status, methodology and youth privacy."
+        },
+        "priority": null,
+        "action": null
+      },
+      {
+        "id": "brand_visibility",
+        "dimension": "discover",
+        "state": "untested",
+        "evidence": {
+          "method": "Check named search results and independent listings; distinguish indexed pages from brand recognition."
+        },
+        "priority": null,
+        "action": null
+      },
+      {
+        "id": "customer_intent",
+        "dimension": "recommend",
+        "state": "untested",
+        "evidence": {
+          "method": "Identify buyer problems and natural-language queries; label hypotheses separately from measured query demand."
+        },
+        "priority": null,
+        "action": null
+      },
+      {
+        "id": "competitor_intelligence",
+        "dimension": "recommend",
+        "state": "untested",
+        "evidence": {
+          "method": "Compare primary-source product, price, availability and proof; do not call a brand-aware search a blind recommendation."
+        },
+        "priority": null,
+        "action": null
+      },
+      {
+        "id": "external_authority",
+        "dimension": "recommend",
+        "state": "untested",
+        "evidence": {
+          "method": "Check independent reviews, directories, reporting and citations; absence in sampled results is not proof of absence."
+        },
+        "priority": null,
+        "action": null
+      },
+      {
+        "id": "conversion_readiness",
+        "dimension": "interact",
+        "state": "untested",
+        "evidence": {
+          "method": "Trace customer install, booking, trial or checkout to the public destination without submitting."
+        },
+        "priority": null,
+        "action": null
+      },
+      {
+        "id": "commercial_roadmap",
+        "dimension": "govern",
+        "state": "untested",
+        "evidence": {
+          "method": "Prioritize by buyer impact, dependencies, estimated effort, owners and 30/60/90-day acceptance criteria."
+        },
+        "priority": null,
+        "action": null
+      },
+      {
+        "id": "payment_applicability",
+        "dimension": "transact",
+        "state": "untested",
+        "evidence": {
+          "method": "Determine whether the business needs ordinary checkout, commerce feeds or machine-to-machine paid API access."
+        },
+        "priority": null,
+        "action": null
+      },
+      {
+        "id": "agent_payment_protocols",
+        "dimension": "transact",
+        "state": "untested",
+        "evidence": {
+          "method": "Review documented x402, AP2, ACP or other supported payment paths; inspect only approved public discovery and unsigned GET challenges."
+        },
+        "priority": null,
+        "action": null
+      },
+      {
+        "id": "payment_controls",
+        "dimension": "transact",
+        "state": "untested",
+        "evidence": {
+          "method": "With owner-approved sandbox, review amount/currency, spending caps, authority, consent, confirmation, expiry, idempotency, receipts, refunds and revocation; never transact in public audit."
+        },
+        "priority": null,
+        "action": null
+      },
+      {
+        "id": "lighthouse",
+        "dimension": "interact",
+        "state": "untested",
+        "evidence": {
+          "method": "Import a Lighthouse JSON report for this same URL; inspect agentic browsing, accessibility, CLS and tool registration."
+        },
+        "priority": null,
+        "action": null
+      }
+    ],
+    "summary": {
+      "observed": 3,
+      "finding": 1,
+      "review": 2,
+      "optional_absent": 9,
+      "untested": 24
+    },
+    "maturity": {
+      "discover": {
+        "level": null,
+        "reason": "Manual evidence and acceptance checks required"
+      },
+      "understand": {
+        "level": null,
+        "reason": "Manual evidence and acceptance checks required"
+      },
+      "recommend": {
+        "level": null,
+        "reason": "Manual evidence and acceptance checks required"
+      },
+      "interact": {
+        "level": null,
+        "reason": "Manual evidence and acceptance checks required"
+      },
+      "transact": {
+        "level": null,
+        "reason": "Manual evidence and acceptance checks required"
+      },
+      "govern": {
+        "level": null,
+        "reason": "Manual evidence and acceptance checks required"
+      }
+    }
+  }
+}

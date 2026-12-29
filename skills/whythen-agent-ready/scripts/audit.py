@@ -310,7 +310,7 @@ def audit(url, profile="general", pages=(), lighthouse=None, payment_paths=()):
         conn = PublicConnection(host, timeout=10)
         conn.ip = ip
         try:
-            conn.request("GET", path, headers={"Accept": accept, "User-Agent": "WhyThenAgentReady/0.6"})
+            conn.request("GET", path, headers={"Accept": accept, "User-Agent": "WhyThenAgentReady/0.7"})
             r = conn.getresponse()
             checks[name] = inspect(path, accept, r.status, r.headers, r.read(LIMIT + 1))
         except (OSError, http.client.HTTPException, ValueError, AssertionError) as exc:

@@ -1,0 +1,43 @@
+{
+  "origin": "https://api.performace.app/",
+  "profile": "sports-technology",
+  "audit_utc": "2026-12-29T18:43:38.210495+00:00",
+  "business": {
+    "name": "PerformAce backend",
+    "audience": null,
+    "goal": "Expose safe, documented agent-relevant read-only interfaces.",
+    "model": null
+  },
+  "findings": [
+    {
+      "id": "api_health",
+      "dimension": "interact",
+      "section": "agent-interoperability",
+      "status": "pass",
+      "priority": null,
+      "title": "Public health route is reachable",
+      "evidence": [
+        {
+          "method": "automated",
+          "source": "https://api.performace.app/api/v1/health_check",
+          "observed_at": "2026-12-29T18:50:14.239603+00:00",
+          "detail": "Fresh public probe returned HTTP 200 application/json. Reachability only; no authenticated business operations."
+        }
+      ],
+      "action": null,
+      "impact": null,
+      "owner": null,
+      "effort": null,
+      "dependencies": [],
+      "acceptance": null,
+      "rollback": null,
+      "phase": null
+    }
+  ],
+  "competitors": [],
+  "buyer_intents": [],
+  "limitations": [
+    "API role: marketing sitemap and site copy are not scored; public GET only; no secret, user, payment or authenticated operations accessed."
+  ],
+  "ticket_enrichment": {}
+}

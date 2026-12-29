@@ -1,0 +1,333 @@
+{
+  "origin": "https://performace.app/",
+  "profile": "sports-technology",
+  "audit_utc": "2026-12-29T18:43:23.391054+00:00",
+  "business": {
+    "name": "PerformAce",
+    "audience": "Youth athletes, parents and coaches",
+    "goal": "Appropriate app installs and sustained use.",
+    "model": "Early iOS beta; paid plans unconfirmed."
+  },
+  "findings": [
+    {
+      "id": "conversion_readiness",
+      "dimension": "interact",
+      "section": "agent-interoperability",
+      "status": "fail",
+      "priority": "P0",
+      "title": "Current advertised bundle contains broken TestFlight invitation",
+      "evidence": [
+        {
+          "method": "public_source",
+          "source": "https://performace.app/assets/index-B5lR_4vr.js",
+          "observed_at": "2026-12-29T18:50:14.239603+00:00",
+          "detail": "Current homepage references bundle; contains https://testflight.apple.com/join/XXXXXXX."
+        },
+        {
+          "method": "public_source",
+          "source": "https://testflight.apple.com/join/XXXXXXX",
+          "observed_at": "2026-12-29T18:50:14.239603+00:00",
+          "detail": "Fresh GET HTTP 404."
+        },
+        {
+          "method": "public_source",
+          "source": "https://testflight.apple.com/join/GWjeTCFh",
+          "observed_at": "2026-12-29T18:50:14.239603+00:00",
+          "detail": "Alternate link cited in ChatGPT named run returned HTTP 200; no enrollment verified; not the link observed in current JS."
+        }
+      ],
+      "action": "Replace placeholder with verified active invite or truthful functioning waitlist.",
+      "impact": "Cannot complete advertised install via placeholder.",
+      "owner": "Product / iOS",
+      "effort": "S",
+      "dependencies": [],
+      "acceptance": "Verify both website CTA destinations and enrollment using approved device test.",
+      "rollback": "Revert only the approved change and verify prior behavior.",
+      "phase": "30"
+    },
+    {
+      "id": "brand_visibility",
+      "dimension": "discover",
+      "section": "ai-visibility",
+      "status": "pass",
+      "priority": null,
+      "title": "Named AI sessions retrieved PerformAce",
+      "evidence": [
+        {
+          "method": "other",
+          "source": "Independent ChatGPT and Gemini browser sessions",
+          "observed_at": "2026-12-29T18:50:14.239603+00:00",
+          "detail": "Both named responses identified PerformAce and official / App Store sources. These are named runs, not blind visibility."
+        }
+      ],
+      "action": null,
+      "impact": null,
+      "owner": null,
+      "effort": null,
+      "dependencies": [],
+      "acceptance": null,
+      "rollback": null,
+      "phase": null
+    },
+    {
+      "id": "sports_product",
+      "dimension": "understand",
+      "section": "technical-audit",
+      "status": "review",
+      "priority": "P1",
+      "title": "Resolve product and availability discrepancy",
+      "evidence": [
+        {
+          "method": "public_source",
+          "source": "https://itunes.apple.com/lookup?id=6450515706&country=us",
+          "observed_at": "2026-12-29T18:50:14.239603+00:00",
+          "detail": "Apple lookup free v1.0.1.1 dated 2024-04-09."
+        },
+        {
+          "method": "other",
+          "source": "Named AI provider scorecard",
+          "observed_at": "2026-12-29T18:50:14.239603+00:00",
+          "detail": "Both named tests flag current pricing and product parity, including older store listing as unknown."
+        }
+      ],
+      "action": "Publish approved feature/platform, availability, price and current store mapping.",
+      "impact": "Uncertainty prevents confident recommendation.",
+      "owner": "Product / marketing",
+      "effort": "M",
+      "dependencies": [],
+      "acceptance": "Approved facts match actual product and public sources.",
+      "rollback": "Revert only the approved change and verify prior behavior.",
+      "phase": "30"
+    },
+    {
+      "id": "claim_ledger",
+      "dimension": "understand",
+      "section": "technical-audit",
+      "status": "review",
+      "priority": "P1",
+      "title": "Evidence for youth privacy and scientific claims",
+      "evidence": [
+        {
+          "method": "other",
+          "source": "Named AI provider observations",
+          "observed_at": "2026-12-29T18:50:14.239603+00:00",
+          "detail": "ChatGPT and Gemini flagged incomplete verification of actual technical performance and youth privacy; not a compliance determination."
+        }
+      ],
+      "action": "Publish validated methodology, limitations, consent/data retention and deletion documentation.",
+      "impact": "Essential for parental trust.",
+      "owner": "Product / privacy",
+      "effort": "M",
+      "dependencies": [],
+      "acceptance": "Claims individually backed by current evidence and verified controls in sandbox.",
+      "rollback": "Revert only the approved change and verify prior behavior.",
+      "phase": "60"
+    },
+    {
+      "id": "webmcp",
+      "dimension": "interact",
+      "section": "agent-interoperability",
+      "status": "review",
+      "priority": "P2",
+      "title": "Initial JS does not evidence WebMCP registration",
+      "evidence": [
+        {
+          "method": "public_source",
+          "source": "https://performace.app/assets/index-B5lR_4vr.js",
+          "observed_at": "2026-12-29T18:50:14.239603+00:00",
+          "detail": "No literal matches for navigator.modelContext, modelContext or registerTool; runtime and lazy loads untested."
+        }
+      ],
+      "action": "Review supported browser runtime and define read-only public navigation use cases.",
+      "impact": "Optional useful action layer, not mandatory.",
+      "owner": "Web engineering",
+      "effort": "M",
+      "dependencies": [],
+      "acceptance": "Authorized browser runtime fixture verifies real registration and least privilege.",
+      "rollback": "Revert only the approved change and verify prior behavior.",
+      "phase": "90"
+    }
+  ],
+  "competitors": [],
+  "buyer_intents": [],
+  "limitations": [
+    "Fresh raw web GETs, JS extraction, Apple lookup, and two completed blind and named provider pairs. No live browser accessibility or production mutation."
+  ],
+  "ticket_enrichment": {
+    "sitemap": {
+      "action": "Serve genuine XML sitemap referencing canonical public routes.",
+      "owner": "Web engineering",
+      "effort": "M",
+      "acceptance": "Re-run scoped HTTP checks; validated representation or honest unavailable status.",
+      "phase": "30"
+    },
+    "llms": {
+      "action": "Serve approved curated Markdown index at /llms.txt, with live factual links and correct media type.",
+      "owner": "Web engineering",
+      "effort": "M",
+      "acceptance": "Re-run scoped HTTP checks; validated representation or honest unavailable status.",
+      "phase": "30"
+    },
+    "llm_singular": {
+      "action": "Optional resource; serve valid content or truthful 404.",
+      "owner": "Web engineering",
+      "effort": "M",
+      "acceptance": "Re-run scoped HTTP checks; validated representation or honest unavailable status.",
+      "phase": "60"
+    },
+    "llms_full": {
+      "action": "Optional resource; serve valid content or truthful 404.",
+      "owner": "Web engineering",
+      "effort": "M",
+      "acceptance": "Re-run scoped HTTP checks; validated representation or honest unavailable status.",
+      "phase": "60"
+    },
+    "index_markdown": {
+      "action": "Optional resource; serve valid content or truthful 404.",
+      "owner": "Web engineering",
+      "effort": "M",
+      "acceptance": "Re-run scoped HTTP checks; validated representation or honest unavailable status.",
+      "phase": "60"
+    },
+    "index_html_markdown": {
+      "action": "Optional resource; serve valid content or truthful 404.",
+      "owner": "Web engineering",
+      "effort": "M",
+      "acceptance": "Re-run scoped HTTP checks; validated representation or honest unavailable status.",
+      "phase": "60"
+    },
+    "visitor_skill_index": {
+      "action": "Only expose metadata for a real, approved service; otherwise return 404.",
+      "owner": "Web engineering",
+      "effort": "M",
+      "acceptance": "Re-run scoped HTTP checks; validated representation or honest unavailable status.",
+      "phase": "60"
+    },
+    "a2a_card": {
+      "action": "Only expose metadata for a real, approved service; otherwise return 404.",
+      "owner": "Web engineering",
+      "effort": "M",
+      "acceptance": "Re-run scoped HTTP checks; validated representation or honest unavailable status.",
+      "phase": "60"
+    },
+    "openapi": {
+      "action": "Only expose metadata for a real, approved service; otherwise return 404.",
+      "owner": "Web engineering",
+      "effort": "M",
+      "acceptance": "Re-run scoped HTTP checks; validated representation or honest unavailable status.",
+      "phase": "60"
+    },
+    "oauth_resource": {
+      "action": "Only expose metadata for a real, approved service; otherwise return 404.",
+      "owner": "Web engineering",
+      "effort": "M",
+      "acceptance": "Re-run scoped HTTP checks; validated representation or honest unavailable status.",
+      "phase": "60"
+    },
+    "mcp_conventional": {
+      "action": "Find approved declared MCP endpoint, if useful; verify transport and read-only tool discovery in a separate authorized test.",
+      "owner": "Web engineering",
+      "effort": "M",
+      "acceptance": "Re-run scoped HTTP checks; validated representation or honest unavailable status.",
+      "phase": "60"
+    },
+    "raw_html": {
+      "action": "Prerender/SSR public routes with meaningful initial HTML, canonical and link structure.",
+      "owner": "Web engineering",
+      "effort": "M",
+      "acceptance": "Re-run scoped HTTP checks; validated representation or honest unavailable status.",
+      "phase": "30"
+    },
+    "structured_data": {
+      "action": "Compare declared facts, offers, ratings, availability and identity against rendered pages and authoritative terms.",
+      "owner": "Web engineering",
+      "effort": "M",
+      "acceptance": "Re-run scoped HTTP checks; validated representation or honest unavailable status.",
+      "phase": "60"
+    },
+    "page:/faq": {
+      "action": "Serve unique route-specific initial HTML and canonical or explicit redirect/404.",
+      "owner": "Web engineering",
+      "effort": "M",
+      "acceptance": "Re-run scoped HTTP checks; validated representation or honest unavailable status.",
+      "phase": "30"
+    },
+    "page:/how": {
+      "action": "Serve unique route-specific initial HTML and canonical or explicit redirect/404.",
+      "owner": "Web engineering",
+      "effort": "M",
+      "acceptance": "Re-run scoped HTTP checks; validated representation or honest unavailable status.",
+      "phase": "30"
+    },
+    "page:/coaches": {
+      "action": "Serve unique route-specific initial HTML and canonical or explicit redirect/404.",
+      "owner": "Web engineering",
+      "effort": "M",
+      "acceptance": "Re-run scoped HTTP checks; validated representation or honest unavailable status.",
+      "phase": "30"
+    },
+    "page:/parents": {
+      "action": "Serve unique route-specific initial HTML and canonical or explicit redirect/404.",
+      "owner": "Web engineering",
+      "effort": "M",
+      "acceptance": "Re-run scoped HTTP checks; validated representation or honest unavailable status.",
+      "phase": "30"
+    },
+    "page:/pricing": {
+      "action": "Serve unique route-specific initial HTML and canonical or explicit redirect/404.",
+      "owner": "Web engineering",
+      "effort": "M",
+      "acceptance": "Re-run scoped HTTP checks; validated representation or honest unavailable status.",
+      "phase": "30"
+    },
+    "page:/beta": {
+      "action": "Serve unique route-specific initial HTML and canonical or explicit redirect/404.",
+      "owner": "Web engineering",
+      "effort": "M",
+      "acceptance": "Re-run scoped HTTP checks; validated representation or honest unavailable status.",
+      "phase": "30"
+    },
+    "page:/privacy": {
+      "action": "Serve unique route-specific initial HTML and canonical or explicit redirect/404.",
+      "owner": "Web engineering",
+      "effort": "M",
+      "acceptance": "Re-run scoped HTTP checks; validated representation or honest unavailable status.",
+      "phase": "30"
+    },
+    "page:/trust": {
+      "action": "Serve unique route-specific initial HTML and canonical or explicit redirect/404.",
+      "owner": "Web engineering",
+      "effort": "M",
+      "acceptance": "Re-run scoped HTTP checks; validated representation or honest unavailable status.",
+      "phase": "30"
+    },
+    "page:/ai-data": {
+      "action": "Serve unique route-specific initial HTML and canonical or explicit redirect/404.",
+      "owner": "Web engineering",
+      "effort": "M",
+      "acceptance": "Re-run scoped HTTP checks; validated representation or honest unavailable status.",
+      "phase": "30"
+    },
+    "page:/coppa": {
+      "action": "Serve unique route-specific initial HTML and canonical or explicit redirect/404.",
+      "owner": "Web engineering",
+      "effort": "M",
+      "acceptance": "Re-run scoped HTTP checks; validated representation or honest unavailable status.",
+      "phase": "30"
+    },
+    "soft_404": {
+      "action": "Return genuine 404 for missing paths rather than SPA fallback.",
+      "owner": "Web engineering",
+      "effort": "M",
+      "acceptance": "Re-run scoped HTTP checks; validated representation or honest unavailable status.",
+      "phase": "30"
+    },
+    "markdown_negotiation": {
+      "action": "Optional: serve equivalent Markdown with Vary: Accept if negotiation is implemented.",
+      "owner": "Web engineering",
+      "effort": "M",
+      "acceptance": "Re-run scoped HTTP checks; validated representation or honest unavailable status.",
+      "phase": "60"
+    }
+  }
+}

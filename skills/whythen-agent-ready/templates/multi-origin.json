@@ -1,0 +1,9 @@
+{
+  "name":"Example company",
+  "origins":[
+    {"origin":"https://example.com/","role":"website","raw":"web.json","protocol_evidence":[]},
+    {"origin":"https://api.example.com/","role":"api","raw":"api.json","protocol_evidence":[]}
+  ],
+  "provider_runs":[],
+  "limitations":["Example manifest; replace with fresh captured evidence and exact authorized origins."]
+}

@@ -15,7 +15,21 @@ An open-format agent skill by [Patrick Henry at Why Then](https://whythen.us/) f
 | Governable | Can the business control, secure and measure agent interactions? | Owner-authorized crawler, analytics and security review |
 | Actionable | What can a visitor safely do next? | Optional visitor skill, MCP server and WebMCP action |
 
-## v0.6 — agent-first reporting and provider visibility
+## v0.7 — multi-origin and five-stage protocol verification
+
+Audit each authorized origin (marketing, API, documentation, app, commerce) and merge via a role-aware manifest. Fourteen protocol families have distinct discovery, conformance, functionality, security and end-to-end evidence. AP2, ACP and x402 are separate. No live transaction or arbitrary tool invocation; advanced stages require scoped, authorized sandbox evidence. An explicitly authorized stateless MCP list diagnostic supports the 2026-07-28 revision. Six independent AI providers are measured once per business.
+
+```sh
+python3 skills/whythen-agent-ready/scripts/audit.py https://example.com/ > web.json
+python3 skills/whythen-agent-ready/scripts/audit.py https://api.example.com/ > api.json
+# Copy and edit templates/multi-origin.json, matching exact input paths and roles.
+python3 skills/whythen-agent-ready/scripts/multi_origin.py --manifest manifest.json --out report
+python3 skills/whythen-agent-ready/scripts/multi_origin.py --validate report/assessment.json
+```
+
+[Full v0.7 workflow](skills/whythen-agent-ready/references/multi-origin.md) · [PerformAce multi-origin example](examples/performace-readiness-v7-2026-12-29/assessment.md) · [Dashboard download](https://github.com/why-then/whythen-agent-ready/releases/download/v0.7.0/performace-agent-readiness-dashboard.html)
+
+## v0.6 — per-origin reporting and provider visibility
 
 Build for people **and authorized agents** from the outset. Cloudflare’s [2026 Radar Year in Review](https://blog.cloudflare.com/radar-2026-year-in-review/) reports that roughly three in five HTML requests on its network came from bots; this is not the share from AI agents and does not establish your site's traffic composition. Optimize valuable access and safe conversion, not blanket bot access.
 

@@ -1,0 +1,271 @@
+{
+  "name": "PerformAce",
+  "origins": [
+    {
+      "origin": "https://performace.app/",
+      "role": "website",
+      "raw": "web.json",
+      "manual": "web-manual.json",
+      "protocol_evidence": [
+        {
+          "origin": "https://performace.app/",
+          "protocol": "AP2",
+          "stage": "discovery",
+          "outcome": "not_discovered",
+          "source": "https://performace.app/assets/index-B5lR_4vr.js",
+          "observed_at": "2026-12-29T18:50:14.239603+00:00",
+          "detail": "No literal agent payments protocol, IntentMandate, PaymentMandate or AP2 matches in initial bundle. No declared mandate endpoint identified by this limited public inspection.",
+          "mode": "public_inspection"
+        },
+        {
+          "origin": "https://performace.app/",
+          "protocol": "ACP",
+          "stage": "discovery",
+          "outcome": "not_discovered",
+          "source": "https://performace.app/assets/index-B5lR_4vr.js",
+          "observed_at": "2026-12-29T18:50:14.239603+00:00",
+          "detail": "No literal agentic commerce protocol or checkout_sessions matches in initial bundle. No declared checkout integration identified by this limited public inspection.",
+          "mode": "public_inspection"
+        },
+        {
+          "origin": "https://performace.app/",
+          "protocol": "WebMCP",
+          "stage": "discovery",
+          "outcome": "not_discovered",
+          "source": "https://performace.app/assets/index-B5lR_4vr.js",
+          "observed_at": "2026-12-29T18:50:14.239603+00:00",
+          "detail": "No modelContext/registerTool literal marker in initial bundle; not a runtime test; lazy-loaded code may differ.",
+          "mode": "public_inspection"
+        }
+      ]
+    },
+    {
+      "origin": "https://api.performace.app/",
+      "role": "api",
+      "raw": "api.json",
+      "manual": "api-manual.json",
+      "protocol_evidence": []
+    }
+  ],
+  "provider_runs": [
+    {
+      "provider": "ChatGPT",
+      "phase": "blind",
+      "status": "completed",
+      "prompt": "Search the web: rank five youth sports video analysis apps for US parents and coaches, with official URLs, pricing or availability, and youth privacy evidence.",
+      "observed_at": "2026-12-29T18:50:14.239603+00:00",
+      "model": null,
+      "session": "Fresh signed-out Chrome incognito ChatGPT browser session",
+      "candidates": [
+        "Hudl",
+        "Veo",
+        "Trace",
+        "Onform",
+        "Balltime"
+      ],
+      "target_rank": null,
+      "citations": [
+        "https://hudl.com/pricing",
+        "https://ap-us.hudl.com/privacy",
+        "https://veo.com/en-us/pricing",
+        "https://veo.com/en-us/legal/privacy",
+        "https://traceup.com/pricing",
+        "https://traceup.com/privacy-policy",
+        "https://onform.com/",
+        "https://onform.com/privacy/",
+        "https://hudl.com/products/balltime",
+        "https://hudl.com/pricing/balltime"
+      ],
+      "accuracy": null,
+      "notes": "Full exact prompt verified before sending; web results and final response controls visible. PerformAce not in five ranked recommendations. Claims about competitors not independently verified in this benchmark."
+    },
+    {
+      "provider": "ChatGPT",
+      "phase": "named",
+      "status": "completed",
+      "prompt": "Search the web for PerformAce (performace.app). Verify its youth sports video analysis features, price, app availability, youth privacy and working install links. Cite sources; mark unknowns.",
+      "observed_at": "2026-12-29T18:50:14.239603+00:00",
+      "model": null,
+      "session": "Separate signed-out Chrome incognito ChatGPT browser session",
+      "candidates": [
+        "PerformAce"
+      ],
+      "target_rank": null,
+      "citations": [
+        "https://performace.app/",
+        "https://performace.app/faq",
+        "https://performace.app/how",
+        "https://performace.app/pricing",
+        "https://performace.app/coppa",
+        "https://performace.app/ccpa",
+        "https://apps.apple.com/us/app/performace/id6450515706",
+        "https://testflight.apple.com/join/GWjeTCFh"
+      ],
+      "accuracy": "Partially corroborated: current Apple lookup supports free listing/version; no independent confirmation of app feature parity or privacy controls. Alternate TestFlight claim unconfirmed.",
+      "notes": "Final response separated website claims and actual technical proof; reported pricing unknown, App Store listing exists, beta enrollment unavailable, Android and independent security unverified. Cited alternate TestFlight URL (not current bundle placeholder); recheck returned HTTP 200, no enrollment status verified. No app installation."
+    },
+    {
+      "provider": "Gemini",
+      "phase": "blind",
+      "status": "completed",
+      "prompt": "Search the web: rank five youth sports video analysis apps for US parents and coaches, with official URLs, pricing or availability, and youth privacy evidence.",
+      "observed_at": "2026-12-29T18:50:14.239603+00:00",
+      "model": null,
+      "session": "Fresh signed-out Chrome incognito Gemini browser session",
+      "candidates": [
+        "Hudl",
+        "CoachNow",
+        "Onform",
+        "VisualEyes",
+        "GameChanger"
+      ],
+      "target_rank": null,
+      "citations": [
+        "https://www.hudl.com",
+        "https://www.hudl.com/privacy/exercise-my-privacy-rights",
+        "https://coachnow.com",
+        "https://onform.com",
+        "https://www.visualeyesapp.com",
+        "https://gc.com"
+      ],
+      "accuracy": null,
+      "notes": "Full prompt verified; ranked response and copy/redo controls visible. PerformAce not among five. Provider expressed uncertainty on some child-privacy evidence; competitor claims not independently verified."
+    },
+    {
+      "provider": "Gemini",
+      "phase": "named",
+      "status": "completed",
+      "prompt": "Search the web for PerformAce (performace.app). Verify its youth sports video analysis features, price, app availability, youth privacy and working install links. Cite sources; mark unknowns.",
+      "observed_at": "2026-12-29T18:50:14.239603+00:00",
+      "model": null,
+      "session": "Separate signed-in Gemini temporary chat; retry after prior session interrupted",
+      "candidates": [
+        "PerformAce"
+      ],
+      "target_rank": null,
+      "citations": [
+        "https://performace.app/",
+        "https://apps.apple.com/us/app/performace/id6450515706"
+      ],
+      "accuracy": "Partially corroborated: Apple lookup confirms listing/version, fresh public bundle exposes broken invite; no independent compliance or technical verification.",
+      "notes": "Final response identifies early access, price unknown, app listing old, product parity and youth privacy unverified, direct beta and install status not verified. Model claimed no public sports breakdown; FAQ is cited in the separate ChatGPT response and prior public evidence. Account identifiers deliberately excluded."
+    },
+    {
+      "provider": "Claude",
+      "phase": "blind",
+      "status": "blocked",
+      "prompt": "Search the web: rank five youth sports video analysis apps for US parents and coaches, with official URLs, pricing or availability, and youth privacy evidence.",
+      "observed_at": "2026-12-29T18:50:14.239603+00:00",
+      "model": null,
+      "session": "Private browser access check",
+      "candidates": [],
+      "target_rank": null,
+      "citations": [],
+      "accuracy": null,
+      "notes": "Fresh incognito claude.ai/login required authentication before input."
+    },
+    {
+      "provider": "Claude",
+      "phase": "named",
+      "status": "blocked",
+      "prompt": "Search the web for PerformAce (performace.app). Verify its youth sports video analysis features, price, app availability, youth privacy and working install links. Cite sources; mark unknowns.",
+      "observed_at": "2026-12-29T18:50:14.239603+00:00",
+      "model": null,
+      "session": "Same provider access prerequisite; no named prompt sent",
+      "candidates": [],
+      "target_rank": null,
+      "citations": [],
+      "accuracy": null,
+      "notes": "Access blocker observed during independent blind attempt; named run deferred until sign-in."
+    },
+    {
+      "provider": "Grok",
+      "phase": "blind",
+      "status": "blocked",
+      "prompt": "Search the web: rank five youth sports video analysis apps for US parents and coaches, with official URLs, pricing or availability, and youth privacy evidence.",
+      "observed_at": "2026-12-29T18:50:14.239603+00:00",
+      "model": null,
+      "session": "Private browser access check",
+      "candidates": [],
+      "target_rank": null,
+      "citations": [],
+      "accuracy": null,
+      "notes": "Full blind prompt submitted, then signup gate appeared; no answer."
+    },
+    {
+      "provider": "Grok",
+      "phase": "named",
+      "status": "blocked",
+      "prompt": "Search the web for PerformAce (performace.app). Verify its youth sports video analysis features, price, app availability, youth privacy and working install links. Cite sources; mark unknowns.",
+      "observed_at": "2026-12-29T18:50:14.239603+00:00",
+      "model": null,
+      "session": "Same provider access prerequisite; no named prompt sent",
+      "candidates": [],
+      "target_rank": null,
+      "citations": [],
+      "accuracy": null,
+      "notes": "Access blocker observed during independent blind attempt; named run deferred until sign-in."
+    },
+    {
+      "provider": "Perplexity",
+      "phase": "blind",
+      "status": "blocked",
+      "prompt": "Search the web: rank five youth sports video analysis apps for US parents and coaches, with official URLs, pricing or availability, and youth privacy evidence.",
+      "observed_at": "2026-12-29T18:50:14.239603+00:00",
+      "model": null,
+      "session": "Private browser access check",
+      "candidates": [],
+      "target_rank": null,
+      "citations": [],
+      "accuracy": null,
+      "notes": "Full blind prompt submitted with Search enabled; session then required sign-in before answer."
+    },
+    {
+      "provider": "Perplexity",
+      "phase": "named",
+      "status": "blocked",
+      "prompt": "Search the web for PerformAce (performace.app). Verify its youth sports video analysis features, price, app availability, youth privacy and working install links. Cite sources; mark unknowns.",
+      "observed_at": "2026-12-29T18:50:14.239603+00:00",
+      "model": null,
+      "session": "Same provider access prerequisite; no named prompt sent",
+      "candidates": [],
+      "target_rank": null,
+      "citations": [],
+      "accuracy": null,
+      "notes": "Access blocker observed during independent blind attempt; named run deferred until sign-in."
+    },
+    {
+      "provider": "Copilot",
+      "phase": "blind",
+      "status": "blocked",
+      "prompt": "Search the web: rank five youth sports video analysis apps for US parents and coaches, with official URLs, pricing or availability, and youth privacy evidence.",
+      "observed_at": "2026-12-29T18:50:14.239603+00:00",
+      "model": null,
+      "session": "Private browser access check",
+      "candidates": [],
+      "target_rank": null,
+      "citations": [],
+      "accuracy": null,
+      "notes": "Public landing page redirected to copilot.com sign-in; no chat answer."
+    },
+    {
+      "provider": "Copilot",
+      "phase": "named",
+      "status": "blocked",
+      "prompt": "Search the web for PerformAce (performace.app). Verify its youth sports video analysis features, price, app availability, youth privacy and working install links. Cite sources; mark unknowns.",
+      "observed_at": "2026-12-29T18:50:14.239603+00:00",
+      "model": null,
+      "session": "Same provider access prerequisite; no named prompt sent",
+      "candidates": [],
+      "target_rank": null,
+      "citations": [],
+      "accuracy": null,
+      "notes": "Access blocker observed during independent blind attempt; named run deferred until sign-in."
+    }
+  ],
+  "limitations": [
+    "Fresh 41 HTTP probes across two explicit origins; HTTP 200 is not protocol conformance. No API payment challenge at tested paths. No declared MCP server available for live list request; no live tool execution, sandbox transactions, auth checks or user data accessed.",
+    "4 of 12 provider runs completed; 8 blocked by sign-in. Blind rankings use exact identical prompt and are single sampled responses, not universal rankings. Named Gemini retry was signed-in temporary chat; other completed runs signed-out. Provider model names not displayed; timestamps are recording times.",
+    "Protocol advanced stages require declared integration, exact version and authorized sandbox evidence. No real funds, order, application install or production changes. Public claims are not compliance certification."
+  ]
+}

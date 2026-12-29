@@ -1,0 +1,12 @@
+{
+  "schema_version": 1,
+  "frozen_prompt": null,
+  "buyer_segment": null,
+  "criteria": [],
+  "runs": [
+    {"provider": "ChatGPT", "model": null, "date_utc": null, "search_mode": null, "phase": "blind", "status": "untested", "candidates_in_order": [], "recommendation": null, "cited_urls": [], "accurate_claims": [], "incorrect_claims": [], "notes": null},
+    {"provider": "Claude", "model": null, "date_utc": null, "search_mode": null, "phase": "blind", "status": "untested", "candidates_in_order": [], "recommendation": null, "cited_urls": [], "accurate_claims": [], "incorrect_claims": [], "notes": null},
+    {"provider": "Grok", "model": null, "date_utc": null, "search_mode": null, "phase": "blind", "status": "untested", "candidates_in_order": [], "recommendation": null, "cited_urls": [], "accurate_claims": [], "incorrect_claims": [], "notes": null}
+  ],
+  "reporting": "Add separate named and directed runs; do not overwrite blind results. Denominator is completed blind runs per provider. Unknown is not zero."
+}

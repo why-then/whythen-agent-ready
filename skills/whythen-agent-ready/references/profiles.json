@@ -1,0 +1,470 @@
+{
+  "general": {
+    "manual": [
+      {
+        "id": "blind_recommendations",
+        "dimension": "recommend",
+        "method": "Fresh unbranded searches in ChatGPT, Claude, Grok; capture citations, ordering and dates."
+      },
+      {
+        "id": "claim_ledger",
+        "dimension": "understand",
+        "method": "Compare visible claims, pricing, availability, evidence and independent sources."
+      },
+      {
+        "id": "browser_journey",
+        "dimension": "interact",
+        "method": "Render navigation, accessibility labels, forms and safe CTA destinations; no submission."
+      },
+      {
+        "id": "traffic_governance",
+        "dimension": "govern",
+        "method": "With owner access, inspect verified bot access, WAF decisions, training preferences and crawl logs."
+      },
+      {
+        "id": "citation_analytics",
+        "dimension": "recommend",
+        "method": "With owner access, review Search Console, Bing AI Performance and referral attribution; unknown stays unknown."
+      },
+      {
+        "id": "agent_security",
+        "dimension": "govern",
+        "method": "With authorization, review least privilege, injection defenses, consent, approvals, logs and data exposure; do not exploit live endpoints."
+      }
+    ]
+  },
+  "small-business": {
+    "manual": [
+      {
+        "id": "blind_recommendations",
+        "dimension": "recommend",
+        "method": "Fresh unbranded searches in ChatGPT, Claude, Grok; capture citations, ordering and dates."
+      },
+      {
+        "id": "claim_ledger",
+        "dimension": "understand",
+        "method": "Compare visible claims, pricing, availability, evidence and independent sources."
+      },
+      {
+        "id": "browser_journey",
+        "dimension": "interact",
+        "method": "Render navigation, accessibility labels, forms and safe CTA destinations; no submission."
+      },
+      {
+        "id": "traffic_governance",
+        "dimension": "govern",
+        "method": "With owner access, inspect verified bot access, WAF decisions, training preferences and crawl logs."
+      },
+      {
+        "id": "citation_analytics",
+        "dimension": "recommend",
+        "method": "With owner access, review Search Console, Bing AI Performance and referral attribution; unknown stays unknown."
+      },
+      {
+        "id": "agent_security",
+        "dimension": "govern",
+        "method": "With authorization, review least privilege, injection defenses, consent, approvals, logs and data exposure; do not exploit live endpoints."
+      },
+      {
+        "id": "local_identity",
+        "dimension": "discover",
+        "method": "Verify location, opening hours, contact, reviews, booking and local listings."
+      }
+    ]
+  },
+  "startup": {
+    "manual": [
+      {
+        "id": "blind_recommendations",
+        "dimension": "recommend",
+        "method": "Fresh unbranded searches in ChatGPT, Claude, Grok; capture citations, ordering and dates."
+      },
+      {
+        "id": "claim_ledger",
+        "dimension": "understand",
+        "method": "Compare visible claims, pricing, availability, evidence and independent sources."
+      },
+      {
+        "id": "browser_journey",
+        "dimension": "interact",
+        "method": "Render navigation, accessibility labels, forms and safe CTA destinations; no submission."
+      },
+      {
+        "id": "traffic_governance",
+        "dimension": "govern",
+        "method": "With owner access, inspect verified bot access, WAF decisions, training preferences and crawl logs."
+      },
+      {
+        "id": "citation_analytics",
+        "dimension": "recommend",
+        "method": "With owner access, review Search Console, Bing AI Performance and referral attribution; unknown stays unknown."
+      },
+      {
+        "id": "agent_security",
+        "dimension": "govern",
+        "method": "With authorization, review least privilege, injection defenses, consent, approvals, logs and data exposure; do not exploit live endpoints."
+      },
+      {
+        "id": "product_truth",
+        "dimension": "understand",
+        "method": "Verify current vs planned capabilities, pricing, evidence, trial and signup."
+      }
+    ]
+  },
+  "enterprise": {
+    "manual": [
+      {
+        "id": "blind_recommendations",
+        "dimension": "recommend",
+        "method": "Fresh unbranded searches in ChatGPT, Claude, Grok; capture citations, ordering and dates."
+      },
+      {
+        "id": "claim_ledger",
+        "dimension": "understand",
+        "method": "Compare visible claims, pricing, availability, evidence and independent sources."
+      },
+      {
+        "id": "browser_journey",
+        "dimension": "interact",
+        "method": "Render navigation, accessibility labels, forms and safe CTA destinations; no submission."
+      },
+      {
+        "id": "traffic_governance",
+        "dimension": "govern",
+        "method": "With owner access, inspect verified bot access, WAF decisions, training preferences and crawl logs."
+      },
+      {
+        "id": "citation_analytics",
+        "dimension": "recommend",
+        "method": "With owner access, review Search Console, Bing AI Performance and referral attribution; unknown stays unknown."
+      },
+      {
+        "id": "agent_security",
+        "dimension": "govern",
+        "method": "With authorization, review least privilege, injection defenses, consent, approvals, logs and data exposure; do not exploit live endpoints."
+      },
+      {
+        "id": "enterprise_controls",
+        "dimension": "govern",
+        "method": "Review authorization, agent identity, data boundaries, audit trails, approved interoperability and incident response."
+      }
+    ]
+  },
+  "ecommerce": {
+    "manual": [
+      {
+        "id": "blind_recommendations",
+        "dimension": "recommend",
+        "method": "Fresh unbranded searches in ChatGPT, Claude, Grok; capture citations, ordering and dates."
+      },
+      {
+        "id": "claim_ledger",
+        "dimension": "understand",
+        "method": "Compare visible claims, pricing, availability, evidence and independent sources."
+      },
+      {
+        "id": "browser_journey",
+        "dimension": "interact",
+        "method": "Render navigation, accessibility labels, forms and safe CTA destinations; no submission."
+      },
+      {
+        "id": "traffic_governance",
+        "dimension": "govern",
+        "method": "With owner access, inspect verified bot access, WAF decisions, training preferences and crawl logs."
+      },
+      {
+        "id": "citation_analytics",
+        "dimension": "recommend",
+        "method": "With owner access, review Search Console, Bing AI Performance and referral attribution; unknown stays unknown."
+      },
+      {
+        "id": "agent_security",
+        "dimension": "govern",
+        "method": "With authorization, review least privilege, injection defenses, consent, approvals, logs and data exposure; do not exploit live endpoints."
+      },
+      {
+        "id": "commerce_feeds",
+        "dimension": "understand",
+        "method": "Verify approved merchant feeds, variants, inventory, price, shipping and returns against storefront."
+      },
+      {
+        "id": "checkout",
+        "dimension": "interact",
+        "method": "Test cart and checkout in a sandbox without purchasing; validate confirmation and consent."
+      }
+    ]
+  },
+  "saas": {
+    "manual": [
+      {
+        "id": "blind_recommendations",
+        "dimension": "recommend",
+        "method": "Fresh unbranded searches in ChatGPT, Claude, Grok; capture citations, ordering and dates."
+      },
+      {
+        "id": "claim_ledger",
+        "dimension": "understand",
+        "method": "Compare visible claims, pricing, availability, evidence and independent sources."
+      },
+      {
+        "id": "browser_journey",
+        "dimension": "interact",
+        "method": "Render navigation, accessibility labels, forms and safe CTA destinations; no submission."
+      },
+      {
+        "id": "traffic_governance",
+        "dimension": "govern",
+        "method": "With owner access, inspect verified bot access, WAF decisions, training preferences and crawl logs."
+      },
+      {
+        "id": "citation_analytics",
+        "dimension": "recommend",
+        "method": "With owner access, review Search Console, Bing AI Performance and referral attribution; unknown stays unknown."
+      },
+      {
+        "id": "agent_security",
+        "dimension": "govern",
+        "method": "With authorization, review least privilege, injection defenses, consent, approvals, logs and data exposure; do not exploit live endpoints."
+      },
+      {
+        "id": "api_capabilities",
+        "dimension": "interact",
+        "method": "Review declared API/OpenAPI/MCP protocol, supported operations, scopes, sandbox and trial flow."
+      }
+    ]
+  },
+  "professional-services": {
+    "manual": [
+      {
+        "id": "blind_recommendations",
+        "dimension": "recommend",
+        "method": "Fresh unbranded searches in ChatGPT, Claude, Grok; capture citations, ordering and dates."
+      },
+      {
+        "id": "claim_ledger",
+        "dimension": "understand",
+        "method": "Compare visible claims, pricing, availability, evidence and independent sources."
+      },
+      {
+        "id": "browser_journey",
+        "dimension": "interact",
+        "method": "Render navigation, accessibility labels, forms and safe CTA destinations; no submission."
+      },
+      {
+        "id": "traffic_governance",
+        "dimension": "govern",
+        "method": "With owner access, inspect verified bot access, WAF decisions, training preferences and crawl logs."
+      },
+      {
+        "id": "citation_analytics",
+        "dimension": "recommend",
+        "method": "With owner access, review Search Console, Bing AI Performance and referral attribution; unknown stays unknown."
+      },
+      {
+        "id": "agent_security",
+        "dimension": "govern",
+        "method": "With authorization, review least privilege, injection defenses, consent, approvals, logs and data exposure; do not exploit live endpoints."
+      },
+      {
+        "id": "credentials",
+        "dimension": "recommend",
+        "method": "Verify credentials, references, scope, rates and booking destination."
+      }
+    ]
+  },
+  "healthcare": {
+    "manual": [
+      {
+        "id": "blind_recommendations",
+        "dimension": "recommend",
+        "method": "Fresh unbranded searches in ChatGPT, Claude, Grok; capture citations, ordering and dates."
+      },
+      {
+        "id": "claim_ledger",
+        "dimension": "understand",
+        "method": "Compare visible claims, pricing, availability, evidence and independent sources."
+      },
+      {
+        "id": "browser_journey",
+        "dimension": "interact",
+        "method": "Render navigation, accessibility labels, forms and safe CTA destinations; no submission."
+      },
+      {
+        "id": "traffic_governance",
+        "dimension": "govern",
+        "method": "With owner access, inspect verified bot access, WAF decisions, training preferences and crawl logs."
+      },
+      {
+        "id": "citation_analytics",
+        "dimension": "recommend",
+        "method": "With owner access, review Search Console, Bing AI Performance and referral attribution; unknown stays unknown."
+      },
+      {
+        "id": "agent_security",
+        "dimension": "govern",
+        "method": "With authorization, review least privilege, injection defenses, consent, approvals, logs and data exposure; do not exploit live endpoints."
+      },
+      {
+        "id": "health_evidence",
+        "dimension": "govern",
+        "method": "Review authoritative evidence, approved claims, privacy and booking; no patient data or clinical tool calls."
+      }
+    ]
+  },
+  "hospitality": {
+    "manual": [
+      {
+        "id": "blind_recommendations",
+        "dimension": "recommend",
+        "method": "Fresh unbranded searches in ChatGPT, Claude, Grok; capture citations, ordering and dates."
+      },
+      {
+        "id": "claim_ledger",
+        "dimension": "understand",
+        "method": "Compare visible claims, pricing, availability, evidence and independent sources."
+      },
+      {
+        "id": "browser_journey",
+        "dimension": "interact",
+        "method": "Render navigation, accessibility labels, forms and safe CTA destinations; no submission."
+      },
+      {
+        "id": "traffic_governance",
+        "dimension": "govern",
+        "method": "With owner access, inspect verified bot access, WAF decisions, training preferences and crawl logs."
+      },
+      {
+        "id": "citation_analytics",
+        "dimension": "recommend",
+        "method": "With owner access, review Search Console, Bing AI Performance and referral attribution; unknown stays unknown."
+      },
+      {
+        "id": "agent_security",
+        "dimension": "govern",
+        "method": "With authorization, review least privilege, injection defenses, consent, approvals, logs and data exposure; do not exploit live endpoints."
+      },
+      {
+        "id": "availability",
+        "dimension": "interact",
+        "method": "Check published availability, menus, rates and reservation journey without booking."
+      }
+    ]
+  },
+  "financial-services": {
+    "manual": [
+      {
+        "id": "blind_recommendations",
+        "dimension": "recommend",
+        "method": "Fresh unbranded searches in ChatGPT, Claude, Grok; capture citations, ordering and dates."
+      },
+      {
+        "id": "claim_ledger",
+        "dimension": "understand",
+        "method": "Compare visible claims, pricing, availability, evidence and independent sources."
+      },
+      {
+        "id": "browser_journey",
+        "dimension": "interact",
+        "method": "Render navigation, accessibility labels, forms and safe CTA destinations; no submission."
+      },
+      {
+        "id": "traffic_governance",
+        "dimension": "govern",
+        "method": "With owner access, inspect verified bot access, WAF decisions, training preferences and crawl logs."
+      },
+      {
+        "id": "citation_analytics",
+        "dimension": "recommend",
+        "method": "With owner access, review Search Console, Bing AI Performance and referral attribution; unknown stays unknown."
+      },
+      {
+        "id": "agent_security",
+        "dimension": "govern",
+        "method": "With authorization, review least privilege, injection defenses, consent, approvals, logs and data exposure; do not exploit live endpoints."
+      },
+      {
+        "id": "financial_claims",
+        "dimension": "govern",
+        "method": "Review published product terms, authorization, regulatory review and consent; no account access or transactions."
+      }
+    ]
+  },
+  "education": {
+    "manual": [
+      {
+        "id": "blind_recommendations",
+        "dimension": "recommend",
+        "method": "Fresh unbranded searches in ChatGPT, Claude, Grok; capture citations, ordering and dates."
+      },
+      {
+        "id": "claim_ledger",
+        "dimension": "understand",
+        "method": "Compare visible claims, pricing, availability, evidence and independent sources."
+      },
+      {
+        "id": "browser_journey",
+        "dimension": "interact",
+        "method": "Render navigation, accessibility labels, forms and safe CTA destinations; no submission."
+      },
+      {
+        "id": "traffic_governance",
+        "dimension": "govern",
+        "method": "With owner access, inspect verified bot access, WAF decisions, training preferences and crawl logs."
+      },
+      {
+        "id": "citation_analytics",
+        "dimension": "recommend",
+        "method": "With owner access, review Search Console, Bing AI Performance and referral attribution; unknown stays unknown."
+      },
+      {
+        "id": "agent_security",
+        "dimension": "govern",
+        "method": "With authorization, review least privilege, injection defenses, consent, approvals, logs and data exposure; do not exploit live endpoints."
+      },
+      {
+        "id": "education_catalog",
+        "dimension": "understand",
+        "method": "Verify course catalog, fees, admission, safeguarding and application destinations."
+      }
+    ]
+  },
+  "sports-technology": {
+    "manual": [
+      {
+        "id": "blind_recommendations",
+        "dimension": "recommend",
+        "method": "Fresh unbranded searches in ChatGPT, Claude, Grok; capture citations, ordering and dates."
+      },
+      {
+        "id": "claim_ledger",
+        "dimension": "understand",
+        "method": "Compare visible claims, pricing, availability, evidence and independent sources."
+      },
+      {
+        "id": "browser_journey",
+        "dimension": "interact",
+        "method": "Render navigation, accessibility labels, forms and safe CTA destinations; no submission."
+      },
+      {
+        "id": "traffic_governance",
+        "dimension": "govern",
+        "method": "With owner access, inspect verified bot access, WAF decisions, training preferences and crawl logs."
+      },
+      {
+        "id": "citation_analytics",
+        "dimension": "recommend",
+        "method": "With owner access, review Search Console, Bing AI Performance and referral attribution; unknown stays unknown."
+      },
+      {
+        "id": "agent_security",
+        "dimension": "govern",
+        "method": "With authorization, review least privilege, injection defenses, consent, approvals, logs and data exposure; do not exploit live endpoints."
+      },
+      {
+        "id": "sports_product",
+        "dimension": "understand",
+        "method": "Verify supported sports, app platform/install links, beta status, methodology and youth privacy."
+      }
+    ]
+  }
+}

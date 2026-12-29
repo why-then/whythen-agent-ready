@@ -1,5 +1,7 @@
 """Read-only public agent readiness checks. Python 3.10+, standard library."""
 import argparse
+import hashlib
+from framework import PROFILES, assess, read_lighthouse
 import datetime
 import http.client
 import ipaddress
@@ -79,6 +81,8 @@ class Page(HTMLParser):
         self.headings = 0
         self.links = 0
         self.canonical = 0
+        self.canonical_urls = []
+        self.schema_summary = []
         self.markdown_alternate = 0
         self.describedby = 0
 
@@ -98,6 +102,8 @@ class Page(HTMLParser):
         if tag == "link":
             relations = (a.get("rel") or "").lower().split()
             self.canonical += int("canonical" in relations and bool(a.get("href")))
+            if "canonical" in relations and a.get("href"):
+                self.canonical_urls.append(a["href"][:500])
             self.markdown_alternate += int("alternate" in relations and
                                              a.get("type") == "text/markdown" and bool(a.get("href")))
             self.describedby += int("describedby" in relations and bool(a.get("href")))
@@ -122,8 +128,17 @@ class Page(HTMLParser):
             self.skip_depth = max(0, self.skip_depth - 1)
         if tag == "script" and self.buffer is not None:
             try:
-                json.loads("".join(self.buffer))
+                obj = json.loads("".join(self.buffer))
                 self.schemas.append("parsed")
+                items = obj if isinstance(obj, list) else obj.get("@graph", [obj]) if isinstance(obj, dict) else []
+                for item in (items if isinstance(items, list) else []):
+                    if isinstance(item,dict):
+                        result = {k:item[k] for k in ("@type","operatingSystem") if isinstance(item.get(k),(str,list))}
+                        for key, fields in (("offers",("price","priceCurrency","availability")),("aggregateRating",("ratingValue","ratingCount","reviewCount"))):
+                            value=item.get(key)
+                            if isinstance(value,dict):
+                                result[key]={k:value[k] for k in fields if isinstance(value.get(k),(str,int,float))}
+                        self.schema_summary.append(result)
             except (ValueError, RecursionError):
                 self.schemas.append("invalid")
             self.buffer = None
@@ -201,12 +216,12 @@ def provider_policy(body):
 
 def inspect(path, accept, status, headers, data):
     mime = headers.get_content_type()
-    result = dict(status=status, media_type=mime, bytes_read=len(data))
+    result = dict(status=status, media_type=mime, bytes_read=len(data), sha256=hashlib.sha256(data).hexdigest())
     if status != 200 or len(data) > LIMIT:
         return dict(result, review="Check status or response size manually")
     body = data.decode("utf-8-sig", "replace").strip()
     result["body_nonempty"] = bool(body)
-    if path == "/":
+    if path == "/" or (accept == "text/html" and not path.endswith("-not-found")):
         page = Page()
         page.feed(body)
         page.close()
@@ -216,7 +231,8 @@ def inspect(path, accept, status, headers, data):
                       x_robots=headers.get_all("X-Robots-Tag", []),
                       meta_robots=page.directives, json_ld=page.schemas,
                       body_words=page.body_words, body_headings=page.headings,
-                      body_links=page.links, canonical_links=page.canonical,
+                      body_links=page.links, canonical_links=page.canonical, canonical_urls=page.canonical_urls,
+                      schema_summary=page.schema_summary,
                       markdown_alternate_links=page.markdown_alternate,
                       describedby_links=page.describedby,
                       representation_candidate=bool(body) and mime == accept and
@@ -246,12 +262,16 @@ def inspect(path, accept, status, headers, data):
             result["llms_index_candidate"] = text_candidate and result["markdown_h1"]
         elif path == "/llm.txt":
             result["note"] = "Singular alias diagnostic only; /llms.txt is the proposed convention."
-    elif path.endswith(".json"):
+    elif path.endswith(".json") or path == "/.well-known/oauth-protected-resource":
         try:
             obj = json.loads(body) if mime == "application/json" or mime.endswith("+json") else None
             result["json_object_candidate"] = isinstance(obj, dict)
             result["shape_candidate"] = isinstance(obj, dict) and isinstance(obj.get("skills"), list)
-            if path.endswith("agent-card.json"):
+            if path == "/openapi.json":
+                result["shape_candidate"] = isinstance(obj,dict) and isinstance(obj.get("openapi"),str) and isinstance(obj.get("paths"),dict)
+            elif path == "/.well-known/oauth-protected-resource":
+                result["shape_candidate"] = isinstance(obj,dict) and isinstance(obj.get("resource"),str)
+            elif path.endswith("agent-card.json"):
                 result["shape_candidate"] = result["shape_candidate"] and isinstance(obj.get("name"), str)
         except (ValueError, RecursionError):
             result.update(json_object_candidate=False, shape_candidate=False)
@@ -261,11 +281,20 @@ def inspect(path, accept, status, headers, data):
     return result
 
 
-def audit(url):
+def audit(url, profile="general", pages=(), lighthouse=None):
     host = target(url)
     ip = resolve(host)
     checks = {}
-    for name, path, accept in PROBES:
+    extra = []
+    if profile in ("saas","enterprise","startup","ecommerce"):
+        extra.extend((("openapi","/openapi.json","application/json"),("oauth_resource","/.well-known/oauth-protected-resource","application/json")))
+    for path in pages:
+        if not re.fullmatch(r"/[A-Za-z0-9_/-]{1,160}",path) or "//" in path:
+            raise ValueError("Use explicit public page paths without queries, fragments or encoded characters")
+        extra.append(("page:"+path,path,"text/html"))
+    if len(pages)>10:
+        raise ValueError("At most ten explicit public pages")
+    for name, path, accept in PROBES+tuple(extra):
         conn = PublicConnection(host, timeout=10)
         conn.ip = ip
         try:
@@ -277,12 +306,15 @@ def audit(url):
         finally:
             conn.close()
     return dict(origin=url, utc=datetime.datetime.now(datetime.timezone.utc).isoformat(),
-                schema_version=2, checks=checks)
+                schema_version=3, checks=checks, framework=assess(checks,profile,lighthouse))
 
 
 if __name__ == "__main__":
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("url", nargs="?")
+    parser.add_argument("--profile", choices=sorted(PROFILES), default="general")
+    parser.add_argument("--page", action="append", default=[], help="Explicit public same-origin page path (max ten)")
+    parser.add_argument("--lighthouse-json", type=Path, help="Import a local Lighthouse report for the audited URL")
     parser.add_argument("--plan", action="store_true", help="Print agent workflow in dependency order")
     args = parser.parse_args()
     if args.plan:
@@ -291,7 +323,7 @@ if __name__ == "__main__":
             print(name, "<-", ", ".join(graph[name]) or "start")
     elif args.url:
         try:
-            report = audit(args.url)
+            report = audit(args.url,args.profile,args.page,read_lighthouse(args.lighthouse_json,args.url) if args.lighthouse_json else None)
         except (OSError, ValueError) as exc:
             parser.error(str(exc))
         print(json.dumps(report, indent=2))

@@ -11,7 +11,25 @@ An open-format agent skill by [Patrick Henry at Why Then](https://whythen.us/) f
 | Discoverable | Can a buyer find you without using your name? | Blind shortlist and public HTTP checks |
 | Understandable | Can assistants explain your services and fees? | Source comparisons and corrections |
 | Recommendable | What makes you credible against alternatives? | Evidence gaps and proposed service copy |
+| Governable | Can the business control, secure and measure agent interactions? | Owner-authorized crawler, analytics and security review |
 | Actionable | What can a visitor safely do next? | Optional visitor skill, MCP server and WebMCP action |
+
+## Expanded readiness framework
+
+Audit five dimensions: **discover, understand, recommend, interact, govern**.
+Select a company or industry profile: general, small-business, startup, enterprise,
+ecommerce, saas, professional-services, healthcare, hospitality, financial-services,
+education or sports-technology. The [framework](skills/whythen-agent-ready/references/framework.md)
+includes browser accessibility, Lighthouse agentic browsing, product feeds, API discovery,
+AI traffic governance, citation measurement, reproducible blind benchmarks and security.
+Use [the benchmark template](skills/whythen-agent-ready/references/benchmark.json) for independent provider runs.
+Optional capabilities are not compulsory. Unknown dimensions stay unscored.
+
+```sh
+python3 skills/whythen-agent-ready/scripts/audit.py https://example.com/ --profile startup --page /pricing --page /faq
+# Optional: import a separately produced, same-URL local Lighthouse JSON report
+python3 skills/whythen-agent-ready/scripts/audit.py https://example.com/ --lighthouse-json lighthouse.json
+```
 
 ## Try it in ChatGPT Work (no permanent installation required)
 
@@ -25,7 +43,7 @@ For an independent blind discovery result, start a **separate brand-free chat** 
 
 ## Real-world example: PerformAce
 
-The public [PerformAce baseline audit](examples/performace-baseline-2026-12-29.md) demonstrates why HTTP 200 is not the same as machine-readable content. The released helper identified a sitemap returning HTML and a homepage that returned HTML to a Markdown request. A separate source inspection found usable metadata but little text in the initial HTML response. The example includes reproducible commands, evidence, prioritised fixes and retest criteria; it does not claim recommendations or rankings improved. The [expanded agent-readiness baseline](examples/performace-agent-readiness-2026-12-29.md) shows the exact llms.txt, provider-policy and optional discovery checks against the same unchanged site.
+The public [PerformAce baseline audit](examples/performace-baseline-2026-12-29.md) demonstrates why HTTP 200 is not the same as machine-readable content. The released helper identified a sitemap returning HTML and a homepage that returned HTML to a Markdown request. A separate source inspection found usable metadata but little text in the initial HTML response. The example includes reproducible commands, evidence, prioritised fixes and retest criteria; it does not claim recommendations or rankings improved. The [expanded agent-readiness baseline](examples/performace-agent-readiness-2026-12-29.md) shows the exact llms.txt, provider-policy and optional discovery checks against the same unchanged site. The [v0.3 multi-route audit](examples/performace-readiness-v3-2026-12-29.md) uses the sports-technology profile and tests eight explicit public routes; it records the raw evidence and untested dimensions.
 
 If your assistant has access to your website project, follow up with this request.
 
@@ -88,7 +106,7 @@ python3 -m unittest discover -s tests -v
 python3 package.py
 ```
 
-Twelve fixed read-only GETs check HTML, Markdown negotiation and alternate root paths, robots.txt, sitemap.xml, llms.txt (plus singular alias and optional full file), optional visitor-skill/A2A metadata, and a likely-absent path. The output includes initial HTML body heuristics and advisory provider policy indications for ChatGPT/OpenAI, Claude/Anthropic and Google; Grok requires a separate web-enabled test. The [agent-readiness checklist](skills/whythen-agent-ready/references/readiness.md) explains automated vs manual checks, current provider documentation, and optional MCP/WebMCP/A2A integration verification. Requires public IPv4 and direct HTTPS. No redirects or credentials. Responses over 1 MiB need manual review. A representation candidate is a content-type and body heuristic. Review actual meaning, linked resources and crawler policies separately. JSON parsing alone cannot establish schema validity.
+The default twelve fixed read-only GETs check HTML, Markdown negotiation and alternate root paths, robots.txt, sitemap.xml, llms.txt (plus singular alias and optional full file), optional visitor-skill/A2A metadata, and a likely-absent path. The output includes initial HTML body heuristics and advisory provider policy indications for ChatGPT/OpenAI, Claude/Anthropic and Google; Grok requires a separate web-enabled test. The [agent-readiness checklist](skills/whythen-agent-ready/references/readiness.md) explains automated vs manual checks, current provider documentation, and optional MCP/WebMCP/A2A integration verification. Selected profiles add two optional metadata probes for OpenAPI and OAuth protected resource discovery. Explicit public routes (max ten) include response hashes, canonical links and selected JSON-LD claims; identical HTML is a review signal, not proof a rendered route is absent. Schema v3 adds evidence states and profile-specific manual follow-up. Requires public IPv4 and direct HTTPS. No redirects or credentials. Responses over 1 MiB need manual review. A representation candidate is a content-type and body heuristic. Review actual meaning, linked resources and crawler policies separately. JSON parsing alone cannot establish schema validity.
 
 ## Hypothetical example finding
 
